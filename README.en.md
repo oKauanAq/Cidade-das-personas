@@ -27,6 +27,6 @@ python testes/test_v2.py && python testes/test_ritmo.py
 Remove `--simulado` to run with real models. The interface and prompts are in Portuguese (Brazil).
 
 ## Full version
-This is the open engine. Not included: the model judge and elimination round of the Debate Table, calibration against real results by area, and the final-sweep methodology. Interested? Open an issue.
+This is the open engine. Here the Debate Table is simple: half the most positive and half the most negative reviewers, with skeptics guaranteed, and anyone citing a number that is not in the material is left out. Not included: per-persona performance scores, performance-based table selection with an elimination round and model judge, calibration against real results by area, and the final-sweep methodology. Interested? Open an issue.
 
 MIT License · © 2026 Kauãn Souza de Aquino

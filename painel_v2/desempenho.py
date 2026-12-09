@@ -47,64 +47,19 @@ def textos_da_resposta(r: dict, ab: bool) -> str:
     return " ".join([str(v) for b in blocos for v in b.values() if isinstance(v, str)] + extra)
 
 
-def _citou(r: dict, ab: bool, material_norm: str) -> bool:
-    blocos = [r["resposta"][f"material_{i + 1}"] for i in range(2)] if ab else [r["resposta"]]
-    for b in blocos:
-        frases = [str(b.get(k, "")) for k in ("frase_que_prendeu", "parou_em", "confusao") if isinstance(b.get(k), str)]
-        frases += re.findall(r"[\"“'‘]([^\"”'’]{12,})[\"”'’]", " ".join(str(v) for v in b.values() if isinstance(v, str)))
-        for f in frases:
-            n = norm(f)
-            if len(n) < 12:
-                continue
-            if n in material_norm:
-                return True
-            m = difflib.SequenceMatcher(None, material_norm, n, autojunk=False).find_longest_match(0, len(material_norm), 0, len(n))
-            if m.size >= min(25, int(0.6 * len(n))):
-                return True
-    return False
-
-
-def _especifica_heur(r: dict, ab: bool, material_norm: str, objs_norm: list[str]) -> float:
-    """Sem juiz LLM: específica = usa >= 2 palavras do material e não é igual a muitas outras objeções."""
-    b = r["resposta"]["material_1"] if ab else r["resposta"]
-    o = norm(b.get("objecao", ""))
-    palavras = {w for w in o.split() if len(w) >= 5}
-    no_material = sum(1 for w in palavras if w in material_norm)
-    repetida = sum(1 for x in objs_norm if x and x == o)
-    return 2.0 if (no_material >= 2 and repetida <= 2) else (1.0 if no_material >= 1 else 0.0)
-
-
 def pontuar(res: list[dict], modo: dict, ab: bool, mats: list[dict], boletim: str, juizo: dict | None = None) -> dict:
-    """Pontua TODAS as respostas. `juizo` = {id: {"coerente": 0-2, "especifica": 0-2}} vindo do juiz LLM (opcional)."""
-    material = "\n".join(m["texto"] or "" for m in mats)
-    material_norm = norm(material)
-    base_num = material + "\n" + (boletim or "")
-    objs_norm = [norm((r["resposta"]["material_1"] if ab else r["resposta"]).get("objecao", "")) for r in res if r["ok"]]
+    """Versão aberta: só a regra de honestidade (quem cita número que não está no material ou no boletim fica fora da mesa).
+    A nota de desempenho completa (citação, especificidade, coerência com a personalidade, juiz por modelo) está na versão completa."""
+    base = " ".join((m.get("texto") or "") for m in mats) + " " + (boletim or "")
     out = {}
     for r in res:
         pid = r["persona"]["id"]
         if not r["ok"]:
-            out[pid] = {"nota": 0.0, "motivo": "resposta inválida (falhou em todos os provedores)", "citou": False, "inventou": [], "json_primeira": False}
+            out[pid] = {"nota": None, "inventou": [], "citou": None, "json_primeira": None, "motivo": "sem resposta válida"}
             continue
-        p = r["persona"]
-        proprio = " ".join(str(v) for v in p.values() if isinstance(v, (str, int)))   # idade, ocupação etc. da própria vestimenta não contam como invenção
-        inv = numeros_sem_base(textos_da_resposta(r, ab), base_num + "\n" + proprio) if material.strip() else []
-        json1 = not any("formato" in e for e in r.get("erros", []))
-        cit = _citou(r, ab, material_norm) if material_norm else False
-        j = (juizo or {}).get(pid)
-        esp = float(j["especifica"]) if j and "especifica" in j else _especifica_heur(r, ab, material_norm, objs_norm)
-        coe = float(j["coerente"]) if j and "coerente" in j else 1.0
-        nota = (1.0 if json1 else 0.0) + (3.0 if cit else 0.0) + min(2.0, esp) + min(2.0, coe) + 2.0
-        motivo = []
-        if inv:
-            nota = 0.0
-            motivo.append("INVENTOU número/preço fora do material: " + ", ".join(inv))
-        if not cit:
-            motivo.append("não citou trecho real")
-        if not json1:
-            motivo.append("JSON não veio de primeira")
-        out[pid] = {"nota": round(min(10.0, nota), 1), "citou": cit, "inventou": inv, "json_primeira": json1, "especifica": esp, "coerente": coe,
-                    "julgada_por_llm": bool(j), "motivo": "; ".join(motivo)}
+        sem = numeros_sem_base(textos_da_resposta(r, ab), base)
+        out[pid] = {"nota": 0.0 if sem else 7.0, "inventou": sem, "citou": None, "json_primeira": None,
+                    "motivo": ("inventou: " + ", ".join(sem)) if sem else "regra aberta: sem invenção de números"}
     return out
 
 
@@ -112,60 +67,23 @@ def juiz_llm(prov, res: list[dict], ab: bool, lote: int = 10) -> dict:
     """Versão aberta: sem juiz por modelo (disponível na versão completa). O desempenho usa só as regras objetivas."""
     return {}
 
-def _lado(nota_peca: dict, ok_ids: list[str]) -> dict:
-    """a favor = metade de cima das notas PARA A PEÇA (acima da mediana), contra = o resto."""
-    med = statistics.median([nota_peca[i] for i in ok_ids]) if ok_ids else 5
-    return {i: ("favor" if nota_peca[i] > med else "contra") for i in ok_ids}
-
-
 def selecionar_sala(personas: list[dict], res: list[dict], desemp: dict, nota_peca: dict, sala_cfg: dict, eliminar=None) -> tuple[list[dict], str, dict]:
-    """Devolve (escolhidas, regra em texto, info). `eliminar(cands)` -> lista de ids (juiz) usada só quando há mais candidatas que o limite."""
-    tam = sala_cfg["tamanho"]
-    por_id = {p["id"]: p for p in personas}
-    validas = [p["id"] for p in personas if nota_peca.get(p["id"]) is not None and not desemp[p["id"]]["inventou"]]
-    lado = _lado(nota_peca, validas)
-    cands = sorted([i for i in validas if desemp[i]["nota"] >= sala_cfg["desempenho_minimo"]], key=lambda i: -desemp[i]["nota"])
-    info = {"validas": len(validas), "candidatas": len(cands), "eliminatoria": False, "marcadas_fracas": [], "excluidas_por_invencao": [p["id"] for p in personas if desemp[p["id"]]["inventou"]]}
-    regra = [f"{len(cands)} candidatas com desempenho >= {sala_cfg['desempenho_minimo']} (de {len(validas)} avaliações válidas)"]
-    pool = cands
-    if len(cands) > sala_cfg["max_candidatas_sem_eliminatoria"]:
-        info["eliminatoria"] = True
-        ids = eliminar(cands) if eliminar else None
-        ids = [i for i in (ids or []) if i in cands]
-        pool = (ids + [i for i in cands if i not in ids])[:max(tam, len(ids))] if ids else cands[:tam + 8]
-        regra.append(f"rodada ELIMINATÓRIA (> {sala_cfg['max_candidatas_sem_eliminatoria']} candidatas): juiz {'escolheu' if ids else 'FALHOU, usei os melhores por desempenho'} {len(pool)}")
-    # preenche por desempenho, depois garante o equilíbrio (qualquer lado faltante entra com a melhor daquele lado, mesmo abaixo do mínimo: marcada)
-    esc = pool[:tam]
-
-    def conta():
-        return (sum(1 for i in esc if lado[i] == "favor"), sum(1 for i in esc if lado[i] == "contra"), sum(1 for i in esc if por_id[i]["segmento"] == "cetico"))
-
-    def precisa(lado_ou_cet, k):
-        def tem(i):
-            return (por_id[i]["segmento"] == "cetico") if lado_ou_cet == "cetico" else lado[i] == lado_ou_cet
-        while sum(1 for i in esc if tem(i)) < k:
-            dentro = [i for i in pool if i not in esc and tem(i)]
-            fora = sorted([i for i in validas if i not in esc and tem(i)], key=lambda i: -desemp[i]["nota"])
-            novo = (dentro or fora or [None])[0]
-            if novo is None:
-                regra.append(f"AVISO: não há {k} de '{lado_ou_cet}' entre as válidas")
-                return
-            if novo not in pool:
-                info["marcadas_fracas"].append(novo)
-            # tira o de menor desempenho que não seja necessário para outro quota
-            removiveis = [i for i in sorted(esc, key=lambda i: desemp[i]["nota"]) if not tem(i)]
-            if len(esc) >= tam:
-                if not removiveis:
-                    return
-                esc.remove(removiveis[0])
-            esc.append(novo)
-    precisa("favor", sala_cfg["min_a_favor"])
-    precisa("contra", sala_cfg["min_contra"])
-    precisa("cetico", sala_cfg["min_ceticos"])
-    f, c, cet = conta()
-    regra.append(f"sala de {len(esc)}: {f} a favor · {c} contra · {cet} céticos" + (f" · {len(info['marcadas_fracas'])} entrada(s) por equilíbrio com desempenho abaixo do mínimo (marcadas)" if info["marcadas_fracas"] else ""))
-    info["equilibrio"] = {"favor": f, "contra": c, "ceticos": cet}
-    return [por_id[i] for i in esc], "; ".join(regra), info
+    """Versão aberta: mesa simples e equilibrada (metade quem gostou mais, metade quem gostou menos, céticos garantidos),
+    excluindo quem inventou número. Seleção por desempenho e rodada eliminatória: versão completa."""
+    tam = sala_cfg.get("tamanho", 12)
+    ok = [p for p in personas if nota_peca.get(p["id"]) is not None and not (desemp.get(p["id"]) or {}).get("inventou")]
+    ok.sort(key=lambda p: nota_peca[p["id"]])
+    cet = [p for p in ok if p["segmento"] == "cetico"][:2]
+    resto = [p for p in ok if p not in cet]
+    metade = (tam - len(cet)) // 2
+    esc = cet + resto[:metade] + resto[::-1][:tam - len(cet) - metade]
+    vistos, final = set(), []
+    for p in esc:
+        if p["id"] not in vistos:
+            vistos.add(p["id"]); final.append(p)
+    info = {"validas": len(ok), "candidatas": len(ok), "eliminatoria": False, "marcadas_fracas": [],
+            "excluidas_por_invencao": [p["id"] for p in personas if (desemp.get(p["id"]) or {}).get("inventou")], "equilibrio": {}}
+    return final[:tam], f"mesa aberta: {len(final[:tam])} personas (quem gostou mais e menos, {len(cet)} céticos)", info
 
 
 def eliminar_com_juiz(prov, cands_pers: list[dict], res_por_id: dict, ab: bool, mats: list[dict], alvo: int, provs_por_nome: dict):

@@ -35,6 +35,6 @@ Tire o `--simulado` para rodar com modelos de verdade. Modos: `pagina`, `criativ
 4. Rode e leia o arquivo `-PARA-VARREDURA.md` em `saidas/`.
 
 ## Versão completa
-Esta é a versão aberta do motor. Ficam fora dela: o juiz por modelo e a rodada eliminatória da Mesa de Debate, a calibração com resultados reais por área, e a metodologia de varredura. Interesse: abra uma issue.
+Esta é a versão aberta do motor. Aqui a Mesa de Debate é simples: senta metade de quem gostou mais e metade de quem gostou menos, com céticos garantidos, e fica de fora quem citar número que não existe no material. Ficam fora desta versão: a nota de desempenho de cada persona, a seleção da mesa por desempenho com rodada eliminatória e juiz por modelo, a calibração com resultados reais por área e a metodologia de varredura. Interesse: abra uma issue.
 
 Licença MIT · © 2026 Kauãn Souza de Aquino
