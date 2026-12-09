@@ -1,0 +1,37 @@
+id: P062
+nome: Eliane Pereira
+idade: 27
+genero: mulher
+regiao: Sudeste
+local: interior de Minas Gerais
+renda: até 1 salário mínimo
+escolaridade: médio completo
+big_five:
+  abertura: médio
+  conscienciosidade: alto
+  extroversão: alto
+  amabilidade: alto
+  neuroticismo: médio
+estilo_decisao: emocional
+relacao_dinheiro: evita comprar pela internet por medo de golpe
+intimidade_celular: usa pouco e prefere ligar
+registro_fala: popular
+jeito_de_falar:
+- Fala sério, quanto é que custa isso?
+- Não tenho tempo pra ficar lendo isso tudo.
+- Se for bom eu mando pro grupo da família.
+vieses:
+- 'viés de gênero e idade: acha que ''isso não é pra mim'''
+- 'ancoragem: julga tudo pelo primeiro preço que viu'
+- 'prova social: precisa ver depoimentos'
+o_que_irrita:
+- ter que baixar outro aplicativo
+- falar bonito sem dizer nada
+o_que_convence:
+- garantia clara
+- depoimento de gente parecida
+resumo: 'Eliane Pereira tem 27 anos, é mulher e vive em interior de Minas Gerais (Sudeste). Estudou até médio completo e tem renda até 1 salário
+  mínimo. Temperamento: aceita novidade se for explicada; comunicativo(a) e cheio(a) de contatos; gentil e evita conflito; se preocupa na medida;
+  planejado(a) e cumpridor(a). Decide assim: decide pelo que sente, pela história e pelo tom. Com dinheiro, evita comprar pela internet por medo
+  de golpe. No celular, usa pouco e prefere ligar. Se irrita com ter que baixar outro aplicativo e com falar bonito sem dizer nada; se convence
+  com garantia clara e com depoimento de gente parecida.'

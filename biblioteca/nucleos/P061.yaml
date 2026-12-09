@@ -1,0 +1,36 @@
+id: P061
+nome: Zeca Rodrigues
+idade: 31
+genero: homem
+regiao: Norte
+local: interior do Pará
+renda: de 5 a 10 salários mínimos
+escolaridade: superior completo
+big_five:
+  abertura: baixo
+  conscienciosidade: baixo
+  extroversão: médio
+  amabilidade: médio
+  neuroticismo: médio
+estilo_decisao: econômico
+relacao_dinheiro: gasta e depois se arrepende
+intimidade_celular: usa o dia todo e rola sem parar
+registro_fala: formal
+jeito_de_falar:
+- O tom me pareceu apelativo.
+- Prefiro entender o que estou contratando antes de decidir.
+- Seria útil ter a fonte dessa informação.
+vieses:
+- 'viés de escassez: reage a ''últimas vagas'''
+- 'pessimismo: espera o pior de tudo que é online'
+o_que_irrita:
+- voz robótica
+- pressa artificial ('só hoje')
+o_que_convence:
+- tom calmo e honesto
+- depoimento de gente parecida
+resumo: 'Zeca Rodrigues tem 31 anos, é homem e vive em interior do Pará (Norte). Estudou até superior completo e tem renda de 5 a 10 salários
+  mínimos. Temperamento: prefere o conhecido e desconfia de novidade; sociável com quem conhece; educado(a) mas firme; se preocupa na medida;
+  improvisa e deixa para depois. Decide assim: olha o preço primeiro e só compra com desconto ou parcelado. Com dinheiro, gasta e depois se arrepende.
+  No celular, usa o dia todo e rola sem parar. Se irrita com voz robótica e com pressa artificial (''só hoje''); se convence com tom calmo e honesto
+  e com depoimento de gente parecida.'

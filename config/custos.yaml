@@ -1,0 +1,8 @@
+# Custo estimado por provedor (USD por milhão de tokens; tokens estimados = caracteres/4). Grátis = 0.
+# Claude roda pela ASSINATURA (assinatura própria, se ligado): não há cobrança por token; o painel só conta tokens e chamadas.
+gemini:     {usd_por_mi_in: 0, usd_por_mi_out: 0}      # plano EDU
+groq:       {usd_por_mi_in: 0, usd_por_mi_out: 0}      # camada grátis
+openrouter: {usd_por_mi_in: 0, usd_por_mi_out: 0}      # modelo ':free'
+nvidia:     {usd_por_mi_in: 0, usd_por_mi_out: 0}      # camada grátis
+claude:     {usd_por_mi_in: 0, usd_por_mi_out: 0}      # assinatura
+simulado:   {usd_por_mi_in: 0, usd_por_mi_out: 0}

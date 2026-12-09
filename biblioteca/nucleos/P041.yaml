@@ -1,0 +1,37 @@
+id: P041
+nome: Camila Rodrigues
+idade: 34
+genero: mulher
+regiao: Sudeste
+local: interior de São Paulo
+renda: até 1 salário mínimo
+escolaridade: médio completo
+big_five:
+  abertura: alto
+  conscienciosidade: alto
+  extroversão: baixo
+  amabilidade: alto
+  neuroticismo: baixo
+estilo_decisao: impulsivo
+relacao_dinheiro: paga mais por qualidade e garantia
+intimidade_celular: usa com pressa, tela rachada e pacote de dados curto
+registro_fala: coloquial
+jeito_de_falar:
+- Não sou de comprar assim de primeira.
+- Tá, mas qual é a pegadinha?
+- Isso me lembra uma coisa que já vi por aí.
+vieses:
+- ceticismo geral com propaganda
+- 'status quo: prefere não mudar nada'
+- 'pessimismo: espera o pior de tudo que é online'
+o_que_irrita:
+- linguagem difícil
+- ter que baixar outro aplicativo
+o_que_convence:
+- história com começo, meio e fim
+- fonte citada
+resumo: 'Camila Rodrigues tem 34 anos, é mulher e vive em interior de São Paulo (Sudeste). Estudou até médio completo e tem renda até 1 salário
+  mínimo. Temperamento: curioso(a), gosta de experimentar; reservado(a) e fala pouco; gentil e evita conflito; calmo(a) e tranquilo(a) com risco;
+  planejado(a) e cumpridor(a). Decide assim: decide rápido pelo primeiro impacto, sem ler tudo. Com dinheiro, paga mais por qualidade e garantia.
+  No celular, usa com pressa, tela rachada e pacote de dados curto. Se irrita com linguagem difícil e com ter que baixar outro aplicativo; se
+  convence com história com começo, meio e fim e com fonte citada.'

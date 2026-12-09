@@ -1,0 +1,1009 @@
+# Gerado por `painel2.py --vestir` (semente 42). A pessoa-núcleo é a mesma em qualquer projeto; aqui só muda a roupa.
+projeto: exemplo-video
+semente: 42
+proporcao:
+- 60
+- 20
+- 10
+- 10
+personas:
+- id: P001
+  nome: Juliana Moreira
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: motorista
+  contexto: Salva receitas para fazer no fim de semana.
+  consciencia: já sabe cozinhar o básico
+  objecao_tipica: isso dá trabalho demais?
+  celular_projeto: assiste com o som baixo
+- id: P002
+  nome: Everton Monteiro
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: enfermeira
+  contexto: Rola o feed à noite procurando ideia para o jantar.
+  consciencia: já sabe cozinhar o básico
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: assiste com o som baixo
+- id: P003
+  nome: Rosana Souza
+  segmento: vizinho
+  rotulo_segmento: vizinhos
+  postura: Você quase não cozinha, mas gosta de vídeos de comida.
+  ocupacao: universitário
+  contexto: Assiste vídeos de comida por diversão.
+  consciencia: curioso, sem intenção de cozinhar
+  objecao_tipica: parece difícil
+  celular_projeto: rola rápido
+- id: P004
+  nome: Joana Lima
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: analista
+  contexto: Rola o feed à noite procurando ideia para o jantar.
+  consciencia: quer ideias rápidas
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: assiste com o som baixo
+- id: P005
+  nome: Simone Cavalcante
+  segmento: vizinho
+  rotulo_segmento: vizinhos
+  postura: Você quase não cozinha, mas gosta de vídeos de comida.
+  ocupacao: designer
+  contexto: Assiste vídeos de comida por diversão.
+  consciencia: curioso, sem intenção de cozinhar
+  objecao_tipica: parece difícil
+  celular_projeto: rola rápido
+- id: P006
+  nome: Otávio Pinto
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: enfermeira
+  contexto: Salva receitas para fazer no fim de semana.
+  consciencia: já sabe cozinhar o básico
+  objecao_tipica: isso dá trabalho demais?
+  celular_projeto: assiste com o som baixo
+- id: P007
+  nome: Tânia Santos
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: motorista
+  contexto: Rola o feed à noite procurando ideia para o jantar.
+  consciencia: quer ideias rápidas
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: assiste com o som baixo
+- id: P008
+  nome: Moisés Monteiro
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: dona de casa
+  contexto: Salva receitas para fazer no fim de semana.
+  consciencia: já sabe cozinhar o básico
+  objecao_tipica: isso dá trabalho demais?
+  celular_projeto: decide em 1 segundo se continua
+- id: P009
+  nome: Ana Gomes
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: enfermeira
+  contexto: Salva receitas para fazer no fim de semana.
+  consciencia: quer ideias rápidas
+  objecao_tipica: isso dá trabalho demais?
+  celular_projeto: decide em 1 segundo se continua
+- id: P010
+  nome: Cláudio Rocha
+  segmento: fora
+  rotulo_segmento: fora do público
+  postura: Você não tem interesse em culinária.
+  ocupacao: motoboy
+  contexto: Só quer entretenimento.
+  consciencia: não procura o assunto
+  objecao_tipica: não me interessa
+  celular_projeto: pula na hora
+- id: P011
+  nome: Altair Duarte
+  segmento: cetico
+  rotulo_segmento: céticos
+  postura: Você desconfia de receitas 'milagrosas' e de tempos irreais.
+  ocupacao: nutricionista
+  contexto: Já testou receita de vídeo que não deu certo.
+  consciencia: conhece técnica e cobra precisão
+  objecao_tipica: isso não fica pronto em 10 minutos
+  celular_projeto: lê os comentários antes de confiar
+- id: P012
+  nome: Joana Dias
+  segmento: cetico
+  rotulo_segmento: céticos
+  postura: Você desconfia de receitas 'milagrosas' e de tempos irreais.
+  ocupacao: nutricionista
+  contexto: Já testou receita de vídeo que não deu certo.
+  consciencia: conhece técnica e cobra precisão
+  objecao_tipica: isso não fica pronto em 10 minutos
+  celular_projeto: lê os comentários antes de confiar
+- id: P013
+  nome: Paulo Lopes
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: vendedor
+  contexto: Rola o feed à noite procurando ideia para o jantar.
+  consciencia: quer ideias rápidas
+  objecao_tipica: isso dá trabalho demais?
+  celular_projeto: decide em 1 segundo se continua
+- id: P014
+  nome: Diego Teixeira
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: enfermeira
+  contexto: Salva receitas para fazer no fim de semana.
+  consciencia: quer ideias rápidas
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: assiste com o som baixo
+- id: P015
+  nome: Juliana Vieira
+  segmento: fora
+  rotulo_segmento: fora do público
+  postura: Você não tem interesse em culinária.
+  ocupacao: motoboy
+  contexto: Só quer entretenimento.
+  consciencia: não procura o assunto
+  objecao_tipica: não me interessa
+  celular_projeto: pula na hora
+- id: P016
+  nome: Luciana Azevedo
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: professora
+  contexto: Rola o feed à noite procurando ideia para o jantar.
+  consciencia: quer ideias rápidas
+  objecao_tipica: isso dá trabalho demais?
+  celular_projeto: assiste com o som baixo
+- id: P017
+  nome: Ana Ribeiro
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: dona de casa
+  contexto: Salva receitas para fazer no fim de semana.
+  consciencia: quer ideias rápidas
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: assiste com o som baixo
+- id: P018
+  nome: Gabriela Almeida
+  segmento: fora
+  rotulo_segmento: fora do público
+  postura: Você não tem interesse em culinária.
+  ocupacao: motoboy
+  contexto: Só quer entretenimento.
+  consciencia: não procura o assunto
+  objecao_tipica: não me interessa
+  celular_projeto: pula na hora
+- id: P019
+  nome: Cláudia Mendes
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: analista
+  contexto: Rola o feed à noite procurando ideia para o jantar.
+  consciencia: já sabe cozinhar o básico
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: decide em 1 segundo se continua
+- id: P020
+  nome: Mauro Farias
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: enfermeira
+  contexto: Salva receitas para fazer no fim de semana.
+  consciencia: quer ideias rápidas
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: decide em 1 segundo se continua
+- id: P021
+  nome: Marlene Rocha
+  segmento: fora
+  rotulo_segmento: fora do público
+  postura: Você não tem interesse em culinária.
+  ocupacao: gamer
+  contexto: Só quer entretenimento.
+  consciencia: não procura o assunto
+  objecao_tipica: não me interessa
+  celular_projeto: pula na hora
+- id: P022
+  nome: Karina Batista
+  segmento: fora
+  rotulo_segmento: fora do público
+  postura: Você não tem interesse em culinária.
+  ocupacao: gamer
+  contexto: Só quer entretenimento.
+  consciencia: não procura o assunto
+  objecao_tipica: não me interessa
+  celular_projeto: pula na hora
+- id: P023
+  nome: Cristina Azevedo
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: vendedor
+  contexto: Rola o feed à noite procurando ideia para o jantar.
+  consciencia: já sabe cozinhar o básico
+  objecao_tipica: isso dá trabalho demais?
+  celular_projeto: decide em 1 segundo se continua
+- id: P024
+  nome: Aparecida Fernandes
+  segmento: fora
+  rotulo_segmento: fora do público
+  postura: Você não tem interesse em culinária.
+  ocupacao: motoboy
+  contexto: Só quer entretenimento.
+  consciencia: não procura o assunto
+  objecao_tipica: não me interessa
+  celular_projeto: pula na hora
+- id: P025
+  nome: Pedro Campos
+  segmento: vizinho
+  rotulo_segmento: vizinhos
+  postura: Você quase não cozinha, mas gosta de vídeos de comida.
+  ocupacao: designer
+  contexto: Assiste vídeos de comida por diversão.
+  consciencia: curioso, sem intenção de cozinhar
+  objecao_tipica: parece difícil
+  celular_projeto: rola rápido
+- id: P026
+  nome: Edson Costa
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: vendedor
+  contexto: Rola o feed à noite procurando ideia para o jantar.
+  consciencia: quer ideias rápidas
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: assiste com o som baixo
+- id: P027
+  nome: Cleber Moura
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: professora
+  contexto: Rola o feed à noite procurando ideia para o jantar.
+  consciencia: quer ideias rápidas
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: decide em 1 segundo se continua
+- id: P028
+  nome: Wilson Nascimento
+  segmento: vizinho
+  rotulo_segmento: vizinhos
+  postura: Você quase não cozinha, mas gosta de vídeos de comida.
+  ocupacao: atendente
+  contexto: Assiste vídeos de comida por diversão.
+  consciencia: curioso, sem intenção de cozinhar
+  objecao_tipica: parece difícil
+  celular_projeto: rola rápido
+- id: P029
+  nome: Teresa Barbosa
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: dona de casa
+  contexto: Rola o feed à noite procurando ideia para o jantar.
+  consciencia: já sabe cozinhar o básico
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: assiste com o som baixo
+- id: P030
+  nome: Sandra Pereira
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: dona de casa
+  contexto: Salva receitas para fazer no fim de semana.
+  consciencia: quer ideias rápidas
+  objecao_tipica: isso dá trabalho demais?
+  celular_projeto: assiste com o som baixo
+- id: P031
+  nome: Aparecida Cardoso
+  segmento: cetico
+  rotulo_segmento: céticos
+  postura: Você desconfia de receitas 'milagrosas' e de tempos irreais.
+  ocupacao: chef
+  contexto: Já testou receita de vídeo que não deu certo.
+  consciencia: conhece técnica e cobra precisão
+  objecao_tipica: isso não fica pronto em 10 minutos
+  celular_projeto: lê os comentários antes de confiar
+- id: P032
+  nome: Thiago Barbosa
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: professora
+  contexto: Rola o feed à noite procurando ideia para o jantar.
+  consciencia: já sabe cozinhar o básico
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: assiste com o som baixo
+- id: P033
+  nome: Hélio Monteiro
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: analista
+  contexto: Rola o feed à noite procurando ideia para o jantar.
+  consciencia: já sabe cozinhar o básico
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: decide em 1 segundo se continua
+- id: P034
+  nome: Alessandra Teixeira
+  segmento: cetico
+  rotulo_segmento: céticos
+  postura: Você desconfia de receitas 'milagrosas' e de tempos irreais.
+  ocupacao: chef
+  contexto: Já testou receita de vídeo que não deu certo.
+  consciencia: conhece técnica e cobra precisão
+  objecao_tipica: isso não fica pronto em 10 minutos
+  celular_projeto: lê os comentários antes de confiar
+- id: P035
+  nome: Otávio Teixeira
+  segmento: vizinho
+  rotulo_segmento: vizinhos
+  postura: Você quase não cozinha, mas gosta de vídeos de comida.
+  ocupacao: designer
+  contexto: Assiste vídeos de comida por diversão.
+  consciencia: curioso, sem intenção de cozinhar
+  objecao_tipica: parece difícil
+  celular_projeto: rola rápido
+- id: P036
+  nome: Rita Rocha
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: professora
+  contexto: Rola o feed à noite procurando ideia para o jantar.
+  consciencia: já sabe cozinhar o básico
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: assiste com o som baixo
+- id: P037
+  nome: Wagner Monteiro
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: enfermeira
+  contexto: Salva receitas para fazer no fim de semana.
+  consciencia: já sabe cozinhar o básico
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: assiste com o som baixo
+- id: P038
+  nome: Joaquim Araújo
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: vendedor
+  contexto: Salva receitas para fazer no fim de semana.
+  consciencia: já sabe cozinhar o básico
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: assiste com o som baixo
+- id: P039
+  nome: Tânia Dias
+  segmento: vizinho
+  rotulo_segmento: vizinhos
+  postura: Você quase não cozinha, mas gosta de vídeos de comida.
+  ocupacao: designer
+  contexto: Assiste vídeos de comida por diversão.
+  consciencia: curioso, sem intenção de cozinhar
+  objecao_tipica: parece difícil
+  celular_projeto: rola rápido
+- id: P040
+  nome: Antônio Freitas
+  segmento: vizinho
+  rotulo_segmento: vizinhos
+  postura: Você quase não cozinha, mas gosta de vídeos de comida.
+  ocupacao: universitário
+  contexto: Assiste vídeos de comida por diversão.
+  consciencia: curioso, sem intenção de cozinhar
+  objecao_tipica: parece difícil
+  celular_projeto: rola rápido
+- id: P041
+  nome: Camila Rodrigues
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: enfermeira
+  contexto: Rola o feed à noite procurando ideia para o jantar.
+  consciencia: quer ideias rápidas
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: assiste com o som baixo
+- id: P042
+  nome: Wagner Moreira
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: enfermeira
+  contexto: Rola o feed à noite procurando ideia para o jantar.
+  consciencia: quer ideias rápidas
+  objecao_tipica: isso dá trabalho demais?
+  celular_projeto: assiste com o som baixo
+- id: P043
+  nome: Ivan Nunes
+  segmento: fora
+  rotulo_segmento: fora do público
+  postura: Você não tem interesse em culinária.
+  ocupacao: gamer
+  contexto: Só quer entretenimento.
+  consciencia: não procura o assunto
+  objecao_tipica: não me interessa
+  celular_projeto: pula na hora
+- id: P044
+  nome: Fátima Ribeiro
+  segmento: vizinho
+  rotulo_segmento: vizinhos
+  postura: Você quase não cozinha, mas gosta de vídeos de comida.
+  ocupacao: atendente
+  contexto: Assiste vídeos de comida por diversão.
+  consciencia: curioso, sem intenção de cozinhar
+  objecao_tipica: parece difícil
+  celular_projeto: rola rápido
+- id: P045
+  nome: Tereza Moura
+  segmento: cetico
+  rotulo_segmento: céticos
+  postura: Você desconfia de receitas 'milagrosas' e de tempos irreais.
+  ocupacao: chef
+  contexto: Já testou receita de vídeo que não deu certo.
+  consciencia: conhece técnica e cobra precisão
+  objecao_tipica: faltou quantidade
+  celular_projeto: lê os comentários antes de confiar
+- id: P046
+  nome: Priscila Silva
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: analista
+  contexto: Salva receitas para fazer no fim de semana.
+  consciencia: quer ideias rápidas
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: decide em 1 segundo se continua
+- id: P047
+  nome: Zeca Duarte
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: dona de casa
+  contexto: Salva receitas para fazer no fim de semana.
+  consciencia: já sabe cozinhar o básico
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: decide em 1 segundo se continua
+- id: P048
+  nome: Valdir Santos
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: analista
+  contexto: Salva receitas para fazer no fim de semana.
+  consciencia: já sabe cozinhar o básico
+  objecao_tipica: isso dá trabalho demais?
+  celular_projeto: decide em 1 segundo se continua
+- id: P049
+  nome: Osvaldo Ferreira
+  segmento: vizinho
+  rotulo_segmento: vizinhos
+  postura: Você quase não cozinha, mas gosta de vídeos de comida.
+  ocupacao: universitário
+  contexto: Assiste vídeos de comida por diversão.
+  consciencia: curioso, sem intenção de cozinhar
+  objecao_tipica: parece difícil
+  celular_projeto: rola rápido
+- id: P050
+  nome: Vera Campos
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: enfermeira
+  contexto: Rola o feed à noite procurando ideia para o jantar.
+  consciencia: já sabe cozinhar o básico
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: decide em 1 segundo se continua
+- id: P051
+  nome: Nair Monteiro
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: dona de casa
+  contexto: Rola o feed à noite procurando ideia para o jantar.
+  consciencia: quer ideias rápidas
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: assiste com o som baixo
+- id: P052
+  nome: João Costa
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: motorista
+  contexto: Salva receitas para fazer no fim de semana.
+  consciencia: quer ideias rápidas
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: assiste com o som baixo
+- id: P053
+  nome: Domingos Batista
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: motorista
+  contexto: Rola o feed à noite procurando ideia para o jantar.
+  consciencia: quer ideias rápidas
+  objecao_tipica: isso dá trabalho demais?
+  celular_projeto: decide em 1 segundo se continua
+- id: P054
+  nome: Cleber Cavalcante
+  segmento: vizinho
+  rotulo_segmento: vizinhos
+  postura: Você quase não cozinha, mas gosta de vídeos de comida.
+  ocupacao: universitário
+  contexto: Assiste vídeos de comida por diversão.
+  consciencia: curioso, sem intenção de cozinhar
+  objecao_tipica: parece difícil
+  celular_projeto: rola rápido
+- id: P055
+  nome: Rafael Pinto
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: professora
+  contexto: Salva receitas para fazer no fim de semana.
+  consciencia: quer ideias rápidas
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: decide em 1 segundo se continua
+- id: P056
+  nome: Edna Moreira
+  segmento: fora
+  rotulo_segmento: fora do público
+  postura: Você não tem interesse em culinária.
+  ocupacao: gamer
+  contexto: Só quer entretenimento.
+  consciencia: não procura o assunto
+  objecao_tipica: não me interessa
+  celular_projeto: pula na hora
+- id: P057
+  nome: Leandro Lima
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: enfermeira
+  contexto: Rola o feed à noite procurando ideia para o jantar.
+  consciencia: quer ideias rápidas
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: assiste com o som baixo
+- id: P058
+  nome: Rosana Silva
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: dona de casa
+  contexto: Rola o feed à noite procurando ideia para o jantar.
+  consciencia: já sabe cozinhar o básico
+  objecao_tipica: isso dá trabalho demais?
+  celular_projeto: decide em 1 segundo se continua
+- id: P059
+  nome: Marlene Vieira
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: vendedor
+  contexto: Salva receitas para fazer no fim de semana.
+  consciencia: já sabe cozinhar o básico
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: decide em 1 segundo se continua
+- id: P060
+  nome: Pedro Pinto
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: dona de casa
+  contexto: Rola o feed à noite procurando ideia para o jantar.
+  consciencia: já sabe cozinhar o básico
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: decide em 1 segundo se continua
+- id: P061
+  nome: Zeca Rodrigues
+  segmento: vizinho
+  rotulo_segmento: vizinhos
+  postura: Você quase não cozinha, mas gosta de vídeos de comida.
+  ocupacao: universitário
+  contexto: Assiste vídeos de comida por diversão.
+  consciencia: curioso, sem intenção de cozinhar
+  objecao_tipica: parece difícil
+  celular_projeto: rola rápido
+- id: P062
+  nome: Eliane Pereira
+  segmento: vizinho
+  rotulo_segmento: vizinhos
+  postura: Você quase não cozinha, mas gosta de vídeos de comida.
+  ocupacao: universitário
+  contexto: Assiste vídeos de comida por diversão.
+  consciencia: curioso, sem intenção de cozinhar
+  objecao_tipica: parece difícil
+  celular_projeto: rola rápido
+- id: P063
+  nome: Márcia Oliveira
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: enfermeira
+  contexto: Rola o feed à noite procurando ideia para o jantar.
+  consciencia: já sabe cozinhar o básico
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: decide em 1 segundo se continua
+- id: P064
+  nome: Sebastião Lima
+  segmento: cetico
+  rotulo_segmento: céticos
+  postura: Você desconfia de receitas 'milagrosas' e de tempos irreais.
+  ocupacao: chef
+  contexto: Já testou receita de vídeo que não deu certo.
+  consciencia: conhece técnica e cobra precisão
+  objecao_tipica: isso não fica pronto em 10 minutos
+  celular_projeto: lê os comentários antes de confiar
+- id: P065
+  nome: Graça Araújo
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: dona de casa
+  contexto: Salva receitas para fazer no fim de semana.
+  consciencia: quer ideias rápidas
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: assiste com o som baixo
+- id: P066
+  nome: Moisés Correia
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: vendedor
+  contexto: Rola o feed à noite procurando ideia para o jantar.
+  consciencia: já sabe cozinhar o básico
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: decide em 1 segundo se continua
+- id: P067
+  nome: Gustavo Monteiro
+  segmento: vizinho
+  rotulo_segmento: vizinhos
+  postura: Você quase não cozinha, mas gosta de vídeos de comida.
+  ocupacao: atendente
+  contexto: Assiste vídeos de comida por diversão.
+  consciencia: curioso, sem intenção de cozinhar
+  objecao_tipica: parece difícil
+  celular_projeto: rola rápido
+- id: P068
+  nome: Marcos Pinto
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: vendedor
+  contexto: Salva receitas para fazer no fim de semana.
+  consciencia: já sabe cozinhar o básico
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: assiste com o som baixo
+- id: P069
+  nome: Roberto Farias
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: vendedor
+  contexto: Rola o feed à noite procurando ideia para o jantar.
+  consciencia: quer ideias rápidas
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: assiste com o som baixo
+- id: P070
+  nome: Roberto Batista
+  segmento: vizinho
+  rotulo_segmento: vizinhos
+  postura: Você quase não cozinha, mas gosta de vídeos de comida.
+  ocupacao: universitário
+  contexto: Assiste vídeos de comida por diversão.
+  consciencia: curioso, sem intenção de cozinhar
+  objecao_tipica: parece difícil
+  celular_projeto: rola rápido
+- id: P071
+  nome: Raimundo Ferreira
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: vendedor
+  contexto: Rola o feed à noite procurando ideia para o jantar.
+  consciencia: já sabe cozinhar o básico
+  objecao_tipica: isso dá trabalho demais?
+  celular_projeto: assiste com o som baixo
+- id: P072
+  nome: Juliana Silva
+  segmento: vizinho
+  rotulo_segmento: vizinhos
+  postura: Você quase não cozinha, mas gosta de vídeos de comida.
+  ocupacao: atendente
+  contexto: Assiste vídeos de comida por diversão.
+  consciencia: curioso, sem intenção de cozinhar
+  objecao_tipica: parece difícil
+  celular_projeto: rola rápido
+- id: P073
+  nome: Solange Machado
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: enfermeira
+  contexto: Rola o feed à noite procurando ideia para o jantar.
+  consciencia: quer ideias rápidas
+  objecao_tipica: isso dá trabalho demais?
+  celular_projeto: decide em 1 segundo se continua
+- id: P074
+  nome: Juliana Moura
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: professora
+  contexto: Rola o feed à noite procurando ideia para o jantar.
+  consciencia: já sabe cozinhar o básico
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: decide em 1 segundo se continua
+- id: P075
+  nome: Raquel Correia
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: dona de casa
+  contexto: Salva receitas para fazer no fim de semana.
+  consciencia: já sabe cozinhar o básico
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: decide em 1 segundo se continua
+- id: P076
+  nome: Diego Monteiro
+  segmento: vizinho
+  rotulo_segmento: vizinhos
+  postura: Você quase não cozinha, mas gosta de vídeos de comida.
+  ocupacao: atendente
+  contexto: Assiste vídeos de comida por diversão.
+  consciencia: curioso, sem intenção de cozinhar
+  objecao_tipica: parece difícil
+  celular_projeto: rola rápido
+- id: P077
+  nome: Joana Oliveira
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: enfermeira
+  contexto: Salva receitas para fazer no fim de semana.
+  consciencia: já sabe cozinhar o básico
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: assiste com o som baixo
+- id: P078
+  nome: Lúcia Nunes
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: dona de casa
+  contexto: Rola o feed à noite procurando ideia para o jantar.
+  consciencia: já sabe cozinhar o básico
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: assiste com o som baixo
+- id: P079
+  nome: Joaquim Nascimento
+  segmento: cetico
+  rotulo_segmento: céticos
+  postura: Você desconfia de receitas 'milagrosas' e de tempos irreais.
+  ocupacao: chef
+  contexto: Já testou receita de vídeo que não deu certo.
+  consciencia: conhece técnica e cobra precisão
+  objecao_tipica: faltou quantidade
+  celular_projeto: lê os comentários antes de confiar
+- id: P080
+  nome: Flávio Monteiro
+  segmento: fora
+  rotulo_segmento: fora do público
+  postura: Você não tem interesse em culinária.
+  ocupacao: gamer
+  contexto: Só quer entretenimento.
+  consciencia: não procura o assunto
+  objecao_tipica: não me interessa
+  celular_projeto: pula na hora
+- id: P081
+  nome: Nelson Gomes
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: analista
+  contexto: Salva receitas para fazer no fim de semana.
+  consciencia: já sabe cozinhar o básico
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: decide em 1 segundo se continua
+- id: P082
+  nome: Simone Oliveira
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: enfermeira
+  contexto: Salva receitas para fazer no fim de semana.
+  consciencia: quer ideias rápidas
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: decide em 1 segundo se continua
+- id: P083
+  nome: Solange Duarte
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: enfermeira
+  contexto: Salva receitas para fazer no fim de semana.
+  consciencia: quer ideias rápidas
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: assiste com o som baixo
+- id: P084
+  nome: Rosana Santos
+  segmento: cetico
+  rotulo_segmento: céticos
+  postura: Você desconfia de receitas 'milagrosas' e de tempos irreais.
+  ocupacao: nutricionista
+  contexto: Já testou receita de vídeo que não deu certo.
+  consciencia: conhece técnica e cobra precisão
+  objecao_tipica: faltou quantidade
+  celular_projeto: lê os comentários antes de confiar
+- id: P085
+  nome: Wagner Dias
+  segmento: vizinho
+  rotulo_segmento: vizinhos
+  postura: Você quase não cozinha, mas gosta de vídeos de comida.
+  ocupacao: designer
+  contexto: Assiste vídeos de comida por diversão.
+  consciencia: curioso, sem intenção de cozinhar
+  objecao_tipica: parece difícil
+  celular_projeto: rola rápido
+- id: P086
+  nome: Tânia Ribeiro
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: dona de casa
+  contexto: Rola o feed à noite procurando ideia para o jantar.
+  consciencia: já sabe cozinhar o básico
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: decide em 1 segundo se continua
+- id: P087
+  nome: Camila Lima
+  segmento: vizinho
+  rotulo_segmento: vizinhos
+  postura: Você quase não cozinha, mas gosta de vídeos de comida.
+  ocupacao: designer
+  contexto: Assiste vídeos de comida por diversão.
+  consciencia: curioso, sem intenção de cozinhar
+  objecao_tipica: parece difícil
+  celular_projeto: rola rápido
+- id: P088
+  nome: Priscila Moreira
+  segmento: vizinho
+  rotulo_segmento: vizinhos
+  postura: Você quase não cozinha, mas gosta de vídeos de comida.
+  ocupacao: designer
+  contexto: Assiste vídeos de comida por diversão.
+  consciencia: curioso, sem intenção de cozinhar
+  objecao_tipica: parece difícil
+  celular_projeto: rola rápido
+- id: P089
+  nome: Tereza Correia
+  segmento: cetico
+  rotulo_segmento: céticos
+  postura: Você desconfia de receitas 'milagrosas' e de tempos irreais.
+  ocupacao: chef
+  contexto: Já testou receita de vídeo que não deu certo.
+  consciencia: conhece técnica e cobra precisão
+  objecao_tipica: faltou quantidade
+  celular_projeto: lê os comentários antes de confiar
+- id: P090
+  nome: Cleber Souza
+  segmento: vizinho
+  rotulo_segmento: vizinhos
+  postura: Você quase não cozinha, mas gosta de vídeos de comida.
+  ocupacao: universitário
+  contexto: Assiste vídeos de comida por diversão.
+  consciencia: curioso, sem intenção de cozinhar
+  objecao_tipica: parece difícil
+  celular_projeto: rola rápido
+- id: P091
+  nome: João Lopes
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: dona de casa
+  contexto: Rola o feed à noite procurando ideia para o jantar.
+  consciencia: já sabe cozinhar o básico
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: decide em 1 segundo se continua
+- id: P092
+  nome: Hélio Ferreira
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: vendedor
+  contexto: Salva receitas para fazer no fim de semana.
+  consciencia: quer ideias rápidas
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: assiste com o som baixo
+- id: P093
+  nome: Cláudia Batista
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: enfermeira
+  contexto: Salva receitas para fazer no fim de semana.
+  consciencia: já sabe cozinhar o básico
+  objecao_tipica: isso dá trabalho demais?
+  celular_projeto: decide em 1 segundo se continua
+- id: P094
+  nome: Otávio Lima
+  segmento: cetico
+  rotulo_segmento: céticos
+  postura: Você desconfia de receitas 'milagrosas' e de tempos irreais.
+  ocupacao: nutricionista
+  contexto: Já testou receita de vídeo que não deu certo.
+  consciencia: conhece técnica e cobra precisão
+  objecao_tipica: faltou quantidade
+  celular_projeto: lê os comentários antes de confiar
+- id: P095
+  nome: Mauro Gomes
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: enfermeira
+  contexto: Salva receitas para fazer no fim de semana.
+  consciencia: quer ideias rápidas
+  objecao_tipica: isso dá trabalho demais?
+  celular_projeto: assiste com o som baixo
+- id: P096
+  nome: Graça Ferreira
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: dona de casa
+  contexto: Salva receitas para fazer no fim de semana.
+  consciencia: já sabe cozinhar o básico
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: decide em 1 segundo se continua
+- id: P097
+  nome: Leandro Duarte
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: motorista
+  contexto: Rola o feed à noite procurando ideia para o jantar.
+  consciencia: já sabe cozinhar o básico
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: assiste com o som baixo
+- id: P098
+  nome: Cristina Machado
+  segmento: fora
+  rotulo_segmento: fora do público
+  postura: Você não tem interesse em culinária.
+  ocupacao: motoboy
+  contexto: Só quer entretenimento.
+  consciencia: não procura o assunto
+  objecao_tipica: não me interessa
+  celular_projeto: pula na hora
+- id: P099
+  nome: Otávio Oliveira
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: enfermeira
+  contexto: Rola o feed à noite procurando ideia para o jantar.
+  consciencia: quer ideias rápidas
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: assiste com o som baixo
+- id: P100
+  nome: Regina Rocha
+  segmento: alvo
+  rotulo_segmento: público-alvo
+  postura: Você cozinha em casa e procura receitas rápidas e baratas.
+  ocupacao: dona de casa
+  contexto: Rola o feed à noite procurando ideia para o jantar.
+  consciencia: quer ideias rápidas
+  objecao_tipica: os ingredientes são caros?
+  celular_projeto: assiste com o som baixo

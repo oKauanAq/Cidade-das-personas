@@ -1,0 +1,44 @@
+# Painel de Personas v2: parâmetros (ERS-v2-arquitetura.md)
+nucleos:
+  quantidade: 100
+  semente: 2026
+  limite_similaridade: 0.55     # nenhum par de núcleos pode passar disto (cosseno TF-IDF)
+  max_tentativas: 200
+proporcao_padrao: [60, 20, 10, 10]   # alvo / vizinho / fora / cético (cada projeto pode mudar)
+n_rapido: 20
+n_completo: 100
+boletim_validade_dias: 7
+debate:
+  tamanho: 12
+  rodadas: 3
+  max_tokens_turno: 500
+claude:
+  ativo: false                  # versão aberta: ligue se tiver uma ponte para o Claude
+  modelo: sonnet                 # alias do Claude Code (assinatura, assinatura própria)
+  fracao_personas: 0.10          # 6 alvo centrais + 4 céticos quando n=100
+  centrais_alvo: 6
+  ceticos: 4
+  teto_rodadas_completas_dia: 2
+  cota_minima_pct: 30            # abaixo disto cai para os grátis
+  conta: conta2
+  timeout_s: 240
+moderador:
+  preferido: claude
+  reserva: groq                  # gpt-oss-120b quando a cota do Claude < cota_minima_pct
+verificador_fatos:
+  preferido: claude
+  reserva: gemini
+validacao:
+  canario_minimo_pct: 30         # % de personas que precisam apontar o defeito plantado
+  reteste_diferenca_max: 1.0     # diferença máxima da nota média entre as duas rodadas
+  objecoes_iguais_max_pct: 50
+  desvio_minimo: 1.0
+canario:                          # defeito plantado por modo + palavras que provam que o painel viu
+  pagina:   {defeito: "preço removido",       palavras: ["preço", "preco", "quanto custa", "valor", "r$"]}
+  oferta:   {defeito: "preço contraditório",  palavras: ["preço", "preco", "contradi", "valor", "r$", "diferente"]}
+  roteiro:  {defeito: "gancho removido",      palavras: ["gancho", "começo", "começo", "início", "inicio", "1º segundo", "primeiro segundo", "não entendi", "nao entendi"]}
+  criativo: {defeito: "chamada para ação oculta", palavras: ["botão", "botao", "cta", "chamada", "o que fazer", "clicar", "onde"]}
+  capa:     {defeito: "texto da capa removido", palavras: ["texto", "título", "titulo", "não diz", "nao diz", "sem frase"]}
+  nome:     {defeito: "nome ambíguo",         palavras: ["nome", "confus", "pronunci", "não entendi", "nao entendi"]}
+  tela-app: {defeito: "ação principal oculta", palavras: ["botão", "botao", "ação", "acao", "o que fazer", "clicar"]}
+  legenda:  {defeito: "pergunta final removida", palavras: ["pergunta", "comentar", "chamada", "final"]}

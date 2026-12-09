@@ -1,0 +1,37 @@
+id: P039
+nome: Tânia Dias
+idade: 36
+genero: mulher
+regiao: Sudeste
+local: Belo Horizonte
+renda: de 1 a 2 salários mínimos
+escolaridade: médio completo
+big_five:
+  abertura: médio
+  conscienciosidade: baixo
+  extroversão: baixo
+  amabilidade: baixo
+  neuroticismo: alto
+estilo_decisao: econômico
+relacao_dinheiro: compra por impulso quando vê promoção
+intimidade_celular: usa com pressa, tela rachada e pacote de dados curto
+registro_fala: coloquial
+jeito_de_falar:
+- Gostei, mas queria saber o preço logo.
+- Tá, mas qual é a pegadinha?
+- Não sou de comprar assim de primeira.
+vieses:
+- 'prova social: precisa ver depoimentos'
+- 'viés de confirmação: acredita no que já pensava'
+- 'viés de gênero e idade: acha que ''isso não é pra mim'''
+o_que_irrita:
+- obrigação de cadastro
+- demora para chegar ao ponto
+o_que_convence:
+- indicação de alguém de confiança
+- explicação simples em poucas linhas
+resumo: 'Tânia Dias tem 36 anos, é mulher e vive em Belo Horizonte (Sudeste). Estudou até médio completo e tem renda de 1 a 2 salários mínimos.
+  Temperamento: aceita novidade se for explicada; reservado(a) e fala pouco; direto(a) e crítico(a), não poupa palavra; ansioso(a) e pensa no
+  pior; improvisa e deixa para depois. Decide assim: olha o preço primeiro e só compra com desconto ou parcelado. Com dinheiro, compra por impulso
+  quando vê promoção. No celular, usa com pressa, tela rachada e pacote de dados curto. Se irrita com obrigação de cadastro e com demora para
+  chegar ao ponto; se convence com indicação de alguém de confiança e com explicação simples em poucas linhas.'

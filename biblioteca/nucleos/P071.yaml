@@ -1,0 +1,36 @@
+id: P071
+nome: Raimundo Ferreira
+idade: 60
+genero: homem
+regiao: Sudeste
+local: capital de São Paulo
+renda: de 2 a 5 salários mínimos
+escolaridade: médio completo
+big_five:
+  abertura: alto
+  conscienciosidade: alto
+  extroversão: alto
+  amabilidade: médio
+  neuroticismo: médio
+estilo_decisao: tradicional
+relacao_dinheiro: conta cada centavo e anota os gastos
+intimidade_celular: usa o dia todo e rola sem parar
+registro_fala: mineiro
+jeito_de_falar:
+- Tô vendo ainda se compensa.
+- Uai, mas é isso mesmo?
+- Sô, tem que ver com calma esse negócio.
+vieses:
+- 'status quo: prefere não mudar nada'
+- 'pensa curto prazo: o hoje pesa mais que o amanhã'
+o_que_irrita:
+- obrigação de cadastro
+- demora para chegar ao ponto
+o_que_convence:
+- algo que economize tempo
+- número concreto e verificável
+resumo: 'Raimundo Ferreira tem 60 anos, é homem e vive em capital de São Paulo (Sudeste). Estudou até médio completo e tem renda de 2 a 5 salários
+  mínimos. Temperamento: curioso(a), gosta de experimentar; comunicativo(a) e cheio(a) de contatos; educado(a) mas firme; se preocupa na medida;
+  planejado(a) e cumpridor(a). Decide assim: prefere o que já conhece e resiste a mudar de hábito. Com dinheiro, conta cada centavo e anota os
+  gastos. No celular, usa o dia todo e rola sem parar. Se irrita com obrigação de cadastro e com demora para chegar ao ponto; se convence com
+  algo que economize tempo e com número concreto e verificável.'

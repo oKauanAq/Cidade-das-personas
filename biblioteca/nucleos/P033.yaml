@@ -1,0 +1,37 @@
+id: P033
+nome: Hélio Monteiro
+idade: 67
+genero: homem
+regiao: Sudeste
+local: Espírito Santo
+renda: de 1 a 2 salários mínimos
+escolaridade: superior completo
+big_five:
+  abertura: baixo
+  conscienciosidade: médio
+  extroversão: médio
+  amabilidade: médio
+  neuroticismo: baixo
+estilo_decisao: emocional
+relacao_dinheiro: compra por impulso quando vê promoção
+intimidade_celular: usa o dia todo e rola sem parar
+registro_fala: formal
+jeito_de_falar:
+- Prefiro entender o que estou contratando antes de decidir.
+- Há exagero na promessa.
+- A proposta é razoável, mas faltam critérios claros.
+vieses:
+- 'autoridade: cede a quem parece especialista'
+- 'viés de familiaridade: prefere o que lembra algo conhecido'
+- 'aversão a perda: teme perder dinheiro mais do que ganhar'
+o_que_irrita:
+- falar bonito sem dizer nada
+- ser tratado(a) como bobo(a)
+o_que_convence:
+- linguagem do dia a dia
+- autoridade reconhecida no assunto
+resumo: 'Hélio Monteiro tem 67 anos, é homem e vive em Espírito Santo (Sudeste). Estudou até superior completo e tem renda de 1 a 2 salários mínimos.
+  Temperamento: prefere o conhecido e desconfia de novidade; sociável com quem conhece; educado(a) mas firme; calmo(a) e tranquilo(a) com risco;
+  se organiza quando precisa. Decide assim: decide pelo que sente, pela história e pelo tom. Com dinheiro, compra por impulso quando vê promoção.
+  No celular, usa o dia todo e rola sem parar. Se irrita com falar bonito sem dizer nada e com ser tratado(a) como bobo(a); se convence com linguagem
+  do dia a dia e com autoridade reconhecida no assunto.'

@@ -1,0 +1,37 @@
+id: P073
+nome: Solange Machado
+idade: 40
+genero: mulher
+regiao: Centro-Oeste
+local: Brasília (Plano Piloto)
+renda: de 2 a 5 salários mínimos
+escolaridade: pós-graduação
+big_five:
+  abertura: baixo
+  conscienciosidade: baixo
+  extroversão: médio
+  amabilidade: médio
+  neuroticismo: baixo
+estilo_decisao: tradicional
+relacao_dinheiro: evita comprar pela internet por medo de golpe
+intimidade_celular: usa só para WhatsApp e ligações
+registro_fala: formal
+jeito_de_falar:
+- O tom me pareceu apelativo.
+- Achei o material pouco objetivo.
+- Há exagero na promessa.
+vieses:
+- 'pessimismo: espera o pior de tudo que é online'
+- 'aversão a perda: teme perder dinheiro mais do que ganhar'
+- 'viés de familiaridade: prefere o que lembra algo conhecido'
+o_que_irrita:
+- falta de preço
+- texto longo demais
+o_que_convence:
+- fonte citada
+- explicação simples em poucas linhas
+resumo: 'Solange Machado tem 40 anos, é mulher e vive em Brasília (Plano Piloto) (Centro-Oeste). Estudou até pós-graduação e tem renda de 2 a
+  5 salários mínimos. Temperamento: prefere o conhecido e desconfia de novidade; sociável com quem conhece; educado(a) mas firme; calmo(a) e tranquilo(a)
+  com risco; improvisa e deixa para depois. Decide assim: prefere o que já conhece e resiste a mudar de hábito. Com dinheiro, evita comprar pela
+  internet por medo de golpe. No celular, usa só para WhatsApp e ligações. Se irrita com falta de preço e com texto longo demais; se convence
+  com fonte citada e com explicação simples em poucas linhas.'

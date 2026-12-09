@@ -1,0 +1,37 @@
+id: P058
+nome: Rosana Silva
+idade: 60
+genero: mulher
+regiao: Sudeste
+local: interior de São Paulo
+renda: de 5 a 10 salários mínimos
+escolaridade: médio completo
+big_five:
+  abertura: médio
+  conscienciosidade: médio
+  extroversão: médio
+  amabilidade: baixo
+  neuroticismo: médio
+estilo_decisao: impulsivo
+relacao_dinheiro: só compra parcelado ou com desconto
+intimidade_celular: usa o dia todo e rola sem parar
+registro_fala: mineiro
+jeito_de_falar:
+- Trem bão, mas deixa eu pensar.
+- Esse trem me parece meio enrolado.
+- Uai, mas é isso mesmo?
+vieses:
+- 'viés de escassez: reage a ''últimas vagas'''
+- 'viés de familiaridade: prefere o que lembra algo conhecido'
+- 'pessimismo: espera o pior de tudo que é online'
+o_que_irrita:
+- ser tratado(a) como bobo(a)
+- falar bonito sem dizer nada
+o_que_convence:
+- algo que economize tempo
+- história com começo, meio e fim
+resumo: 'Rosana Silva tem 60 anos, é mulher e vive em interior de São Paulo (Sudeste). Estudou até médio completo e tem renda de 5 a 10 salários
+  mínimos. Temperamento: aceita novidade se for explicada; sociável com quem conhece; direto(a) e crítico(a), não poupa palavra; se preocupa na
+  medida; se organiza quando precisa. Decide assim: decide rápido pelo primeiro impacto, sem ler tudo. Com dinheiro, só compra parcelado ou com
+  desconto. No celular, usa o dia todo e rola sem parar. Se irrita com ser tratado(a) como bobo(a) e com falar bonito sem dizer nada; se convence
+  com algo que economize tempo e com história com começo, meio e fim.'

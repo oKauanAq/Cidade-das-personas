@@ -1,0 +1,36 @@
+id: P035
+nome: Otávio Teixeira
+idade: 34
+genero: homem
+regiao: Sudeste
+local: interior de São Paulo
+renda: de 1 a 2 salários mínimos
+escolaridade: superior incompleto
+big_five:
+  abertura: médio
+  conscienciosidade: baixo
+  extroversão: médio
+  amabilidade: médio
+  neuroticismo: baixo
+estilo_decisao: desconfiado
+relacao_dinheiro: gasta e depois se arrepende
+intimidade_celular: usa com pressa, tela rachada e pacote de dados curto
+registro_fala: coloquial
+jeito_de_falar:
+- Tá, mas qual é a pegadinha?
+- Ficou meio confuso, pra ser sincero(a).
+- Não sou de comprar assim de primeira.
+vieses:
+- 'efeito manada: confia no que muita gente aprova'
+- 'pensa curto prazo: o hoje pesa mais que o amanhã'
+o_que_irrita:
+- falta de preço
+- imagem de baixa qualidade
+o_que_convence:
+- ver o resultado antes de pagar
+- linguagem do dia a dia
+resumo: 'Otávio Teixeira tem 34 anos, é homem e vive em interior de São Paulo (Sudeste). Estudou até superior incompleto e tem renda de 1 a 2
+  salários mínimos. Temperamento: aceita novidade se for explicada; sociável com quem conhece; educado(a) mas firme; calmo(a) e tranquilo(a) com
+  risco; improvisa e deixa para depois. Decide assim: assume que pode ser golpe até provarem o contrário. Com dinheiro, gasta e depois se arrepende.
+  No celular, usa com pressa, tela rachada e pacote de dados curto. Se irrita com falta de preço e com imagem de baixa qualidade; se convence
+  com ver o resultado antes de pagar e com linguagem do dia a dia.'

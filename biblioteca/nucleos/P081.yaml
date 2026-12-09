@@ -1,0 +1,36 @@
+id: P081
+nome: Nelson Gomes
+idade: 21
+genero: homem
+regiao: Nordeste
+local: interior da Bahia
+renda: de 1 a 2 salários mínimos
+escolaridade: médio completo
+big_five:
+  abertura: médio
+  conscienciosidade: baixo
+  extroversão: médio
+  amabilidade: baixo
+  neuroticismo: alto
+estilo_decisao: imediatista
+relacao_dinheiro: gasta e depois se arrepende
+intimidade_celular: usa com pressa, tela rachada e pacote de dados curto
+registro_fala: jovem
+jeito_de_falar:
+- Tipo, qual é a ideia disso?
+- Sinceramente, achei cringe.
+- Mano, caiu no tédio nos primeiros segundos.
+vieses:
+- 'viés de gênero e idade: acha que ''isso não é pra mim'''
+- 'viés de escassez: reage a ''últimas vagas'''
+o_que_irrita:
+- texto longo demais
+- obrigação de cadastro
+o_que_convence:
+- demonstração rápida
+- algo que economize tempo
+resumo: 'Nelson Gomes tem 21 anos, é homem e vive em interior da Bahia (Nordeste). Estudou até médio completo e tem renda de 1 a 2 salários mínimos.
+  Temperamento: aceita novidade se for explicada; sociável com quem conhece; direto(a) e crítico(a), não poupa palavra; ansioso(a) e pensa no
+  pior; improvisa e deixa para depois. Decide assim: quer resultado agora e perde a paciência com enrolação. Com dinheiro, gasta e depois se arrepende.
+  No celular, usa com pressa, tela rachada e pacote de dados curto. Se irrita com texto longo demais e com obrigação de cadastro; se convence
+  com demonstração rápida e com algo que economize tempo.'

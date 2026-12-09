@@ -1,0 +1,37 @@
+id: P009
+nome: Ana Gomes
+idade: 51
+genero: mulher
+regiao: Sudeste
+local: capital de São Paulo
+renda: de 2 a 5 salários mínimos
+escolaridade: fundamental incompleto
+big_five:
+  abertura: alto
+  conscienciosidade: médio
+  extroversão: alto
+  amabilidade: médio
+  neuroticismo: alto
+estilo_decisao: desconfiado
+relacao_dinheiro: paga mais por qualidade e garantia
+intimidade_celular: usa pouco e prefere ligar
+registro_fala: popular
+jeito_de_falar:
+- Fala sério, quanto é que custa isso?
+- Não tenho tempo pra ficar lendo isso tudo.
+- Ó, isso aí eu não entendi direito não.
+vieses:
+- 'aversão a perda: teme perder dinheiro mais do que ganhar'
+- 'viés de escassez: reage a ''últimas vagas'''
+- 'status quo: prefere não mudar nada'
+o_que_irrita:
+- ser tratado(a) como bobo(a)
+- falar bonito sem dizer nada
+o_que_convence:
+- autoridade reconhecida no assunto
+- número concreto e verificável
+resumo: 'Ana Gomes tem 51 anos, é mulher e vive em capital de São Paulo (Sudeste). Estudou até fundamental incompleto e tem renda de 2 a 5 salários
+  mínimos. Temperamento: curioso(a), gosta de experimentar; comunicativo(a) e cheio(a) de contatos; educado(a) mas firme; ansioso(a) e pensa no
+  pior; se organiza quando precisa. Decide assim: assume que pode ser golpe até provarem o contrário. Com dinheiro, paga mais por qualidade e
+  garantia. No celular, usa pouco e prefere ligar. Se irrita com ser tratado(a) como bobo(a) e com falar bonito sem dizer nada; se convence com
+  autoridade reconhecida no assunto e com número concreto e verificável.'

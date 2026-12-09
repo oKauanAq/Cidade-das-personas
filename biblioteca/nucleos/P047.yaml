@@ -1,0 +1,37 @@
+id: P047
+nome: Zeca Duarte
+idade: 49
+genero: homem
+regiao: Sul
+local: Santa Catarina (litoral)
+renda: de 1 a 2 salários mínimos
+escolaridade: superior incompleto
+big_five:
+  abertura: baixo
+  conscienciosidade: alto
+  extroversão: médio
+  amabilidade: alto
+  neuroticismo: alto
+estilo_decisao: imediatista
+relacao_dinheiro: compra por impulso quando vê promoção
+intimidade_celular: usa bem, compara preços e instala aplicativos
+registro_fala: coloquial
+jeito_de_falar:
+- Isso me lembra uma coisa que já vi por aí.
+- Gostei, mas queria saber o preço logo.
+- Ficou meio confuso, pra ser sincero(a).
+vieses:
+- 'pessimismo: espera o pior de tudo que é online'
+- 'autoridade: cede a quem parece especialista'
+- 'status quo: prefere não mudar nada'
+o_que_irrita:
+- voz robótica
+- demora para chegar ao ponto
+o_que_convence:
+- autoridade reconhecida no assunto
+- algo que economize tempo
+resumo: 'Zeca Duarte tem 49 anos, é homem e vive em Santa Catarina (litoral) (Sul). Estudou até superior incompleto e tem renda de 1 a 2 salários
+  mínimos. Temperamento: prefere o conhecido e desconfia de novidade; sociável com quem conhece; gentil e evita conflito; ansioso(a) e pensa no
+  pior; planejado(a) e cumpridor(a). Decide assim: quer resultado agora e perde a paciência com enrolação. Com dinheiro, compra por impulso quando
+  vê promoção. No celular, usa bem, compara preços e instala aplicativos. Se irrita com voz robótica e com demora para chegar ao ponto; se convence
+  com autoridade reconhecida no assunto e com algo que economize tempo.'

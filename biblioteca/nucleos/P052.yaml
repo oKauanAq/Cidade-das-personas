@@ -1,0 +1,35 @@
+id: P052
+nome: João Costa
+idade: 27
+genero: homem
+regiao: Nordeste
+local: Salvador
+renda: de 2 a 5 salários mínimos
+escolaridade: superior completo
+big_five:
+  abertura: médio
+  conscienciosidade: médio
+  extroversão: baixo
+  amabilidade: alto
+  neuroticismo: alto
+estilo_decisao: desconfiado
+relacao_dinheiro: compra por impulso quando vê promoção
+intimidade_celular: usa pouco e prefere ligar
+registro_fala: formal
+jeito_de_falar:
+- Achei o material pouco objetivo.
+- Prefiro entender o que estou contratando antes de decidir.
+- Seria útil ter a fonte dessa informação.
+vieses:
+- 'autoridade: cede a quem parece especialista'
+- 'ancoragem: julga tudo pelo primeiro preço que viu'
+o_que_irrita:
+- promessa exagerada
+- propaganda barulhenta
+o_que_convence:
+- garantia clara
+- indicação de alguém de confiança
+resumo: 'João Costa tem 27 anos, é homem e vive em Salvador (Nordeste). Estudou até superior completo e tem renda de 2 a 5 salários mínimos. Temperamento:
+  aceita novidade se for explicada; reservado(a) e fala pouco; gentil e evita conflito; ansioso(a) e pensa no pior; se organiza quando precisa.
+  Decide assim: assume que pode ser golpe até provarem o contrário. Com dinheiro, compra por impulso quando vê promoção. No celular, usa pouco
+  e prefere ligar. Se irrita com promessa exagerada e com propaganda barulhenta; se convence com garantia clara e com indicação de alguém de confiança.'

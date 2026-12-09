@@ -1,0 +1,36 @@
+id: P083
+nome: Solange Duarte
+idade: 26
+genero: mulher
+regiao: Sudeste
+local: periferia da Grande SP
+renda: de 1 a 2 salários mínimos
+escolaridade: médio incompleto
+big_five:
+  abertura: baixo
+  conscienciosidade: baixo
+  extroversão: baixo
+  amabilidade: alto
+  neuroticismo: médio
+estilo_decisao: tradicional
+relacao_dinheiro: evita comprar pela internet por medo de golpe
+intimidade_celular: usa com pressa, tela rachada e pacote de dados curto
+registro_fala: popular
+jeito_de_falar:
+- Não tenho tempo pra ficar lendo isso tudo.
+- Se for bom eu mando pro grupo da família.
+- Isso aí é coisa de gente que quer vender.
+vieses:
+- 'viés de escassez: reage a ''últimas vagas'''
+- 'pessimismo: espera o pior de tudo que é online'
+o_que_irrita:
+- ter que baixar outro aplicativo
+- pressa artificial ('só hoje')
+o_que_convence:
+- linguagem do dia a dia
+- garantia clara
+resumo: 'Solange Duarte tem 26 anos, é mulher e vive em periferia da Grande SP (Sudeste). Estudou até médio incompleto e tem renda de 1 a 2 salários
+  mínimos. Temperamento: prefere o conhecido e desconfia de novidade; reservado(a) e fala pouco; gentil e evita conflito; se preocupa na medida;
+  improvisa e deixa para depois. Decide assim: prefere o que já conhece e resiste a mudar de hábito. Com dinheiro, evita comprar pela internet
+  por medo de golpe. No celular, usa com pressa, tela rachada e pacote de dados curto. Se irrita com ter que baixar outro aplicativo e com pressa
+  artificial (''só hoje''); se convence com linguagem do dia a dia e com garantia clara.'

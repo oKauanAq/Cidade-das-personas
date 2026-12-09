@@ -1,0 +1,37 @@
+id: P060
+nome: Pedro Pinto
+idade: 20
+genero: homem
+regiao: Sudeste
+local: Belo Horizonte
+renda: de 1 a 2 salários mínimos
+escolaridade: médio completo
+big_five:
+  abertura: alto
+  conscienciosidade: médio
+  extroversão: alto
+  amabilidade: baixo
+  neuroticismo: baixo
+estilo_decisao: tradicional
+relacao_dinheiro: só compra parcelado ou com desconto
+intimidade_celular: usa com pressa, tela rachada e pacote de dados curto
+registro_fala: coloquial
+jeito_de_falar:
+- Gostei, mas queria saber o preço logo.
+- Se for rápido, eu até testo.
+- Ficou meio confuso, pra ser sincero(a).
+vieses:
+- 'viés de gênero e idade: acha que ''isso não é pra mim'''
+- 'viés de escassez: reage a ''últimas vagas'''
+- 'pensa curto prazo: o hoje pesa mais que o amanhã'
+o_que_irrita:
+- obrigação de cadastro
+- promessa exagerada
+o_que_convence:
+- ver o resultado antes de pagar
+- garantia clara
+resumo: 'Pedro Pinto tem 20 anos, é homem e vive em Belo Horizonte (Sudeste). Estudou até médio completo e tem renda de 1 a 2 salários mínimos.
+  Temperamento: curioso(a), gosta de experimentar; comunicativo(a) e cheio(a) de contatos; direto(a) e crítico(a), não poupa palavra; calmo(a)
+  e tranquilo(a) com risco; se organiza quando precisa. Decide assim: prefere o que já conhece e resiste a mudar de hábito. Com dinheiro, só compra
+  parcelado ou com desconto. No celular, usa com pressa, tela rachada e pacote de dados curto. Se irrita com obrigação de cadastro e com promessa
+  exagerada; se convence com ver o resultado antes de pagar e com garantia clara.'

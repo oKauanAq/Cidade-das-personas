@@ -1,0 +1,36 @@
+id: P034
+nome: Alessandra Teixeira
+idade: 37
+genero: mulher
+regiao: Centro-Oeste
+local: Cuiabá
+renda: de 2 a 5 salários mínimos
+escolaridade: fundamental incompleto
+big_five:
+  abertura: alto
+  conscienciosidade: médio
+  extroversão: baixo
+  amabilidade: baixo
+  neuroticismo: médio
+estilo_decisao: desconfiado
+relacao_dinheiro: só compra parcelado ou com desconto
+intimidade_celular: usa pouco e prefere ligar
+registro_fala: popular
+jeito_de_falar:
+- Fala sério, quanto é que custa isso?
+- Se for bom eu mando pro grupo da família.
+- Eita, tá meio complicado pra mim.
+vieses:
+- 'efeito manada: confia no que muita gente aprova'
+- 'ancoragem: julga tudo pelo primeiro preço que viu'
+o_que_irrita:
+- linguagem difícil
+- promessa exagerada
+o_que_convence:
+- fonte citada
+- algo que economize tempo
+resumo: 'Alessandra Teixeira tem 37 anos, é mulher e vive em Cuiabá (Centro-Oeste). Estudou até fundamental incompleto e tem renda de 2 a 5 salários
+  mínimos. Temperamento: curioso(a), gosta de experimentar; reservado(a) e fala pouco; direto(a) e crítico(a), não poupa palavra; se preocupa
+  na medida; se organiza quando precisa. Decide assim: assume que pode ser golpe até provarem o contrário. Com dinheiro, só compra parcelado ou
+  com desconto. No celular, usa pouco e prefere ligar. Se irrita com linguagem difícil e com promessa exagerada; se convence com fonte citada
+  e com algo que economize tempo.'

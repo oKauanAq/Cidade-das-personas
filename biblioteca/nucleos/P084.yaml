@@ -1,0 +1,37 @@
+id: P084
+nome: Rosana Santos
+idade: 53
+genero: mulher
+regiao: Sul
+local: interior do Paraná
+renda: até 1 salário mínimo
+escolaridade: pós-graduação
+big_five:
+  abertura: alto
+  conscienciosidade: baixo
+  extroversão: alto
+  amabilidade: alto
+  neuroticismo: médio
+estilo_decisao: analítico
+relacao_dinheiro: compra por impulso quando vê promoção
+intimidade_celular: usa com pressa, tela rachada e pacote de dados curto
+registro_fala: coloquial
+jeito_de_falar:
+- Gostei, mas queria saber o preço logo.
+- Tá, mas qual é a pegadinha?
+- Se for rápido, eu até testo.
+vieses:
+- 'viés de familiaridade: prefere o que lembra algo conhecido'
+- 'otimismo: acha que com ele(a) vai dar certo'
+- 'pessimismo: espera o pior de tudo que é online'
+o_que_irrita:
+- ter que baixar outro aplicativo
+- promessa exagerada
+o_que_convence:
+- linguagem do dia a dia
+- indicação de alguém de confiança
+resumo: 'Rosana Santos tem 53 anos, é mulher e vive em interior do Paraná (Sul). Estudou até pós-graduação e tem renda até 1 salário mínimo. Temperamento:
+  curioso(a), gosta de experimentar; comunicativo(a) e cheio(a) de contatos; gentil e evita conflito; se preocupa na medida; improvisa e deixa
+  para depois. Decide assim: compara, procura prova e lê até o fim antes de decidir. Com dinheiro, compra por impulso quando vê promoção. No celular,
+  usa com pressa, tela rachada e pacote de dados curto. Se irrita com ter que baixar outro aplicativo e com promessa exagerada; se convence com
+  linguagem do dia a dia e com indicação de alguém de confiança.'

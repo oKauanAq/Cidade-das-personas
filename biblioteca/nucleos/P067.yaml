@@ -1,0 +1,36 @@
+id: P067
+nome: Gustavo Monteiro
+idade: 32
+genero: homem
+regiao: Sudeste
+local: interior de São Paulo
+renda: de 5 a 10 salários mínimos
+escolaridade: médio incompleto
+big_five:
+  abertura: baixo
+  conscienciosidade: baixo
+  extroversão: baixo
+  amabilidade: baixo
+  neuroticismo: baixo
+estilo_decisao: impulsivo
+relacao_dinheiro: compra por impulso quando vê promoção
+intimidade_celular: usa com pressa, tela rachada e pacote de dados curto
+registro_fala: popular
+jeito_de_falar:
+- Não tenho tempo pra ficar lendo isso tudo.
+- Eita, tá meio complicado pra mim.
+- Se for bom eu mando pro grupo da família.
+vieses:
+- 'prova social: precisa ver depoimentos'
+- 'autoridade: cede a quem parece especialista'
+o_que_irrita:
+- propaganda enganosa
+- falar bonito sem dizer nada
+o_que_convence:
+- indicação de alguém de confiança
+- explicação simples em poucas linhas
+resumo: 'Gustavo Monteiro tem 32 anos, é homem e vive em interior de São Paulo (Sudeste). Estudou até médio incompleto e tem renda de 5 a 10 salários
+  mínimos. Temperamento: prefere o conhecido e desconfia de novidade; reservado(a) e fala pouco; direto(a) e crítico(a), não poupa palavra; calmo(a)
+  e tranquilo(a) com risco; improvisa e deixa para depois. Decide assim: decide rápido pelo primeiro impacto, sem ler tudo. Com dinheiro, compra
+  por impulso quando vê promoção. No celular, usa com pressa, tela rachada e pacote de dados curto. Se irrita com propaganda enganosa e com falar
+  bonito sem dizer nada; se convence com indicação de alguém de confiança e com explicação simples em poucas linhas.'

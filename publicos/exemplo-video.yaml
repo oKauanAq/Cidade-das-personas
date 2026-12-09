@@ -1,0 +1,45 @@
+# Público de EXEMPLO: canal de receitas rápidas em vídeo curto. Hipóteses, não pessoas reais.
+nome: exemplo-video
+area: receitas-reels
+oferta: "Vídeos curtos (30–60 s) com receitas rápidas para o dia a dia, sem vender nada no vídeo."
+segmentos:
+  - id: alvo
+    rotulo: público-alvo
+    proporcao: 60
+    postura: "Você cozinha em casa e procura receitas rápidas e baratas."
+    idades: [25, 60]
+    ocupacoes: ["professora", "motorista", "enfermeira", "dona de casa", "vendedor", "analista"]
+    contextos: ["Rola o feed à noite procurando ideia para o jantar.", "Salva receitas para fazer no fim de semana."]
+    consciencia: ["quer ideias rápidas", "já sabe cozinhar o básico"]
+    objecoes: ["isso dá trabalho demais?", "os ingredientes são caros?"]
+    celular: ["decide em 1 segundo se continua", "assiste com o som baixo"]
+  - id: vizinho
+    rotulo: vizinhos
+    proporcao: 20
+    postura: "Você quase não cozinha, mas gosta de vídeos de comida."
+    idades: [18, 40]
+    ocupacoes: ["universitário", "designer", "atendente"]
+    contextos: ["Assiste vídeos de comida por diversão."]
+    consciencia: ["curioso, sem intenção de cozinhar"]
+    objecoes: ["parece difícil"]
+    celular: ["rola rápido"]
+  - id: fora
+    rotulo: fora do público
+    proporcao: 10
+    postura: "Você não tem interesse em culinária."
+    idades: [18, 35]
+    ocupacoes: ["gamer", "motoboy"]
+    contextos: ["Só quer entretenimento."]
+    consciencia: ["não procura o assunto"]
+    objecoes: ["não me interessa"]
+    celular: ["pula na hora"]
+  - id: cetico
+    rotulo: céticos
+    proporcao: 10
+    postura: "Você desconfia de receitas 'milagrosas' e de tempos irreais."
+    idades: [25, 65]
+    ocupacoes: ["chef", "nutricionista"]
+    contextos: ["Já testou receita de vídeo que não deu certo."]
+    consciencia: ["conhece técnica e cobra precisão"]
+    objecoes: ["isso não fica pronto em 10 minutos", "faltou quantidade"]
+    celular: ["lê os comentários antes de confiar"]

@@ -1,0 +1,37 @@
+id: P022
+nome: Karina Batista
+idade: 32
+genero: mulher
+regiao: Nordeste
+local: interior do Ceará
+renda: de 1 a 2 salários mínimos
+escolaridade: superior completo
+big_five:
+  abertura: médio
+  conscienciosidade: médio
+  extroversão: médio
+  amabilidade: médio
+  neuroticismo: baixo
+estilo_decisao: econômico
+relacao_dinheiro: gasta e depois se arrepende
+intimidade_celular: usa pouco e prefere ligar
+registro_fala: formal
+jeito_de_falar:
+- Há exagero na promessa.
+- Prefiro entender o que estou contratando antes de decidir.
+- O tom me pareceu apelativo.
+vieses:
+- 'aversão a perda: teme perder dinheiro mais do que ganhar'
+- 'viés de familiaridade: prefere o que lembra algo conhecido'
+- 'efeito manada: confia no que muita gente aprova'
+o_que_irrita:
+- imagem de baixa qualidade
+- pressa artificial ('só hoje')
+o_que_convence:
+- autoridade reconhecida no assunto
+- garantia clara
+resumo: 'Karina Batista tem 32 anos, é mulher e vive em interior do Ceará (Nordeste). Estudou até superior completo e tem renda de 1 a 2 salários
+  mínimos. Temperamento: aceita novidade se for explicada; sociável com quem conhece; educado(a) mas firme; calmo(a) e tranquilo(a) com risco;
+  se organiza quando precisa. Decide assim: olha o preço primeiro e só compra com desconto ou parcelado. Com dinheiro, gasta e depois se arrepende.
+  No celular, usa pouco e prefere ligar. Se irrita com imagem de baixa qualidade e com pressa artificial (''só hoje''); se convence com autoridade
+  reconhecida no assunto e com garantia clara.'

@@ -1,0 +1,36 @@
+id: P051
+nome: Nair Monteiro
+idade: 38
+genero: mulher
+regiao: Nordeste
+local: São Luís
+renda: de 5 a 10 salários mínimos
+escolaridade: superior incompleto
+big_five:
+  abertura: médio
+  conscienciosidade: médio
+  extroversão: baixo
+  amabilidade: médio
+  neuroticismo: alto
+estilo_decisao: tradicional
+relacao_dinheiro: conta cada centavo e anota os gastos
+intimidade_celular: usa o dia todo e rola sem parar
+registro_fala: nordestino
+jeito_de_falar:
+- Vixe, pra que tanta enrolação?
+- Oxe, isso aí tá me parecendo conversa pra boi dormir.
+- Eita, o preço é que eu quero saber.
+vieses:
+- 'otimismo: acha que com ele(a) vai dar certo'
+- 'viés de escassez: reage a ''últimas vagas'''
+o_que_irrita:
+- propaganda enganosa
+- imagem de baixa qualidade
+o_que_convence:
+- explicação simples em poucas linhas
+- fonte citada
+resumo: 'Nair Monteiro tem 38 anos, é mulher e vive em São Luís (Nordeste). Estudou até superior incompleto e tem renda de 5 a 10 salários mínimos.
+  Temperamento: aceita novidade se for explicada; reservado(a) e fala pouco; educado(a) mas firme; ansioso(a) e pensa no pior; se organiza quando
+  precisa. Decide assim: prefere o que já conhece e resiste a mudar de hábito. Com dinheiro, conta cada centavo e anota os gastos. No celular,
+  usa o dia todo e rola sem parar. Se irrita com propaganda enganosa e com imagem de baixa qualidade; se convence com explicação simples em poucas
+  linhas e com fonte citada.'

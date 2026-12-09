@@ -1,0 +1,36 @@
+id: P037
+nome: Wagner Monteiro
+idade: 46
+genero: homem
+regiao: Nordeste
+local: Recife
+renda: de 5 a 10 salários mínimos
+escolaridade: médio incompleto
+big_five:
+  abertura: médio
+  conscienciosidade: alto
+  extroversão: alto
+  amabilidade: médio
+  neuroticismo: médio
+estilo_decisao: emocional
+relacao_dinheiro: evita comprar pela internet por medo de golpe
+intimidade_celular: usa pouco e prefere ligar
+registro_fala: coloquial
+jeito_de_falar:
+- Se for rápido, eu até testo.
+- Tá, mas qual é a pegadinha?
+- Ficou meio confuso, pra ser sincero(a).
+vieses:
+- 'pensa curto prazo: o hoje pesa mais que o amanhã'
+- 'prova social: precisa ver depoimentos'
+o_que_irrita:
+- linguagem difícil
+- propaganda enganosa
+o_que_convence:
+- preço claro desde o início
+- depoimento de gente parecida
+resumo: 'Wagner Monteiro tem 46 anos, é homem e vive em Recife (Nordeste). Estudou até médio incompleto e tem renda de 5 a 10 salários mínimos.
+  Temperamento: aceita novidade se for explicada; comunicativo(a) e cheio(a) de contatos; educado(a) mas firme; se preocupa na medida; planejado(a)
+  e cumpridor(a). Decide assim: decide pelo que sente, pela história e pelo tom. Com dinheiro, evita comprar pela internet por medo de golpe.
+  No celular, usa pouco e prefere ligar. Se irrita com linguagem difícil e com propaganda enganosa; se convence com preço claro desde o início
+  e com depoimento de gente parecida.'

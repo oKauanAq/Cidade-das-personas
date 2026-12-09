@@ -1,0 +1,6 @@
+nome: exemplo-video
+area: exemplo
+modo_padrao: roteiro
+descricao: "Projeto de exemplo."
+publico_fonte: publicos/exemplo-video.yaml
+proporcao: [60, 20, 10, 10]

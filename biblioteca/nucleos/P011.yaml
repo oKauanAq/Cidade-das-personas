@@ -1,0 +1,36 @@
+id: P011
+nome: Altair Duarte
+idade: 33
+genero: homem
+regiao: Sudeste
+local: interior de São Paulo
+renda: de 5 a 10 salários mínimos
+escolaridade: pós-graduação
+big_five:
+  abertura: alto
+  conscienciosidade: baixo
+  extroversão: médio
+  amabilidade: baixo
+  neuroticismo: alto
+estilo_decisao: desconfiado
+relacao_dinheiro: evita comprar pela internet por medo de golpe
+intimidade_celular: usa o dia todo e rola sem parar
+registro_fala: coloquial
+jeito_de_falar:
+- Isso me lembra uma coisa que já vi por aí.
+- Gostei, mas queria saber o preço logo.
+- Não sou de comprar assim de primeira.
+vieses:
+- 'autoridade: cede a quem parece especialista'
+- 'pessimismo: espera o pior de tudo que é online'
+o_que_irrita:
+- obrigação de cadastro
+- propaganda barulhenta
+o_que_convence:
+- indicação de alguém de confiança
+- tom calmo e honesto
+resumo: 'Altair Duarte tem 33 anos, é homem e vive em interior de São Paulo (Sudeste). Estudou até pós-graduação e tem renda de 5 a 10 salários
+  mínimos. Temperamento: curioso(a), gosta de experimentar; sociável com quem conhece; direto(a) e crítico(a), não poupa palavra; ansioso(a) e
+  pensa no pior; improvisa e deixa para depois. Decide assim: assume que pode ser golpe até provarem o contrário. Com dinheiro, evita comprar
+  pela internet por medo de golpe. No celular, usa o dia todo e rola sem parar. Se irrita com obrigação de cadastro e com propaganda barulhenta;
+  se convence com indicação de alguém de confiança e com tom calmo e honesto.'

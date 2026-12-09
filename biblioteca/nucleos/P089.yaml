@@ -1,0 +1,37 @@
+id: P089
+nome: Tereza Correia
+idade: 42
+genero: mulher
+regiao: Nordeste
+local: Fortaleza
+renda: até 1 salário mínimo
+escolaridade: fundamental completo
+big_five:
+  abertura: alto
+  conscienciosidade: médio
+  extroversão: médio
+  amabilidade: baixo
+  neuroticismo: médio
+estilo_decisao: desconfiado
+relacao_dinheiro: compra por impulso quando vê promoção
+intimidade_celular: usa só para WhatsApp e ligações
+registro_fala: nordestino
+jeito_de_falar:
+- Eita, o preço é que eu quero saber.
+- Se prestar, eu compro, viu?
+- Visse, eu só acredito vendo.
+vieses:
+- 'viés de familiaridade: prefere o que lembra algo conhecido'
+- 'otimismo: acha que com ele(a) vai dar certo'
+- ceticismo geral com propaganda
+o_que_irrita:
+- propaganda enganosa
+- falar bonito sem dizer nada
+o_que_convence:
+- ver o resultado antes de pagar
+- história com começo, meio e fim
+resumo: 'Tereza Correia tem 42 anos, é mulher e vive em Fortaleza (Nordeste). Estudou até fundamental completo e tem renda até 1 salário mínimo.
+  Temperamento: curioso(a), gosta de experimentar; sociável com quem conhece; direto(a) e crítico(a), não poupa palavra; se preocupa na medida;
+  se organiza quando precisa. Decide assim: assume que pode ser golpe até provarem o contrário. Com dinheiro, compra por impulso quando vê promoção.
+  No celular, usa só para WhatsApp e ligações. Se irrita com propaganda enganosa e com falar bonito sem dizer nada; se convence com ver o resultado
+  antes de pagar e com história com começo, meio e fim.'

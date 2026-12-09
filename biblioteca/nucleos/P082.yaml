@@ -1,0 +1,36 @@
+id: P082
+nome: Simone Oliveira
+idade: 39
+genero: mulher
+regiao: Sudeste
+local: Espírito Santo
+renda: de 1 a 2 salários mínimos
+escolaridade: médio completo
+big_five:
+  abertura: alto
+  conscienciosidade: médio
+  extroversão: alto
+  amabilidade: médio
+  neuroticismo: baixo
+estilo_decisao: social
+relacao_dinheiro: conta cada centavo e anota os gastos
+intimidade_celular: usa com pressa, tela rachada e pacote de dados curto
+registro_fala: coloquial
+jeito_de_falar:
+- Tá, mas qual é a pegadinha?
+- Isso me lembra uma coisa que já vi por aí.
+- Não sou de comprar assim de primeira.
+vieses:
+- 'viés de gênero e idade: acha que ''isso não é pra mim'''
+- 'status quo: prefere não mudar nada'
+o_que_irrita:
+- propaganda barulhenta
+- pressa artificial ('só hoje')
+o_que_convence:
+- garantia clara
+- depoimento de gente parecida
+resumo: 'Simone Oliveira tem 39 anos, é mulher e vive em Espírito Santo (Sudeste). Estudou até médio completo e tem renda de 1 a 2 salários mínimos.
+  Temperamento: curioso(a), gosta de experimentar; comunicativo(a) e cheio(a) de contatos; educado(a) mas firme; calmo(a) e tranquilo(a) com risco;
+  se organiza quando precisa. Decide assim: decide olhando o que família e amigos fariam. Com dinheiro, conta cada centavo e anota os gastos.
+  No celular, usa com pressa, tela rachada e pacote de dados curto. Se irrita com propaganda barulhenta e com pressa artificial (''só hoje'');
+  se convence com garantia clara e com depoimento de gente parecida.'

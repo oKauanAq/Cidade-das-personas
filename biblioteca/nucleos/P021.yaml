@@ -1,0 +1,37 @@
+id: P021
+nome: Marlene Rocha
+idade: 35
+genero: mulher
+regiao: Nordeste
+local: interior de Pernambuco
+renda: de 2 a 5 salários mínimos
+escolaridade: superior completo
+big_five:
+  abertura: alto
+  conscienciosidade: alto
+  extroversão: alto
+  amabilidade: alto
+  neuroticismo: baixo
+estilo_decisao: social
+relacao_dinheiro: conta cada centavo e anota os gastos
+intimidade_celular: usa bem, compara preços e instala aplicativos
+registro_fala: coloquial
+jeito_de_falar:
+- Isso me lembra uma coisa que já vi por aí.
+- Se for rápido, eu até testo.
+- Gostei, mas queria saber o preço logo.
+vieses:
+- 'autoridade: cede a quem parece especialista'
+- 'viés de confirmação: acredita no que já pensava'
+- 'efeito manada: confia no que muita gente aprova'
+o_que_irrita:
+- promessa exagerada
+- ser tratado(a) como bobo(a)
+o_que_convence:
+- depoimento de gente parecida
+- ver o resultado antes de pagar
+resumo: 'Marlene Rocha tem 35 anos, é mulher e vive em interior de Pernambuco (Nordeste). Estudou até superior completo e tem renda de 2 a 5 salários
+  mínimos. Temperamento: curioso(a), gosta de experimentar; comunicativo(a) e cheio(a) de contatos; gentil e evita conflito; calmo(a) e tranquilo(a)
+  com risco; planejado(a) e cumpridor(a). Decide assim: decide olhando o que família e amigos fariam. Com dinheiro, conta cada centavo e anota
+  os gastos. No celular, usa bem, compara preços e instala aplicativos. Se irrita com promessa exagerada e com ser tratado(a) como bobo(a); se
+  convence com depoimento de gente parecida e com ver o resultado antes de pagar.'

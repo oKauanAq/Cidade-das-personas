@@ -1,0 +1,37 @@
+id: P012
+nome: Joana Dias
+idade: 61
+genero: mulher
+regiao: Sul
+local: Curitiba
+renda: de 2 a 5 salários mínimos
+escolaridade: médio completo
+big_five:
+  abertura: alto
+  conscienciosidade: médio
+  extroversão: alto
+  amabilidade: baixo
+  neuroticismo: médio
+estilo_decisao: analítico
+relacao_dinheiro: só compra parcelado ou com desconto
+intimidade_celular: usa só para WhatsApp e ligações
+registro_fala: popular
+jeito_de_falar:
+- Se for bom eu mando pro grupo da família.
+- Isso aí é coisa de gente que quer vender.
+- Ó, isso aí eu não entendi direito não.
+vieses:
+- 'pessimismo: espera o pior de tudo que é online'
+- 'ancoragem: julga tudo pelo primeiro preço que viu'
+- 'viés de escassez: reage a ''últimas vagas'''
+o_que_irrita:
+- demora para chegar ao ponto
+- linguagem difícil
+o_que_convence:
+- algo que economize tempo
+- explicação simples em poucas linhas
+resumo: 'Joana Dias tem 61 anos, é mulher e vive em Curitiba (Sul). Estudou até médio completo e tem renda de 2 a 5 salários mínimos. Temperamento:
+  curioso(a), gosta de experimentar; comunicativo(a) e cheio(a) de contatos; direto(a) e crítico(a), não poupa palavra; se preocupa na medida;
+  se organiza quando precisa. Decide assim: compara, procura prova e lê até o fim antes de decidir. Com dinheiro, só compra parcelado ou com desconto.
+  No celular, usa só para WhatsApp e ligações. Se irrita com demora para chegar ao ponto e com linguagem difícil; se convence com algo que economize
+  tempo e com explicação simples em poucas linhas.'

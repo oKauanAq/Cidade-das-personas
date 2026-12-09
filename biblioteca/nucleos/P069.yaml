@@ -1,0 +1,36 @@
+id: P069
+nome: Roberto Farias
+idade: 73
+genero: homem
+regiao: Nordeste
+local: Recife
+renda: de 2 a 5 salários mínimos
+escolaridade: fundamental incompleto
+big_five:
+  abertura: médio
+  conscienciosidade: médio
+  extroversão: baixo
+  amabilidade: baixo
+  neuroticismo: baixo
+estilo_decisao: emocional
+relacao_dinheiro: compra por impulso quando vê promoção
+intimidade_celular: usa bem, compara preços e instala aplicativos
+registro_fala: popular
+jeito_de_falar:
+- Isso aí é coisa de gente que quer vender.
+- Não tenho tempo pra ficar lendo isso tudo.
+- Ó, isso aí eu não entendi direito não.
+vieses:
+- 'ancoragem: julga tudo pelo primeiro preço que viu'
+- 'viés de confirmação: acredita no que já pensava'
+o_que_irrita:
+- voz robótica
+- pressa artificial ('só hoje')
+o_que_convence:
+- explicação simples em poucas linhas
+- autoridade reconhecida no assunto
+resumo: 'Roberto Farias tem 73 anos, é homem e vive em Recife (Nordeste). Estudou até fundamental incompleto e tem renda de 2 a 5 salários mínimos.
+  Temperamento: aceita novidade se for explicada; reservado(a) e fala pouco; direto(a) e crítico(a), não poupa palavra; calmo(a) e tranquilo(a)
+  com risco; se organiza quando precisa. Decide assim: decide pelo que sente, pela história e pelo tom. Com dinheiro, compra por impulso quando
+  vê promoção. No celular, usa bem, compara preços e instala aplicativos. Se irrita com voz robótica e com pressa artificial (''só hoje''); se
+  convence com explicação simples em poucas linhas e com autoridade reconhecida no assunto.'

@@ -1,0 +1,36 @@
+id: P086
+nome: Tânia Ribeiro
+idade: 44
+genero: mulher
+regiao: Nordeste
+local: Recife
+renda: até 1 salário mínimo
+escolaridade: médio incompleto
+big_five:
+  abertura: baixo
+  conscienciosidade: baixo
+  extroversão: alto
+  amabilidade: alto
+  neuroticismo: alto
+estilo_decisao: analítico
+relacao_dinheiro: evita comprar pela internet por medo de golpe
+intimidade_celular: usa pouco e prefere ligar
+registro_fala: popular
+jeito_de_falar:
+- Fala sério, quanto é que custa isso?
+- Isso aí é coisa de gente que quer vender.
+- Se for bom eu mando pro grupo da família.
+vieses:
+- 'efeito manada: confia no que muita gente aprova'
+- 'aversão a perda: teme perder dinheiro mais do que ganhar'
+o_que_irrita:
+- propaganda barulhenta
+- pressa artificial ('só hoje')
+o_que_convence:
+- algo que economize tempo
+- fonte citada
+resumo: 'Tânia Ribeiro tem 44 anos, é mulher e vive em Recife (Nordeste). Estudou até médio incompleto e tem renda até 1 salário mínimo. Temperamento:
+  prefere o conhecido e desconfia de novidade; comunicativo(a) e cheio(a) de contatos; gentil e evita conflito; ansioso(a) e pensa no pior; improvisa
+  e deixa para depois. Decide assim: compara, procura prova e lê até o fim antes de decidir. Com dinheiro, evita comprar pela internet por medo
+  de golpe. No celular, usa pouco e prefere ligar. Se irrita com propaganda barulhenta e com pressa artificial (''só hoje''); se convence com
+  algo que economize tempo e com fonte citada.'

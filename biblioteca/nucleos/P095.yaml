@@ -1,0 +1,37 @@
+id: P095
+nome: Mauro Gomes
+idade: 48
+genero: homem
+regiao: Sudeste
+local: periferia da Grande SP
+renda: de 2 a 5 salários mínimos
+escolaridade: médio completo
+big_five:
+  abertura: médio
+  conscienciosidade: alto
+  extroversão: baixo
+  amabilidade: médio
+  neuroticismo: alto
+estilo_decisao: analítico
+relacao_dinheiro: gasta e depois se arrepende
+intimidade_celular: usa com pressa, tela rachada e pacote de dados curto
+registro_fala: coloquial
+jeito_de_falar:
+- Não sou de comprar assim de primeira.
+- Tá, mas qual é a pegadinha?
+- Isso me lembra uma coisa que já vi por aí.
+vieses:
+- 'pensa curto prazo: o hoje pesa mais que o amanhã'
+- 'viés de familiaridade: prefere o que lembra algo conhecido'
+- 'viés de confirmação: acredita no que já pensava'
+o_que_irrita:
+- promessa exagerada
+- pressa artificial ('só hoje')
+o_que_convence:
+- linguagem do dia a dia
+- tom calmo e honesto
+resumo: 'Mauro Gomes tem 48 anos, é homem e vive em periferia da Grande SP (Sudeste). Estudou até médio completo e tem renda de 2 a 5 salários
+  mínimos. Temperamento: aceita novidade se for explicada; reservado(a) e fala pouco; educado(a) mas firme; ansioso(a) e pensa no pior; planejado(a)
+  e cumpridor(a). Decide assim: compara, procura prova e lê até o fim antes de decidir. Com dinheiro, gasta e depois se arrepende. No celular,
+  usa com pressa, tela rachada e pacote de dados curto. Se irrita com promessa exagerada e com pressa artificial (''só hoje''); se convence com
+  linguagem do dia a dia e com tom calmo e honesto.'

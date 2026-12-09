@@ -1,0 +1,36 @@
+id: P049
+nome: Osvaldo Ferreira
+idade: 25
+genero: homem
+regiao: Nordeste
+local: São Luís
+renda: de 5 a 10 salários mínimos
+escolaridade: médio completo
+big_five:
+  abertura: baixo
+  conscienciosidade: alto
+  extroversão: baixo
+  amabilidade: baixo
+  neuroticismo: médio
+estilo_decisao: tradicional
+relacao_dinheiro: evita comprar pela internet por medo de golpe
+intimidade_celular: usa só para WhatsApp e ligações
+registro_fala: jovem
+jeito_de_falar:
+- Mano, caiu no tédio nos primeiros segundos.
+- Tipo, qual é a ideia disso?
+- Sinceramente, achei cringe.
+vieses:
+- 'prova social: precisa ver depoimentos'
+- 'viés de confirmação: acredita no que já pensava'
+o_que_irrita:
+- demora para chegar ao ponto
+- pressa artificial ('só hoje')
+o_que_convence:
+- preço claro desde o início
+- ver o resultado antes de pagar
+resumo: 'Osvaldo Ferreira tem 25 anos, é homem e vive em São Luís (Nordeste). Estudou até médio completo e tem renda de 5 a 10 salários mínimos.
+  Temperamento: prefere o conhecido e desconfia de novidade; reservado(a) e fala pouco; direto(a) e crítico(a), não poupa palavra; se preocupa
+  na medida; planejado(a) e cumpridor(a). Decide assim: prefere o que já conhece e resiste a mudar de hábito. Com dinheiro, evita comprar pela
+  internet por medo de golpe. No celular, usa só para WhatsApp e ligações. Se irrita com demora para chegar ao ponto e com pressa artificial (''só
+  hoje''); se convence com preço claro desde o início e com ver o resultado antes de pagar.'

@@ -1,0 +1,36 @@
+id: P066
+nome: Moisés Correia
+idade: 48
+genero: homem
+regiao: Sudeste
+local: interior de Minas Gerais
+renda: até 1 salário mínimo
+escolaridade: médio completo
+big_five:
+  abertura: baixo
+  conscienciosidade: baixo
+  extroversão: baixo
+  amabilidade: médio
+  neuroticismo: alto
+estilo_decisao: econômico
+relacao_dinheiro: paga mais por qualidade e garantia
+intimidade_celular: usa só para WhatsApp e ligações
+registro_fala: popular
+jeito_de_falar:
+- Eita, tá meio complicado pra mim.
+- Fala sério, quanto é que custa isso?
+- Não tenho tempo pra ficar lendo isso tudo.
+vieses:
+- 'pensa curto prazo: o hoje pesa mais que o amanhã'
+- 'efeito manada: confia no que muita gente aprova'
+o_que_irrita:
+- propaganda barulhenta
+- propaganda enganosa
+o_que_convence:
+- algo que economize tempo
+- autoridade reconhecida no assunto
+resumo: 'Moisés Correia tem 48 anos, é homem e vive em interior de Minas Gerais (Sudeste). Estudou até médio completo e tem renda até 1 salário
+  mínimo. Temperamento: prefere o conhecido e desconfia de novidade; reservado(a) e fala pouco; educado(a) mas firme; ansioso(a) e pensa no pior;
+  improvisa e deixa para depois. Decide assim: olha o preço primeiro e só compra com desconto ou parcelado. Com dinheiro, paga mais por qualidade
+  e garantia. No celular, usa só para WhatsApp e ligações. Se irrita com propaganda barulhenta e com propaganda enganosa; se convence com algo
+  que economize tempo e com autoridade reconhecida no assunto.'

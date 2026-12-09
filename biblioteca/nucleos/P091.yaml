@@ -1,0 +1,36 @@
+id: P091
+nome: João Lopes
+idade: 69
+genero: homem
+regiao: Sul
+local: Curitiba
+renda: até 1 salário mínimo
+escolaridade: superior completo
+big_five:
+  abertura: alto
+  conscienciosidade: baixo
+  extroversão: médio
+  amabilidade: alto
+  neuroticismo: médio
+estilo_decisao: imediatista
+relacao_dinheiro: só compra parcelado ou com desconto
+intimidade_celular: usa só para WhatsApp e ligações
+registro_fala: coloquial
+jeito_de_falar:
+- Não sou de comprar assim de primeira.
+- Ficou meio confuso, pra ser sincero(a).
+- Tá, mas qual é a pegadinha?
+vieses:
+- ceticismo geral com propaganda
+- 'pessimismo: espera o pior de tudo que é online'
+o_que_irrita:
+- falar bonito sem dizer nada
+- texto longo demais
+o_que_convence:
+- autoridade reconhecida no assunto
+- linguagem do dia a dia
+resumo: 'João Lopes tem 69 anos, é homem e vive em Curitiba (Sul). Estudou até superior completo e tem renda até 1 salário mínimo. Temperamento:
+  curioso(a), gosta de experimentar; sociável com quem conhece; gentil e evita conflito; se preocupa na medida; improvisa e deixa para depois.
+  Decide assim: quer resultado agora e perde a paciência com enrolação. Com dinheiro, só compra parcelado ou com desconto. No celular, usa só
+  para WhatsApp e ligações. Se irrita com falar bonito sem dizer nada e com texto longo demais; se convence com autoridade reconhecida no assunto
+  e com linguagem do dia a dia.'

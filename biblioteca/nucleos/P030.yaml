@@ -1,0 +1,37 @@
+id: P030
+nome: Sandra Pereira
+idade: 51
+genero: mulher
+regiao: Centro-Oeste
+local: Cuiabá
+renda: de 2 a 5 salários mínimos
+escolaridade: médio completo
+big_five:
+  abertura: alto
+  conscienciosidade: alto
+  extroversão: alto
+  amabilidade: médio
+  neuroticismo: baixo
+estilo_decisao: impulsivo
+relacao_dinheiro: paga mais por qualidade e garantia
+intimidade_celular: usa o dia todo e rola sem parar
+registro_fala: coloquial
+jeito_de_falar:
+- Não sou de comprar assim de primeira.
+- Tá, mas qual é a pegadinha?
+- Isso me lembra uma coisa que já vi por aí.
+vieses:
+- 'otimismo: acha que com ele(a) vai dar certo'
+- 'status quo: prefere não mudar nada'
+- ceticismo geral com propaganda
+o_que_irrita:
+- falar bonito sem dizer nada
+- promessa exagerada
+o_que_convence:
+- tom calmo e honesto
+- número concreto e verificável
+resumo: 'Sandra Pereira tem 51 anos, é mulher e vive em Cuiabá (Centro-Oeste). Estudou até médio completo e tem renda de 2 a 5 salários mínimos.
+  Temperamento: curioso(a), gosta de experimentar; comunicativo(a) e cheio(a) de contatos; educado(a) mas firme; calmo(a) e tranquilo(a) com risco;
+  planejado(a) e cumpridor(a). Decide assim: decide rápido pelo primeiro impacto, sem ler tudo. Com dinheiro, paga mais por qualidade e garantia.
+  No celular, usa o dia todo e rola sem parar. Se irrita com falar bonito sem dizer nada e com promessa exagerada; se convence com tom calmo e
+  honesto e com número concreto e verificável.'

@@ -1,0 +1,37 @@
+id: P099
+nome: Otávio Oliveira
+idade: 18
+genero: homem
+regiao: Centro-Oeste
+local: Brasília (Plano Piloto)
+renda: até 1 salário mínimo
+escolaridade: médio completo
+big_five:
+  abertura: médio
+  conscienciosidade: alto
+  extroversão: alto
+  amabilidade: médio
+  neuroticismo: baixo
+estilo_decisao: impulsivo
+relacao_dinheiro: conta cada centavo e anota os gastos
+intimidade_celular: usa o dia todo e rola sem parar
+registro_fala: jovem
+jeito_de_falar:
+- Pra mim tá meio fake.
+- Se não prender em 2 segundos eu passo.
+- Sinceramente, achei cringe.
+vieses:
+- 'efeito manada: confia no que muita gente aprova'
+- 'viés de gênero e idade: acha que ''isso não é pra mim'''
+- 'viés de escassez: reage a ''últimas vagas'''
+o_que_irrita:
+- propaganda enganosa
+- pressa artificial ('só hoje')
+o_que_convence:
+- fonte citada
+- preço claro desde o início
+resumo: 'Otávio Oliveira tem 18 anos, é homem e vive em Brasília (Plano Piloto) (Centro-Oeste). Estudou até médio completo e tem renda até 1 salário
+  mínimo. Temperamento: aceita novidade se for explicada; comunicativo(a) e cheio(a) de contatos; educado(a) mas firme; calmo(a) e tranquilo(a)
+  com risco; planejado(a) e cumpridor(a). Decide assim: decide rápido pelo primeiro impacto, sem ler tudo. Com dinheiro, conta cada centavo e
+  anota os gastos. No celular, usa o dia todo e rola sem parar. Se irrita com propaganda enganosa e com pressa artificial (''só hoje''); se convence
+  com fonte citada e com preço claro desde o início.'

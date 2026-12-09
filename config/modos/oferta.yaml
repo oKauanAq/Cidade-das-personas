@@ -1,0 +1,17 @@
+nome: oferta
+usa_imagem: false
+pergunta: >-
+  Você está decidindo se compraria este produto, pelo nome, preço e promessa descritos abaixo. Reaja como numa decisão real de compra rápida.
+material: nome do produto, promessa, preço, bônus e garantia (texto)
+campos:
+  - {nome: objecao, tipo: texto, desc: "o que faria você NÃO comprar, em 1 frase, escrita ANTES das notas"}
+  - {nome: clareza, tipo: nota, desc: "clareza da oferta: você entendeu o que recebe? (0 = nada, 10 = totalmente)"}
+  - {nome: preco_justo, tipo: nota, desc: "o preço parece justo para o que promete? (0 = absurdo, 10 = barato pelo que entrega)"}
+  - {nome: confianca, tipo: nota, desc: "confiança na oferta (0 = parece golpe, 10 = confio)"}
+  - {nome: compraria, tipo: bool, desc: "você compraria hoje? (true/false)"}
+  - {nome: confusao, tipo: texto, desc: "o trecho EXATO que confundiu ou soou contraditório (ou vazio)"}
+  - {nome: frase_que_prendeu, tipo: texto, desc: "a frase EXATA que mais convenceu (ou vazio)"}
+  - {nome: o_que_eu_faria_agora, tipo: texto, desc: "o que você faria agora: comprar, salvar, pedir indicação, ignorar (1 frase)"}
+  - {nome: justificativa, tipo: texto, desc: "2 frases citando o texto"}
+notas: [clareza, preco_justo, confianca]
+taxa: {campo: confianca, limiar: 7, rotulo: "confia na oferta (confiança ≥7)"}

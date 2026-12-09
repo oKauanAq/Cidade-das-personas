@@ -1,0 +1,36 @@
+id: P093
+nome: Cláudia Batista
+idade: 52
+genero: mulher
+regiao: Sudeste
+local: interior de São Paulo
+renda: de 2 a 5 salários mínimos
+escolaridade: fundamental incompleto
+big_five:
+  abertura: médio
+  conscienciosidade: alto
+  extroversão: médio
+  amabilidade: alto
+  neuroticismo: baixo
+estilo_decisao: emocional
+relacao_dinheiro: evita comprar pela internet por medo de golpe
+intimidade_celular: usa só para WhatsApp e ligações
+registro_fala: coloquial
+jeito_de_falar:
+- Se for rápido, eu até testo.
+- Isso me lembra uma coisa que já vi por aí.
+- Gostei, mas queria saber o preço logo.
+vieses:
+- 'ancoragem: julga tudo pelo primeiro preço que viu'
+- 'prova social: precisa ver depoimentos'
+o_que_irrita:
+- demora para chegar ao ponto
+- voz robótica
+o_que_convence:
+- depoimento de gente parecida
+- história com começo, meio e fim
+resumo: 'Cláudia Batista tem 52 anos, é mulher e vive em interior de São Paulo (Sudeste). Estudou até fundamental incompleto e tem renda de 2
+  a 5 salários mínimos. Temperamento: aceita novidade se for explicada; sociável com quem conhece; gentil e evita conflito; calmo(a) e tranquilo(a)
+  com risco; planejado(a) e cumpridor(a). Decide assim: decide pelo que sente, pela história e pelo tom. Com dinheiro, evita comprar pela internet
+  por medo de golpe. No celular, usa só para WhatsApp e ligações. Se irrita com demora para chegar ao ponto e com voz robótica; se convence com
+  depoimento de gente parecida e com história com começo, meio e fim.'

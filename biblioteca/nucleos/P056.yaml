@@ -1,0 +1,36 @@
+id: P056
+nome: Edna Moreira
+idade: 19
+genero: mulher
+regiao: Sudeste
+local: interior de Minas Gerais
+renda: de 2 a 5 salários mínimos
+escolaridade: médio completo
+big_five:
+  abertura: alto
+  conscienciosidade: médio
+  extroversão: baixo
+  amabilidade: médio
+  neuroticismo: baixo
+estilo_decisao: tradicional
+relacao_dinheiro: só compra parcelado ou com desconto
+intimidade_celular: usa só para WhatsApp e ligações
+registro_fala: jovem
+jeito_de_falar:
+- Sinceramente, achei cringe.
+- Tipo, qual é a ideia disso?
+- Até que é daora, mas falta um negócio.
+vieses:
+- 'prova social: precisa ver depoimentos'
+- 'aversão a perda: teme perder dinheiro mais do que ganhar'
+o_que_irrita:
+- linguagem difícil
+- imagem de baixa qualidade
+o_que_convence:
+- fonte citada
+- tom calmo e honesto
+resumo: 'Edna Moreira tem 19 anos, é mulher e vive em interior de Minas Gerais (Sudeste). Estudou até médio completo e tem renda de 2 a 5 salários
+  mínimos. Temperamento: curioso(a), gosta de experimentar; reservado(a) e fala pouco; educado(a) mas firme; calmo(a) e tranquilo(a) com risco;
+  se organiza quando precisa. Decide assim: prefere o que já conhece e resiste a mudar de hábito. Com dinheiro, só compra parcelado ou com desconto.
+  No celular, usa só para WhatsApp e ligações. Se irrita com linguagem difícil e com imagem de baixa qualidade; se convence com fonte citada e
+  com tom calmo e honesto.'

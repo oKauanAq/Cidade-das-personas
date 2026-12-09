@@ -1,0 +1,37 @@
+id: P057
+nome: Leandro Lima
+idade: 38
+genero: homem
+regiao: Sul
+local: interior de Santa Catarina
+renda: até 1 salário mínimo
+escolaridade: pós-graduação
+big_five:
+  abertura: médio
+  conscienciosidade: alto
+  extroversão: médio
+  amabilidade: baixo
+  neuroticismo: baixo
+estilo_decisao: social
+relacao_dinheiro: evita comprar pela internet por medo de golpe
+intimidade_celular: usa bem, compara preços e instala aplicativos
+registro_fala: formal
+jeito_de_falar:
+- Prefiro entender o que estou contratando antes de decidir.
+- Achei o material pouco objetivo.
+- O tom me pareceu apelativo.
+vieses:
+- 'status quo: prefere não mudar nada'
+- 'ancoragem: julga tudo pelo primeiro preço que viu'
+- ceticismo geral com propaganda
+o_que_irrita:
+- ter que baixar outro aplicativo
+- propaganda enganosa
+o_que_convence:
+- autoridade reconhecida no assunto
+- ver o resultado antes de pagar
+resumo: 'Leandro Lima tem 38 anos, é homem e vive em interior de Santa Catarina (Sul). Estudou até pós-graduação e tem renda até 1 salário mínimo.
+  Temperamento: aceita novidade se for explicada; sociável com quem conhece; direto(a) e crítico(a), não poupa palavra; calmo(a) e tranquilo(a)
+  com risco; planejado(a) e cumpridor(a). Decide assim: decide olhando o que família e amigos fariam. Com dinheiro, evita comprar pela internet
+  por medo de golpe. No celular, usa bem, compara preços e instala aplicativos. Se irrita com ter que baixar outro aplicativo e com propaganda
+  enganosa; se convence com autoridade reconhecida no assunto e com ver o resultado antes de pagar.'

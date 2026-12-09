@@ -1,0 +1,20 @@
+# Orçamento de IA do painel v2 (ERS-v2 seção 8.2). A decisão "usar mais ou menos Claude" é NOSSA: muda aqui, não no código.
+claude:
+  conta: conta-padrao              # nome da conta usada nas chamadas automáticas
+  limite_semana_pct: 80            # conta2 acima disto na semana => troca automática para SÓ GRÁTIS
+  limite_sessao_pct: 90            # janela de 5 h acima disto => só grátis nesta rodada
+  so_gratis: false                 # true = nunca usa Claude (igual a --so-gratis)
+  sala_claude: true                # sala de debate (12 + moderador + verificador) no Claude
+  fase1_fracao: 0.10               # fatia da fase 1 no Claude (~10%)
+  teto_chamadas_rodada: 120        # trava de segurança: acima disto a sala cai para grátis
+sala:
+  tamanho: 12
+  desempenho_minimo: 7             # candidata = desempenho >= 7
+  max_candidatas_sem_eliminatoria: 20   # acima disto: rodada eliminatória até `tamanho`
+  min_a_favor: 4
+  min_contra: 4
+  min_ceticos: 2
+juiz:
+  preferido: claude                # quem dá a nota de desempenho (parte subjetiva: coerência e especificidade)
+  reserva: groq
+  lote: 10

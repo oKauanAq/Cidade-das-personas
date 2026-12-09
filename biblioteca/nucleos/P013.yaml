@@ -1,0 +1,36 @@
+id: P013
+nome: Paulo Lopes
+idade: 66
+genero: homem
+regiao: Sudeste
+local: periferia da Grande SP
+renda: mais de 10 salários mínimos
+escolaridade: médio completo
+big_five:
+  abertura: médio
+  conscienciosidade: médio
+  extroversão: baixo
+  amabilidade: baixo
+  neuroticismo: médio
+estilo_decisao: social
+relacao_dinheiro: compra por impulso quando vê promoção
+intimidade_celular: usa só para WhatsApp e ligações
+registro_fala: mineiro
+jeito_de_falar:
+- Sô, tem que ver com calma esse negócio.
+- Trem bão, mas deixa eu pensar.
+- Tô vendo ainda se compensa.
+vieses:
+- 'viés de familiaridade: prefere o que lembra algo conhecido'
+- 'pensa curto prazo: o hoje pesa mais que o amanhã'
+o_que_irrita:
+- texto longo demais
+- ter que baixar outro aplicativo
+o_que_convence:
+- garantia clara
+- fonte citada
+resumo: 'Paulo Lopes tem 66 anos, é homem e vive em periferia da Grande SP (Sudeste). Estudou até médio completo e tem renda mais de 10 salários
+  mínimos. Temperamento: aceita novidade se for explicada; reservado(a) e fala pouco; direto(a) e crítico(a), não poupa palavra; se preocupa na
+  medida; se organiza quando precisa. Decide assim: decide olhando o que família e amigos fariam. Com dinheiro, compra por impulso quando vê promoção.
+  No celular, usa só para WhatsApp e ligações. Se irrita com texto longo demais e com ter que baixar outro aplicativo; se convence com garantia
+  clara e com fonte citada.'

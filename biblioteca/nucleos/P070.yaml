@@ -1,0 +1,36 @@
+id: P070
+nome: Roberto Batista
+idade: 32
+genero: homem
+regiao: Sul
+local: interior do Rio Grande do Sul
+renda: de 1 a 2 salários mínimos
+escolaridade: médio completo
+big_five:
+  abertura: médio
+  conscienciosidade: alto
+  extroversão: baixo
+  amabilidade: baixo
+  neuroticismo: médio
+estilo_decisao: emocional
+relacao_dinheiro: só compra parcelado ou com desconto
+intimidade_celular: usa com pressa, tela rachada e pacote de dados curto
+registro_fala: sulista
+jeito_de_falar:
+- Barbaridade, é muita informação.
+- Prefiro ver direito antes de decidir.
+- Bah, isso aí tem que ter prova, tchê.
+vieses:
+- 'viés de familiaridade: prefere o que lembra algo conhecido'
+- 'ancoragem: julga tudo pelo primeiro preço que viu'
+o_que_irrita:
+- falar bonito sem dizer nada
+- ter que baixar outro aplicativo
+o_que_convence:
+- indicação de alguém de confiança
+- história com começo, meio e fim
+resumo: 'Roberto Batista tem 32 anos, é homem e vive em interior do Rio Grande do Sul (Sul). Estudou até médio completo e tem renda de 1 a 2 salários
+  mínimos. Temperamento: aceita novidade se for explicada; reservado(a) e fala pouco; direto(a) e crítico(a), não poupa palavra; se preocupa na
+  medida; planejado(a) e cumpridor(a). Decide assim: decide pelo que sente, pela história e pelo tom. Com dinheiro, só compra parcelado ou com
+  desconto. No celular, usa com pressa, tela rachada e pacote de dados curto. Se irrita com falar bonito sem dizer nada e com ter que baixar outro
+  aplicativo; se convence com indicação de alguém de confiança e com história com começo, meio e fim.'

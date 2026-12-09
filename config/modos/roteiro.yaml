@@ -1,0 +1,17 @@
+nome: roteiro
+usa_imagem: true      # 09/12: antes false (por isso a rodada v1 teve 0/20 imagens). Sem imagem na entrada, o painel segue só com texto e avisa.
+pergunta: >-
+  Você está rolando vídeos curtos (Reels/TikTok) e começa a ouvir/ver este vídeo (roteiro falado abaixo, com a legenda do post, quando houver).
+  Você continuaria vendo depois do 1º segundo? Até onde?
+material: roteiro falado do vídeo curto + legenda do post (+ descrição do quadro 0, quando houver)
+campos:
+  - {nome: objecao, tipo: texto, desc: "o que faria você sair do vídeo, em 1 frase, escrita ANTES das notas"}
+  - {nome: retencao, tipo: nota, desc: "retenção prevista: quanto do vídeo você assistiria (0 = sai no 1º segundo, 10 = vai até o fim)"}
+  - {nome: parou_em, tipo: texto, desc: "a frase EXATA do roteiro em que você sairia (ou 'assisti até o fim')"}
+  - {nome: comentaria, tipo: bool, desc: "você comentaria? (true/false)"}
+  - {nome: salvaria, tipo: bool, desc: "você salvaria ou compartilharia? (true/false)"}
+  - {nome: frase_que_prendeu, tipo: texto, desc: "a frase EXATA do roteiro que mais prendeu (ou vazio)"}
+  - {nome: confusao, tipo: texto, desc: "o trecho EXATO que confundiu (ou vazio)"}
+  - {nome: justificativa, tipo: texto, desc: "2 frases citando o roteiro"}
+notas: [retencao]
+taxa: {campo: retencao, limiar: 7, rotulo: "assistiria até o fim (retenção ≥7)"}

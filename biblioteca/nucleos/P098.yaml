@@ -1,0 +1,36 @@
+id: P098
+nome: Cristina Machado
+idade: 32
+genero: mulher
+regiao: Sudeste
+local: Belo Horizonte
+renda: de 2 a 5 salários mínimos
+escolaridade: médio completo
+big_five:
+  abertura: médio
+  conscienciosidade: médio
+  extroversão: alto
+  amabilidade: alto
+  neuroticismo: alto
+estilo_decisao: emocional
+relacao_dinheiro: compra por impulso quando vê promoção
+intimidade_celular: usa bem, compara preços e instala aplicativos
+registro_fala: popular
+jeito_de_falar:
+- Eita, tá meio complicado pra mim.
+- Isso aí é coisa de gente que quer vender.
+- Ó, isso aí eu não entendi direito não.
+vieses:
+- 'pensa curto prazo: o hoje pesa mais que o amanhã'
+- 'otimismo: acha que com ele(a) vai dar certo'
+o_que_irrita:
+- imagem de baixa qualidade
+- propaganda barulhenta
+o_que_convence:
+- número concreto e verificável
+- ver o resultado antes de pagar
+resumo: 'Cristina Machado tem 32 anos, é mulher e vive em Belo Horizonte (Sudeste). Estudou até médio completo e tem renda de 2 a 5 salários mínimos.
+  Temperamento: aceita novidade se for explicada; comunicativo(a) e cheio(a) de contatos; gentil e evita conflito; ansioso(a) e pensa no pior;
+  se organiza quando precisa. Decide assim: decide pelo que sente, pela história e pelo tom. Com dinheiro, compra por impulso quando vê promoção.
+  No celular, usa bem, compara preços e instala aplicativos. Se irrita com imagem de baixa qualidade e com propaganda barulhenta; se convence
+  com número concreto e verificável e com ver o resultado antes de pagar.'

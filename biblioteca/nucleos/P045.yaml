@@ -1,0 +1,37 @@
+id: P045
+nome: Tereza Moura
+idade: 53
+genero: mulher
+regiao: Sudeste
+local: interior de Minas Gerais
+renda: de 2 a 5 salários mínimos
+escolaridade: superior completo
+big_five:
+  abertura: baixo
+  conscienciosidade: alto
+  extroversão: alto
+  amabilidade: baixo
+  neuroticismo: alto
+estilo_decisao: analítico
+relacao_dinheiro: compra por impulso quando vê promoção
+intimidade_celular: usa com pressa, tela rachada e pacote de dados curto
+registro_fala: formal
+jeito_de_falar:
+- O tom me pareceu apelativo.
+- Seria útil ter a fonte dessa informação.
+- Há exagero na promessa.
+vieses:
+- 'pensa curto prazo: o hoje pesa mais que o amanhã'
+- ceticismo geral com propaganda
+- 'ancoragem: julga tudo pelo primeiro preço que viu'
+o_que_irrita:
+- falar bonito sem dizer nada
+- promessa exagerada
+o_que_convence:
+- fonte citada
+- ver o resultado antes de pagar
+resumo: 'Tereza Moura tem 53 anos, é mulher e vive em interior de Minas Gerais (Sudeste). Estudou até superior completo e tem renda de 2 a 5 salários
+  mínimos. Temperamento: prefere o conhecido e desconfia de novidade; comunicativo(a) e cheio(a) de contatos; direto(a) e crítico(a), não poupa
+  palavra; ansioso(a) e pensa no pior; planejado(a) e cumpridor(a). Decide assim: compara, procura prova e lê até o fim antes de decidir. Com
+  dinheiro, compra por impulso quando vê promoção. No celular, usa com pressa, tela rachada e pacote de dados curto. Se irrita com falar bonito
+  sem dizer nada e com promessa exagerada; se convence com fonte citada e com ver o resultado antes de pagar.'

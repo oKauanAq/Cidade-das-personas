@@ -1,0 +1,37 @@
+id: P025
+nome: Pedro Campos
+idade: 25
+genero: homem
+regiao: Nordeste
+local: interior da Bahia
+renda: de 5 a 10 salários mínimos
+escolaridade: médio completo
+big_five:
+  abertura: baixo
+  conscienciosidade: alto
+  extroversão: baixo
+  amabilidade: alto
+  neuroticismo: médio
+estilo_decisao: econômico
+relacao_dinheiro: só compra parcelado ou com desconto
+intimidade_celular: usa com pressa, tela rachada e pacote de dados curto
+registro_fala: jovem
+jeito_de_falar:
+- Se não prender em 2 segundos eu passo.
+- Pra mim tá meio fake.
+- Tipo, qual é a ideia disso?
+vieses:
+- 'viés de confirmação: acredita no que já pensava'
+- 'ancoragem: julga tudo pelo primeiro preço que viu'
+- 'pensa curto prazo: o hoje pesa mais que o amanhã'
+o_que_irrita:
+- texto longo demais
+- imagem de baixa qualidade
+o_que_convence:
+- demonstração rápida
+- algo que economize tempo
+resumo: 'Pedro Campos tem 25 anos, é homem e vive em interior da Bahia (Nordeste). Estudou até médio completo e tem renda de 5 a 10 salários mínimos.
+  Temperamento: prefere o conhecido e desconfia de novidade; reservado(a) e fala pouco; gentil e evita conflito; se preocupa na medida; planejado(a)
+  e cumpridor(a). Decide assim: olha o preço primeiro e só compra com desconto ou parcelado. Com dinheiro, só compra parcelado ou com desconto.
+  No celular, usa com pressa, tela rachada e pacote de dados curto. Se irrita com texto longo demais e com imagem de baixa qualidade; se convence
+  com demonstração rápida e com algo que economize tempo.'

@@ -1,0 +1,37 @@
+id: P018
+nome: Gabriela Almeida
+idade: 31
+genero: mulher
+regiao: Centro-Oeste
+local: Brasília (Plano Piloto)
+renda: de 1 a 2 salários mínimos
+escolaridade: médio completo
+big_five:
+  abertura: médio
+  conscienciosidade: médio
+  extroversão: médio
+  amabilidade: alto
+  neuroticismo: alto
+estilo_decisao: tradicional
+relacao_dinheiro: gasta e depois se arrepende
+intimidade_celular: usa pouco e prefere ligar
+registro_fala: coloquial
+jeito_de_falar:
+- Se for rápido, eu até testo.
+- Não sou de comprar assim de primeira.
+- Gostei, mas queria saber o preço logo.
+vieses:
+- 'pensa curto prazo: o hoje pesa mais que o amanhã'
+- ceticismo geral com propaganda
+- 'pessimismo: espera o pior de tudo que é online'
+o_que_irrita:
+- falar bonito sem dizer nada
+- propaganda enganosa
+o_que_convence:
+- tom calmo e honesto
+- garantia clara
+resumo: 'Gabriela Almeida tem 31 anos, é mulher e vive em Brasília (Plano Piloto) (Centro-Oeste). Estudou até médio completo e tem renda de 1
+  a 2 salários mínimos. Temperamento: aceita novidade se for explicada; sociável com quem conhece; gentil e evita conflito; ansioso(a) e pensa
+  no pior; se organiza quando precisa. Decide assim: prefere o que já conhece e resiste a mudar de hábito. Com dinheiro, gasta e depois se arrepende.
+  No celular, usa pouco e prefere ligar. Se irrita com falar bonito sem dizer nada e com propaganda enganosa; se convence com tom calmo e honesto
+  e com garantia clara.'

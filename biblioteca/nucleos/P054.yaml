@@ -1,0 +1,37 @@
+id: P054
+nome: Cleber Cavalcante
+idade: 36
+genero: homem
+regiao: Sudeste
+local: Espírito Santo
+renda: de 5 a 10 salários mínimos
+escolaridade: superior completo
+big_five:
+  abertura: baixo
+  conscienciosidade: alto
+  extroversão: baixo
+  amabilidade: alto
+  neuroticismo: baixo
+estilo_decisao: econômico
+relacao_dinheiro: gasta e depois se arrepende
+intimidade_celular: usa com pressa, tela rachada e pacote de dados curto
+registro_fala: formal
+jeito_de_falar:
+- Prefiro entender o que estou contratando antes de decidir.
+- Achei o material pouco objetivo.
+- A proposta é razoável, mas faltam critérios claros.
+vieses:
+- 'autoridade: cede a quem parece especialista'
+- 'pessimismo: espera o pior de tudo que é online'
+- 'ancoragem: julga tudo pelo primeiro preço que viu'
+o_que_irrita:
+- linguagem difícil
+- imagem de baixa qualidade
+o_que_convence:
+- demonstração rápida
+- depoimento de gente parecida
+resumo: 'Cleber Cavalcante tem 36 anos, é homem e vive em Espírito Santo (Sudeste). Estudou até superior completo e tem renda de 5 a 10 salários
+  mínimos. Temperamento: prefere o conhecido e desconfia de novidade; reservado(a) e fala pouco; gentil e evita conflito; calmo(a) e tranquilo(a)
+  com risco; planejado(a) e cumpridor(a). Decide assim: olha o preço primeiro e só compra com desconto ou parcelado. Com dinheiro, gasta e depois
+  se arrepende. No celular, usa com pressa, tela rachada e pacote de dados curto. Se irrita com linguagem difícil e com imagem de baixa qualidade;
+  se convence com demonstração rápida e com depoimento de gente parecida.'

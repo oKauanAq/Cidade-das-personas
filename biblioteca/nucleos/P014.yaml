@@ -1,0 +1,36 @@
+id: P014
+nome: Diego Teixeira
+idade: 40
+genero: homem
+regiao: Nordeste
+local: Maceió
+renda: até 1 salário mínimo
+escolaridade: médio completo
+big_five:
+  abertura: baixo
+  conscienciosidade: médio
+  extroversão: baixo
+  amabilidade: médio
+  neuroticismo: baixo
+estilo_decisao: analítico
+relacao_dinheiro: compra por impulso quando vê promoção
+intimidade_celular: usa só para WhatsApp e ligações
+registro_fala: nordestino
+jeito_de_falar:
+- Oxe, isso aí tá me parecendo conversa pra boi dormir.
+- Eita, o preço é que eu quero saber.
+- Visse, eu só acredito vendo.
+vieses:
+- 'status quo: prefere não mudar nada'
+- 'ancoragem: julga tudo pelo primeiro preço que viu'
+o_que_irrita:
+- texto longo demais
+- pressa artificial ('só hoje')
+o_que_convence:
+- tom calmo e honesto
+- linguagem do dia a dia
+resumo: 'Diego Teixeira tem 40 anos, é homem e vive em Maceió (Nordeste). Estudou até médio completo e tem renda até 1 salário mínimo. Temperamento:
+  prefere o conhecido e desconfia de novidade; reservado(a) e fala pouco; educado(a) mas firme; calmo(a) e tranquilo(a) com risco; se organiza
+  quando precisa. Decide assim: compara, procura prova e lê até o fim antes de decidir. Com dinheiro, compra por impulso quando vê promoção. No
+  celular, usa só para WhatsApp e ligações. Se irrita com texto longo demais e com pressa artificial (''só hoje''); se convence com tom calmo
+  e honesto e com linguagem do dia a dia.'

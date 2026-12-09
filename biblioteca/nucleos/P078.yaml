@@ -1,0 +1,37 @@
+id: P078
+nome: Lúcia Nunes
+idade: 21
+genero: mulher
+regiao: Sudeste
+local: interior de São Paulo
+renda: de 2 a 5 salários mínimos
+escolaridade: fundamental completo
+big_five:
+  abertura: baixo
+  conscienciosidade: alto
+  extroversão: alto
+  amabilidade: baixo
+  neuroticismo: baixo
+estilo_decisao: social
+relacao_dinheiro: conta cada centavo e anota os gastos
+intimidade_celular: usa pouco e prefere ligar
+registro_fala: coloquial
+jeito_de_falar:
+- Se for rápido, eu até testo.
+- Não sou de comprar assim de primeira.
+- Gostei, mas queria saber o preço logo.
+vieses:
+- 'autoridade: cede a quem parece especialista'
+- 'pensa curto prazo: o hoje pesa mais que o amanhã'
+- 'efeito manada: confia no que muita gente aprova'
+o_que_irrita:
+- propaganda enganosa
+- voz robótica
+o_que_convence:
+- ver o resultado antes de pagar
+- preço claro desde o início
+resumo: 'Lúcia Nunes tem 21 anos, é mulher e vive em interior de São Paulo (Sudeste). Estudou até fundamental completo e tem renda de 2 a 5 salários
+  mínimos. Temperamento: prefere o conhecido e desconfia de novidade; comunicativo(a) e cheio(a) de contatos; direto(a) e crítico(a), não poupa
+  palavra; calmo(a) e tranquilo(a) com risco; planejado(a) e cumpridor(a). Decide assim: decide olhando o que família e amigos fariam. Com dinheiro,
+  conta cada centavo e anota os gastos. No celular, usa pouco e prefere ligar. Se irrita com propaganda enganosa e com voz robótica; se convence
+  com ver o resultado antes de pagar e com preço claro desde o início.'

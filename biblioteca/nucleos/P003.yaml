@@ -1,0 +1,37 @@
+id: P003
+nome: Rosana Souza
+idade: 30
+genero: mulher
+regiao: Sudeste
+local: interior de São Paulo
+renda: mais de 10 salários mínimos
+escolaridade: superior incompleto
+big_five:
+  abertura: alto
+  conscienciosidade: médio
+  extroversão: médio
+  amabilidade: baixo
+  neuroticismo: baixo
+estilo_decisao: impulsivo
+relacao_dinheiro: compra por impulso quando vê promoção
+intimidade_celular: usa com pressa, tela rachada e pacote de dados curto
+registro_fala: mineiro
+jeito_de_falar:
+- Uai, mas é isso mesmo?
+- Não vou me apressar não, uai.
+- Trem bão, mas deixa eu pensar.
+vieses:
+- 'viés de familiaridade: prefere o que lembra algo conhecido'
+- 'ancoragem: julga tudo pelo primeiro preço que viu'
+- 'pensa curto prazo: o hoje pesa mais que o amanhã'
+o_que_irrita:
+- falta de preço
+- falar bonito sem dizer nada
+o_que_convence:
+- depoimento de gente parecida
+- história com começo, meio e fim
+resumo: 'Rosana Souza tem 30 anos, é mulher e vive em interior de São Paulo (Sudeste). Estudou até superior incompleto e tem renda mais de 10
+  salários mínimos. Temperamento: curioso(a), gosta de experimentar; sociável com quem conhece; direto(a) e crítico(a), não poupa palavra; calmo(a)
+  e tranquilo(a) com risco; se organiza quando precisa. Decide assim: decide rápido pelo primeiro impacto, sem ler tudo. Com dinheiro, compra
+  por impulso quando vê promoção. No celular, usa com pressa, tela rachada e pacote de dados curto. Se irrita com falta de preço e com falar bonito
+  sem dizer nada; se convence com depoimento de gente parecida e com história com começo, meio e fim.'

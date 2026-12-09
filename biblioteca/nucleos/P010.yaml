@@ -1,0 +1,37 @@
+id: P010
+nome: Cláudio Rocha
+idade: 30
+genero: homem
+regiao: Centro-Oeste
+local: Goiânia
+renda: de 1 a 2 salários mínimos
+escolaridade: médio incompleto
+big_five:
+  abertura: médio
+  conscienciosidade: médio
+  extroversão: alto
+  amabilidade: baixo
+  neuroticismo: alto
+estilo_decisao: tradicional
+relacao_dinheiro: só compra parcelado ou com desconto
+intimidade_celular: usa com pressa, tela rachada e pacote de dados curto
+registro_fala: coloquial
+jeito_de_falar:
+- Não sou de comprar assim de primeira.
+- Ficou meio confuso, pra ser sincero(a).
+- Se for rápido, eu até testo.
+vieses:
+- 'autoridade: cede a quem parece especialista'
+- 'prova social: precisa ver depoimentos'
+- ceticismo geral com propaganda
+o_que_irrita:
+- imagem de baixa qualidade
+- obrigação de cadastro
+o_que_convence:
+- explicação simples em poucas linhas
+- autoridade reconhecida no assunto
+resumo: 'Cláudio Rocha tem 30 anos, é homem e vive em Goiânia (Centro-Oeste). Estudou até médio incompleto e tem renda de 1 a 2 salários mínimos.
+  Temperamento: aceita novidade se for explicada; comunicativo(a) e cheio(a) de contatos; direto(a) e crítico(a), não poupa palavra; ansioso(a)
+  e pensa no pior; se organiza quando precisa. Decide assim: prefere o que já conhece e resiste a mudar de hábito. Com dinheiro, só compra parcelado
+  ou com desconto. No celular, usa com pressa, tela rachada e pacote de dados curto. Se irrita com imagem de baixa qualidade e com obrigação de
+  cadastro; se convence com explicação simples em poucas linhas e com autoridade reconhecida no assunto.'

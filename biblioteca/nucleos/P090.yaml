@@ -1,0 +1,36 @@
+id: P090
+nome: Cleber Souza
+idade: 18
+genero: homem
+regiao: Nordeste
+local: Natal
+renda: até 1 salário mínimo
+escolaridade: médio incompleto
+big_five:
+  abertura: baixo
+  conscienciosidade: baixo
+  extroversão: alto
+  amabilidade: baixo
+  neuroticismo: baixo
+estilo_decisao: desconfiado
+relacao_dinheiro: conta cada centavo e anota os gastos
+intimidade_celular: usa pouco e prefere ligar
+registro_fala: coloquial
+jeito_de_falar:
+- Ficou meio confuso, pra ser sincero(a).
+- Se for rápido, eu até testo.
+- Isso me lembra uma coisa que já vi por aí.
+vieses:
+- 'viés de familiaridade: prefere o que lembra algo conhecido'
+- 'prova social: precisa ver depoimentos'
+o_que_irrita:
+- obrigação de cadastro
+- falar bonito sem dizer nada
+o_que_convence:
+- algo que economize tempo
+- demonstração rápida
+resumo: 'Cleber Souza tem 18 anos, é homem e vive em Natal (Nordeste). Estudou até médio incompleto e tem renda até 1 salário mínimo. Temperamento:
+  prefere o conhecido e desconfia de novidade; comunicativo(a) e cheio(a) de contatos; direto(a) e crítico(a), não poupa palavra; calmo(a) e tranquilo(a)
+  com risco; improvisa e deixa para depois. Decide assim: assume que pode ser golpe até provarem o contrário. Com dinheiro, conta cada centavo
+  e anota os gastos. No celular, usa pouco e prefere ligar. Se irrita com obrigação de cadastro e com falar bonito sem dizer nada; se convence
+  com algo que economize tempo e com demonstração rápida.'

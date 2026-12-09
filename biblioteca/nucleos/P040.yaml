@@ -1,0 +1,36 @@
+id: P040
+nome: Antônio Freitas
+idade: 22
+genero: homem
+regiao: Nordeste
+local: Maceió
+renda: de 2 a 5 salários mínimos
+escolaridade: superior incompleto
+big_five:
+  abertura: médio
+  conscienciosidade: alto
+  extroversão: baixo
+  amabilidade: médio
+  neuroticismo: médio
+estilo_decisao: impulsivo
+relacao_dinheiro: evita comprar pela internet por medo de golpe
+intimidade_celular: usa bem, compara preços e instala aplicativos
+registro_fala: jovem
+jeito_de_falar:
+- Tipo, qual é a ideia disso?
+- Se não prender em 2 segundos eu passo.
+- Sinceramente, achei cringe.
+vieses:
+- 'pensa curto prazo: o hoje pesa mais que o amanhã'
+- 'viés de escassez: reage a ''últimas vagas'''
+o_que_irrita:
+- falar bonito sem dizer nada
+- promessa exagerada
+o_que_convence:
+- explicação simples em poucas linhas
+- fonte citada
+resumo: 'Antônio Freitas tem 22 anos, é homem e vive em Maceió (Nordeste). Estudou até superior incompleto e tem renda de 2 a 5 salários mínimos.
+  Temperamento: aceita novidade se for explicada; reservado(a) e fala pouco; educado(a) mas firme; se preocupa na medida; planejado(a) e cumpridor(a).
+  Decide assim: decide rápido pelo primeiro impacto, sem ler tudo. Com dinheiro, evita comprar pela internet por medo de golpe. No celular, usa
+  bem, compara preços e instala aplicativos. Se irrita com falar bonito sem dizer nada e com promessa exagerada; se convence com explicação simples
+  em poucas linhas e com fonte citada.'

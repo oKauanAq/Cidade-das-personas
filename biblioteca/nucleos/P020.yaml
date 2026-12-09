@@ -1,0 +1,37 @@
+id: P020
+nome: Mauro Farias
+idade: 59
+genero: homem
+regiao: Sudeste
+local: periferia da Grande SP
+renda: até 1 salário mínimo
+escolaridade: fundamental incompleto
+big_five:
+  abertura: médio
+  conscienciosidade: alto
+  extroversão: baixo
+  amabilidade: alto
+  neuroticismo: alto
+estilo_decisao: emocional
+relacao_dinheiro: gasta e depois se arrepende
+intimidade_celular: usa só para WhatsApp e ligações
+registro_fala: mineiro
+jeito_de_falar:
+- Não vou me apressar não, uai.
+- Trem bão, mas deixa eu pensar.
+- Tô vendo ainda se compensa.
+vieses:
+- 'ancoragem: julga tudo pelo primeiro preço que viu'
+- 'aversão a perda: teme perder dinheiro mais do que ganhar'
+- 'efeito manada: confia no que muita gente aprova'
+o_que_irrita:
+- texto longo demais
+- ser tratado(a) como bobo(a)
+o_que_convence:
+- ver o resultado antes de pagar
+- fonte citada
+resumo: 'Mauro Farias tem 59 anos, é homem e vive em periferia da Grande SP (Sudeste). Estudou até fundamental incompleto e tem renda até 1 salário
+  mínimo. Temperamento: aceita novidade se for explicada; reservado(a) e fala pouco; gentil e evita conflito; ansioso(a) e pensa no pior; planejado(a)
+  e cumpridor(a). Decide assim: decide pelo que sente, pela história e pelo tom. Com dinheiro, gasta e depois se arrepende. No celular, usa só
+  para WhatsApp e ligações. Se irrita com texto longo demais e com ser tratado(a) como bobo(a); se convence com ver o resultado antes de pagar
+  e com fonte citada.'

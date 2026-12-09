@@ -1,0 +1,12 @@
+# Coerência personalidade -> vestimenta: o estilo de decisão do núcleo escolhe a objeção típica do projeto
+# (palavras-chave procuradas no texto das objeções permitidas do segmento). Sem casamento, sorteia entre todas.
+estilo_objecao:
+  impulsivo:    ["já vi", "enrol", "demora", "chato", "pular", "passa direto"]
+  analítico:    ["fonte", "prova", "como funciona", "verdadeira", "dado", "confere", "tempo"]
+  social:       ["amigo", "família", "grupo", "compartilh", "o que vão pensar", "ninguém"]
+  desconfiado:  ["golpe", "confio", "confiança", "fonte", "sensacional", "exagero", "voz de computador", "voz de IA", "furo"]
+  econômico:    ["preço", "caro", "custa", "grátis", "pagar", "valor"]
+  emocional:    ["sinto", "desanima", "frio", "exagerad", "sensacional", "me incomoda"]
+  tradicional:  ["não é a minha", "religião", "sempre fiz", "planilha", "papel", "mudar"]
+  imediatista:  ["demora", "rápido", "tempo", "já", "agora", "pular"]
+renda_baixa_prefere_preco: true     # renda até 2 SM tende a objeção de preço quando o segmento tem uma

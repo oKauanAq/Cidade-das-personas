@@ -1,0 +1,17 @@
+nome: legenda
+usa_imagem: false
+pergunta: >-
+  Você acabou de ver um vídeo curto e lê a legenda do post abaixo. Reaja à legenda (comentar, salvar, seguir).
+material: legenda do post + hashtags
+campos:
+  - {nome: objecao, tipo: texto, desc: "o que na legenda te faz ignorar, em 1 frase, ANTES das notas"}
+  - {nome: clareza, tipo: nota, desc: "a legenda é clara e rápida de ler? (0-10)"}
+  - {nome: vontade_de_interagir, tipo: nota, desc: "vontade de comentar, salvar ou compartilhar (0-10)"}
+  - {nome: confianca, tipo: nota, desc: "o tom parece honesto, sem exagero? (0-10)"}
+  - {nome: comentaria, tipo: bool, desc: "você comentaria? (true/false)"}
+  - {nome: confusao, tipo: texto, desc: "o trecho EXATO que confundiu (ou vazio)"}
+  - {nome: frase_que_prendeu, tipo: texto, desc: "a frase EXATA que mais prendeu (ou vazio)"}
+  - {nome: o_que_eu_faria_agora, tipo: texto, desc: "o que você faria depois de ler (1 frase)"}
+  - {nome: justificativa, tipo: texto, desc: "2 frases citando a legenda"}
+notas: [clareza, vontade_de_interagir, confianca]
+taxa: {campo: vontade_de_interagir, limiar: 7, rotulo: "vontade de interagir (≥7)"}

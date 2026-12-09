@@ -1,0 +1,36 @@
+id: P044
+nome: Fátima Ribeiro
+idade: 22
+genero: mulher
+regiao: Sudeste
+local: Belo Horizonte
+renda: de 2 a 5 salários mínimos
+escolaridade: fundamental completo
+big_five:
+  abertura: alto
+  conscienciosidade: médio
+  extroversão: médio
+  amabilidade: alto
+  neuroticismo: médio
+estilo_decisao: social
+relacao_dinheiro: evita comprar pela internet por medo de golpe
+intimidade_celular: usa com pressa, tela rachada e pacote de dados curto
+registro_fala: jovem
+jeito_de_falar:
+- Mano, caiu no tédio nos primeiros segundos.
+- Sinceramente, achei cringe.
+- Se não prender em 2 segundos eu passo.
+vieses:
+- 'viés de gênero e idade: acha que ''isso não é pra mim'''
+- 'pensa curto prazo: o hoje pesa mais que o amanhã'
+o_que_irrita:
+- texto longo demais
+- voz robótica
+o_que_convence:
+- algo que economize tempo
+- demonstração rápida
+resumo: 'Fátima Ribeiro tem 22 anos, é mulher e vive em Belo Horizonte (Sudeste). Estudou até fundamental completo e tem renda de 2 a 5 salários
+  mínimos. Temperamento: curioso(a), gosta de experimentar; sociável com quem conhece; gentil e evita conflito; se preocupa na medida; se organiza
+  quando precisa. Decide assim: decide olhando o que família e amigos fariam. Com dinheiro, evita comprar pela internet por medo de golpe. No
+  celular, usa com pressa, tela rachada e pacote de dados curto. Se irrita com texto longo demais e com voz robótica; se convence com algo que
+  economize tempo e com demonstração rápida.'

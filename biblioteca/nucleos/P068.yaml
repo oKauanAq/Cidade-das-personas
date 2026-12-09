@@ -1,0 +1,36 @@
+id: P068
+nome: Marcos Pinto
+idade: 41
+genero: homem
+regiao: Sudeste
+local: Belo Horizonte
+renda: mais de 10 salários mínimos
+escolaridade: médio completo
+big_five:
+  abertura: médio
+  conscienciosidade: baixo
+  extroversão: médio
+  amabilidade: alto
+  neuroticismo: baixo
+estilo_decisao: imediatista
+relacao_dinheiro: conta cada centavo e anota os gastos
+intimidade_celular: usa com pressa, tela rachada e pacote de dados curto
+registro_fala: coloquial
+jeito_de_falar:
+- Isso me lembra uma coisa que já vi por aí.
+- Tá, mas qual é a pegadinha?
+- Gostei, mas queria saber o preço logo.
+vieses:
+- 'autoridade: cede a quem parece especialista'
+- 'ancoragem: julga tudo pelo primeiro preço que viu'
+o_que_irrita:
+- demora para chegar ao ponto
+- promessa exagerada
+o_que_convence:
+- autoridade reconhecida no assunto
+- número concreto e verificável
+resumo: 'Marcos Pinto tem 41 anos, é homem e vive em Belo Horizonte (Sudeste). Estudou até médio completo e tem renda mais de 10 salários mínimos.
+  Temperamento: aceita novidade se for explicada; sociável com quem conhece; gentil e evita conflito; calmo(a) e tranquilo(a) com risco; improvisa
+  e deixa para depois. Decide assim: quer resultado agora e perde a paciência com enrolação. Com dinheiro, conta cada centavo e anota os gastos.
+  No celular, usa com pressa, tela rachada e pacote de dados curto. Se irrita com demora para chegar ao ponto e com promessa exagerada; se convence
+  com autoridade reconhecida no assunto e com número concreto e verificável.'

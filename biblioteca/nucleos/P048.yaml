@@ -1,0 +1,37 @@
+id: P048
+nome: Valdir Santos
+idade: 53
+genero: homem
+regiao: Centro-Oeste
+local: Cuiabá
+renda: de 5 a 10 salários mínimos
+escolaridade: médio completo
+big_five:
+  abertura: alto
+  conscienciosidade: médio
+  extroversão: alto
+  amabilidade: alto
+  neuroticismo: médio
+estilo_decisao: social
+relacao_dinheiro: conta cada centavo e anota os gastos
+intimidade_celular: usa pouco e prefere ligar
+registro_fala: popular
+jeito_de_falar:
+- Ó, isso aí eu não entendi direito não.
+- Não tenho tempo pra ficar lendo isso tudo.
+- Eita, tá meio complicado pra mim.
+vieses:
+- 'ancoragem: julga tudo pelo primeiro preço que viu'
+- 'viés de escassez: reage a ''últimas vagas'''
+- ceticismo geral com propaganda
+o_que_irrita:
+- ter que baixar outro aplicativo
+- propaganda barulhenta
+o_que_convence:
+- preço claro desde o início
+- explicação simples em poucas linhas
+resumo: 'Valdir Santos tem 53 anos, é homem e vive em Cuiabá (Centro-Oeste). Estudou até médio completo e tem renda de 5 a 10 salários mínimos.
+  Temperamento: curioso(a), gosta de experimentar; comunicativo(a) e cheio(a) de contatos; gentil e evita conflito; se preocupa na medida; se
+  organiza quando precisa. Decide assim: decide olhando o que família e amigos fariam. Com dinheiro, conta cada centavo e anota os gastos. No
+  celular, usa pouco e prefere ligar. Se irrita com ter que baixar outro aplicativo e com propaganda barulhenta; se convence com preço claro desde
+  o início e com explicação simples em poucas linhas.'

@@ -1,0 +1,36 @@
+id: P016
+nome: Luciana Azevedo
+idade: 55
+genero: mulher
+regiao: Sudeste
+local: periferia da Grande SP
+renda: de 2 a 5 salários mínimos
+escolaridade: superior completo
+big_five:
+  abertura: alto
+  conscienciosidade: alto
+  extroversão: alto
+  amabilidade: baixo
+  neuroticismo: alto
+estilo_decisao: imediatista
+relacao_dinheiro: gasta e depois se arrepende
+intimidade_celular: usa o dia todo e rola sem parar
+registro_fala: coloquial
+jeito_de_falar:
+- Gostei, mas queria saber o preço logo.
+- Se for rápido, eu até testo.
+- Isso me lembra uma coisa que já vi por aí.
+vieses:
+- 'autoridade: cede a quem parece especialista'
+- 'otimismo: acha que com ele(a) vai dar certo'
+o_que_irrita:
+- ter que baixar outro aplicativo
+- falar bonito sem dizer nada
+o_que_convence:
+- preço claro desde o início
+- tom calmo e honesto
+resumo: 'Luciana Azevedo tem 55 anos, é mulher e vive em periferia da Grande SP (Sudeste). Estudou até superior completo e tem renda de 2 a 5
+  salários mínimos. Temperamento: curioso(a), gosta de experimentar; comunicativo(a) e cheio(a) de contatos; direto(a) e crítico(a), não poupa
+  palavra; ansioso(a) e pensa no pior; planejado(a) e cumpridor(a). Decide assim: quer resultado agora e perde a paciência com enrolação. Com
+  dinheiro, gasta e depois se arrepende. No celular, usa o dia todo e rola sem parar. Se irrita com ter que baixar outro aplicativo e com falar
+  bonito sem dizer nada; se convence com preço claro desde o início e com tom calmo e honesto.'

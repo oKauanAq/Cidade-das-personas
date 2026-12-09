@@ -1,0 +1,37 @@
+id: P027
+nome: Cleber Moura
+idade: 37
+genero: homem
+regiao: Sudeste
+local: periferia da Grande SP
+renda: de 2 a 5 salários mínimos
+escolaridade: superior completo
+big_five:
+  abertura: baixo
+  conscienciosidade: baixo
+  extroversão: médio
+  amabilidade: alto
+  neuroticismo: baixo
+estilo_decisao: desconfiado
+relacao_dinheiro: só compra parcelado ou com desconto
+intimidade_celular: usa pouco e prefere ligar
+registro_fala: formal
+jeito_de_falar:
+- Há exagero na promessa.
+- Prefiro entender o que estou contratando antes de decidir.
+- A proposta é razoável, mas faltam critérios claros.
+vieses:
+- 'viés de escassez: reage a ''últimas vagas'''
+- 'autoridade: cede a quem parece especialista'
+- ceticismo geral com propaganda
+o_que_irrita:
+- voz robótica
+- promessa exagerada
+o_que_convence:
+- algo que economize tempo
+- tom calmo e honesto
+resumo: 'Cleber Moura tem 37 anos, é homem e vive em periferia da Grande SP (Sudeste). Estudou até superior completo e tem renda de 2 a 5 salários
+  mínimos. Temperamento: prefere o conhecido e desconfia de novidade; sociável com quem conhece; gentil e evita conflito; calmo(a) e tranquilo(a)
+  com risco; improvisa e deixa para depois. Decide assim: assume que pode ser golpe até provarem o contrário. Com dinheiro, só compra parcelado
+  ou com desconto. No celular, usa pouco e prefere ligar. Se irrita com voz robótica e com promessa exagerada; se convence com algo que economize
+  tempo e com tom calmo e honesto.'

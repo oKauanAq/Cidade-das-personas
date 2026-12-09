@@ -1,0 +1,36 @@
+id: P042
+nome: Wagner Moreira
+idade: 49
+genero: homem
+regiao: Sudeste
+local: Rio de Janeiro (capital)
+renda: de 5 a 10 salários mínimos
+escolaridade: superior completo
+big_five:
+  abertura: alto
+  conscienciosidade: médio
+  extroversão: médio
+  amabilidade: alto
+  neuroticismo: alto
+estilo_decisao: social
+relacao_dinheiro: só compra parcelado ou com desconto
+intimidade_celular: usa bem, compara preços e instala aplicativos
+registro_fala: formal
+jeito_de_falar:
+- Achei o material pouco objetivo.
+- Há exagero na promessa.
+- O tom me pareceu apelativo.
+vieses:
+- 'viés de gênero e idade: acha que ''isso não é pra mim'''
+- 'efeito manada: confia no que muita gente aprova'
+o_que_irrita:
+- pressa artificial ('só hoje')
+- imagem de baixa qualidade
+o_que_convence:
+- autoridade reconhecida no assunto
+- número concreto e verificável
+resumo: 'Wagner Moreira tem 49 anos, é homem e vive em Rio de Janeiro (capital) (Sudeste). Estudou até superior completo e tem renda de 5 a 10
+  salários mínimos. Temperamento: curioso(a), gosta de experimentar; sociável com quem conhece; gentil e evita conflito; ansioso(a) e pensa no
+  pior; se organiza quando precisa. Decide assim: decide olhando o que família e amigos fariam. Com dinheiro, só compra parcelado ou com desconto.
+  No celular, usa bem, compara preços e instala aplicativos. Se irrita com pressa artificial (''só hoje'') e com imagem de baixa qualidade; se
+  convence com autoridade reconhecida no assunto e com número concreto e verificável.'

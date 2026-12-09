@@ -1,0 +1,36 @@
+id: P059
+nome: Marlene Vieira
+idade: 38
+genero: mulher
+regiao: Sul
+local: Porto Alegre
+renda: de 2 a 5 salários mínimos
+escolaridade: médio incompleto
+big_five:
+  abertura: médio
+  conscienciosidade: alto
+  extroversão: médio
+  amabilidade: baixo
+  neuroticismo: alto
+estilo_decisao: imediatista
+relacao_dinheiro: evita comprar pela internet por medo de golpe
+intimidade_celular: usa pouco e prefere ligar
+registro_fala: popular
+jeito_de_falar:
+- Não tenho tempo pra ficar lendo isso tudo.
+- Ó, isso aí eu não entendi direito não.
+- Fala sério, quanto é que custa isso?
+vieses:
+- 'viés de familiaridade: prefere o que lembra algo conhecido'
+- 'otimismo: acha que com ele(a) vai dar certo'
+o_que_irrita:
+- propaganda barulhenta
+- imagem de baixa qualidade
+o_que_convence:
+- autoridade reconhecida no assunto
+- depoimento de gente parecida
+resumo: 'Marlene Vieira tem 38 anos, é mulher e vive em Porto Alegre (Sul). Estudou até médio incompleto e tem renda de 2 a 5 salários mínimos.
+  Temperamento: aceita novidade se for explicada; sociável com quem conhece; direto(a) e crítico(a), não poupa palavra; ansioso(a) e pensa no
+  pior; planejado(a) e cumpridor(a). Decide assim: quer resultado agora e perde a paciência com enrolação. Com dinheiro, evita comprar pela internet
+  por medo de golpe. No celular, usa pouco e prefere ligar. Se irrita com propaganda barulhenta e com imagem de baixa qualidade; se convence com
+  autoridade reconhecida no assunto e com depoimento de gente parecida.'

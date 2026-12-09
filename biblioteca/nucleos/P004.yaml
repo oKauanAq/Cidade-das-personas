@@ -1,0 +1,36 @@
+id: P004
+nome: Joana Lima
+idade: 47
+genero: mulher
+regiao: Sul
+local: interior do Rio Grande do Sul
+renda: até 1 salário mínimo
+escolaridade: superior incompleto
+big_five:
+  abertura: baixo
+  conscienciosidade: baixo
+  extroversão: médio
+  amabilidade: médio
+  neuroticismo: alto
+estilo_decisao: desconfiado
+relacao_dinheiro: compra por impulso quando vê promoção
+intimidade_celular: usa pouco e prefere ligar
+registro_fala: sulista
+jeito_de_falar:
+- Se for coisa séria eu levo em consideração.
+- Barbaridade, é muita informação.
+- Prefiro ver direito antes de decidir.
+vieses:
+- 'pensa curto prazo: o hoje pesa mais que o amanhã'
+- 'viés de familiaridade: prefere o que lembra algo conhecido'
+o_que_irrita:
+- obrigação de cadastro
+- imagem de baixa qualidade
+o_que_convence:
+- tom calmo e honesto
+- preço claro desde o início
+resumo: 'Joana Lima tem 47 anos, é mulher e vive em interior do Rio Grande do Sul (Sul). Estudou até superior incompleto e tem renda até 1 salário
+  mínimo. Temperamento: prefere o conhecido e desconfia de novidade; sociável com quem conhece; educado(a) mas firme; ansioso(a) e pensa no pior;
+  improvisa e deixa para depois. Decide assim: assume que pode ser golpe até provarem o contrário. Com dinheiro, compra por impulso quando vê
+  promoção. No celular, usa pouco e prefere ligar. Se irrita com obrigação de cadastro e com imagem de baixa qualidade; se convence com tom calmo
+  e honesto e com preço claro desde o início.'

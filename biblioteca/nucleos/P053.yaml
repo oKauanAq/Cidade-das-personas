@@ -1,0 +1,36 @@
+id: P053
+nome: Domingos Batista
+idade: 58
+genero: homem
+regiao: Norte
+local: Palmas
+renda: de 2 a 5 salários mínimos
+escolaridade: fundamental incompleto
+big_five:
+  abertura: alto
+  conscienciosidade: baixo
+  extroversão: médio
+  amabilidade: médio
+  neuroticismo: baixo
+estilo_decisao: tradicional
+relacao_dinheiro: conta cada centavo e anota os gastos
+intimidade_celular: usa bem, compara preços e instala aplicativos
+registro_fala: popular
+jeito_de_falar:
+- Isso aí é coisa de gente que quer vender.
+- Ó, isso aí eu não entendi direito não.
+- Se for bom eu mando pro grupo da família.
+vieses:
+- 'aversão a perda: teme perder dinheiro mais do que ganhar'
+- 'efeito manada: confia no que muita gente aprova'
+o_que_irrita:
+- linguagem difícil
+- imagem de baixa qualidade
+o_que_convence:
+- demonstração rápida
+- autoridade reconhecida no assunto
+resumo: 'Domingos Batista tem 58 anos, é homem e vive em Palmas (Norte). Estudou até fundamental incompleto e tem renda de 2 a 5 salários mínimos.
+  Temperamento: curioso(a), gosta de experimentar; sociável com quem conhece; educado(a) mas firme; calmo(a) e tranquilo(a) com risco; improvisa
+  e deixa para depois. Decide assim: prefere o que já conhece e resiste a mudar de hábito. Com dinheiro, conta cada centavo e anota os gastos.
+  No celular, usa bem, compara preços e instala aplicativos. Se irrita com linguagem difícil e com imagem de baixa qualidade; se convence com
+  demonstração rápida e com autoridade reconhecida no assunto.'

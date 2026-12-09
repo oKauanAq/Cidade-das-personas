@@ -1,0 +1,17 @@
+nome: capa
+usa_imagem: true
+pergunta: >-
+  Esta é a capa (imagem + texto) de um vídeo que apareceu no seu feed ou na grade de um perfil. Você tocaria nela?
+material: imagem da capa + título falado/legenda
+campos:
+  - {nome: objecao, tipo: texto, desc: "o que faria você NÃO tocar, em 1 frase, ANTES das notas"}
+  - {nome: curiosidade, tipo: nota, desc: "o quanto a capa desperta curiosidade (0-10)"}
+  - {nome: legibilidade, tipo: nota, desc: "o texto da capa se lê rápido no celular? (0-10)"}
+  - {nome: clareza, tipo: nota, desc: "dá para entender o assunto só pela capa? (0-10)"}
+  - {nome: tocaria, tipo: bool, desc: "você tocaria nessa capa? (true/false)"}
+  - {nome: confusao, tipo: texto, desc: "o elemento EXATO que confundiu (ou vazio)"}
+  - {nome: frase_que_prendeu, tipo: texto, desc: "o elemento que mais chamou atenção (ou vazio)"}
+  - {nome: o_que_eu_faria_agora, tipo: texto, desc: "tocaria, salvaria, passaria direto (1 frase)"}
+  - {nome: justificativa, tipo: texto, desc: "2 frases"}
+notas: [curiosidade, legibilidade, clareza]
+taxa: {campo: curiosidade, limiar: 7, rotulo: "capa que dá vontade de tocar (≥7)"}

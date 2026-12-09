@@ -1,0 +1,37 @@
+id: P038
+nome: Joaquim Araújo
+idade: 66
+genero: homem
+regiao: Nordeste
+local: Maceió
+renda: de 1 a 2 salários mínimos
+escolaridade: superior completo
+big_five:
+  abertura: médio
+  conscienciosidade: médio
+  extroversão: médio
+  amabilidade: baixo
+  neuroticismo: alto
+estilo_decisao: analítico
+relacao_dinheiro: gasta e depois se arrepende
+intimidade_celular: usa só para WhatsApp e ligações
+registro_fala: formal
+jeito_de_falar:
+- Há exagero na promessa.
+- Prefiro entender o que estou contratando antes de decidir.
+- A proposta é razoável, mas faltam critérios claros.
+vieses:
+- 'viés de confirmação: acredita no que já pensava'
+- 'ancoragem: julga tudo pelo primeiro preço que viu'
+- 'otimismo: acha que com ele(a) vai dar certo'
+o_que_irrita:
+- ser tratado(a) como bobo(a)
+- propaganda barulhenta
+o_que_convence:
+- garantia clara
+- explicação simples em poucas linhas
+resumo: 'Joaquim Araújo tem 66 anos, é homem e vive em Maceió (Nordeste). Estudou até superior completo e tem renda de 1 a 2 salários mínimos.
+  Temperamento: aceita novidade se for explicada; sociável com quem conhece; direto(a) e crítico(a), não poupa palavra; ansioso(a) e pensa no
+  pior; se organiza quando precisa. Decide assim: compara, procura prova e lê até o fim antes de decidir. Com dinheiro, gasta e depois se arrepende.
+  No celular, usa só para WhatsApp e ligações. Se irrita com ser tratado(a) como bobo(a) e com propaganda barulhenta; se convence com garantia
+  clara e com explicação simples em poucas linhas.'

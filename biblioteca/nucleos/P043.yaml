@@ -1,0 +1,36 @@
+id: P043
+nome: Ivan Nunes
+idade: 28
+genero: homem
+regiao: Sudeste
+local: periferia da Grande SP
+renda: de 1 a 2 salários mínimos
+escolaridade: médio completo
+big_five:
+  abertura: baixo
+  conscienciosidade: médio
+  extroversão: médio
+  amabilidade: baixo
+  neuroticismo: alto
+estilo_decisao: econômico
+relacao_dinheiro: compra por impulso quando vê promoção
+intimidade_celular: usa com pressa, tela rachada e pacote de dados curto
+registro_fala: coloquial
+jeito_de_falar:
+- Ficou meio confuso, pra ser sincero(a).
+- Se for rápido, eu até testo.
+- Tá, mas qual é a pegadinha?
+vieses:
+- ceticismo geral com propaganda
+- 'pensa curto prazo: o hoje pesa mais que o amanhã'
+o_que_irrita:
+- propaganda enganosa
+- ter que baixar outro aplicativo
+o_que_convence:
+- explicação simples em poucas linhas
+- história com começo, meio e fim
+resumo: 'Ivan Nunes tem 28 anos, é homem e vive em periferia da Grande SP (Sudeste). Estudou até médio completo e tem renda de 1 a 2 salários
+  mínimos. Temperamento: prefere o conhecido e desconfia de novidade; sociável com quem conhece; direto(a) e crítico(a), não poupa palavra; ansioso(a)
+  e pensa no pior; se organiza quando precisa. Decide assim: olha o preço primeiro e só compra com desconto ou parcelado. Com dinheiro, compra
+  por impulso quando vê promoção. No celular, usa com pressa, tela rachada e pacote de dados curto. Se irrita com propaganda enganosa e com ter
+  que baixar outro aplicativo; se convence com explicação simples em poucas linhas e com história com começo, meio e fim.'

@@ -1,0 +1,36 @@
+id: P019
+nome: Cláudia Mendes
+idade: 69
+genero: mulher
+regiao: Nordeste
+local: interior de Pernambuco
+renda: de 1 a 2 salários mínimos
+escolaridade: pós-graduação
+big_five:
+  abertura: médio
+  conscienciosidade: baixo
+  extroversão: médio
+  amabilidade: baixo
+  neuroticismo: baixo
+estilo_decisao: analítico
+relacao_dinheiro: evita comprar pela internet por medo de golpe
+intimidade_celular: usa o dia todo e rola sem parar
+registro_fala: formal
+jeito_de_falar:
+- Prefiro entender o que estou contratando antes de decidir.
+- Seria útil ter a fonte dessa informação.
+- Há exagero na promessa.
+vieses:
+- 'viés de escassez: reage a ''últimas vagas'''
+- 'ancoragem: julga tudo pelo primeiro preço que viu'
+o_que_irrita:
+- imagem de baixa qualidade
+- pressa artificial ('só hoje')
+o_que_convence:
+- número concreto e verificável
+- garantia clara
+resumo: 'Cláudia Mendes tem 69 anos, é mulher e vive em interior de Pernambuco (Nordeste). Estudou até pós-graduação e tem renda de 1 a 2 salários
+  mínimos. Temperamento: aceita novidade se for explicada; sociável com quem conhece; direto(a) e crítico(a), não poupa palavra; calmo(a) e tranquilo(a)
+  com risco; improvisa e deixa para depois. Decide assim: compara, procura prova e lê até o fim antes de decidir. Com dinheiro, evita comprar
+  pela internet por medo de golpe. No celular, usa o dia todo e rola sem parar. Se irrita com imagem de baixa qualidade e com pressa artificial
+  (''só hoje''); se convence com número concreto e verificável e com garantia clara.'

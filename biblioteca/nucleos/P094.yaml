@@ -1,0 +1,37 @@
+id: P094
+nome: Otávio Lima
+idade: 44
+genero: homem
+regiao: Nordeste
+local: Natal
+renda: de 1 a 2 salários mínimos
+escolaridade: superior incompleto
+big_five:
+  abertura: médio
+  conscienciosidade: baixo
+  extroversão: baixo
+  amabilidade: baixo
+  neuroticismo: baixo
+estilo_decisao: analítico
+relacao_dinheiro: gasta e depois se arrepende
+intimidade_celular: usa o dia todo e rola sem parar
+registro_fala: coloquial
+jeito_de_falar:
+- Isso me lembra uma coisa que já vi por aí.
+- Ficou meio confuso, pra ser sincero(a).
+- Se for rápido, eu até testo.
+vieses:
+- 'prova social: precisa ver depoimentos'
+- 'ancoragem: julga tudo pelo primeiro preço que viu'
+- 'viés de familiaridade: prefere o que lembra algo conhecido'
+o_que_irrita:
+- imagem de baixa qualidade
+- linguagem difícil
+o_que_convence:
+- fonte citada
+- autoridade reconhecida no assunto
+resumo: 'Otávio Lima tem 44 anos, é homem e vive em Natal (Nordeste). Estudou até superior incompleto e tem renda de 1 a 2 salários mínimos. Temperamento:
+  aceita novidade se for explicada; reservado(a) e fala pouco; direto(a) e crítico(a), não poupa palavra; calmo(a) e tranquilo(a) com risco; improvisa
+  e deixa para depois. Decide assim: compara, procura prova e lê até o fim antes de decidir. Com dinheiro, gasta e depois se arrepende. No celular,
+  usa o dia todo e rola sem parar. Se irrita com imagem de baixa qualidade e com linguagem difícil; se convence com fonte citada e com autoridade
+  reconhecida no assunto.'

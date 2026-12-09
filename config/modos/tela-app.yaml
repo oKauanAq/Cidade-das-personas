@@ -1,0 +1,17 @@
+nome: tela-app
+usa_imagem: true
+pergunta: >-
+  Você abriu este app/tela pela primeira vez no celular (print e texto abaixo). Diga o que entendeu e o que faria.
+material: print da tela + texto visível
+campos:
+  - {nome: objecao, tipo: texto, desc: "o que te faria fechar o app, em 1 frase, ANTES das notas"}
+  - {nome: clareza, tipo: nota, desc: "em 3 s você entendeu o que é e para que serve? (0-10)"}
+  - {nome: acao_obvia, tipo: nota, desc: "ficou óbvio qual é o próximo toque? (0-10)"}
+  - {nome: legibilidade, tipo: nota, desc: "leitura no celular: tamanho, contraste, quantidade de coisas (0-10)"}
+  - {nome: continuaria, tipo: bool, desc: "você continuaria usando depois dessa tela? (true/false)"}
+  - {nome: confusao, tipo: texto, desc: "o elemento EXATO que confundiu (ou vazio)"}
+  - {nome: frase_que_prendeu, tipo: texto, desc: "o elemento que mais ajudou (ou vazio)"}
+  - {nome: o_que_eu_faria_agora, tipo: texto, desc: "o que você tocaria primeiro (1 frase)"}
+  - {nome: justificativa, tipo: texto, desc: "2 frases"}
+notas: [clareza, acao_obvia, legibilidade]
+taxa: {campo: clareza, limiar: 7, rotulo: "entendeu em 3 s (clareza ≥7)"}

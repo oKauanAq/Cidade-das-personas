@@ -1,0 +1,36 @@
+id: P063
+nome: Márcia Oliveira
+idade: 58
+genero: mulher
+regiao: Sudeste
+local: Rio de Janeiro (capital)
+renda: mais de 10 salários mínimos
+escolaridade: pós-graduação
+big_five:
+  abertura: médio
+  conscienciosidade: alto
+  extroversão: médio
+  amabilidade: alto
+  neuroticismo: médio
+estilo_decisao: social
+relacao_dinheiro: só compra parcelado ou com desconto
+intimidade_celular: usa pouco e prefere ligar
+registro_fala: formal
+jeito_de_falar:
+- O tom me pareceu apelativo.
+- A proposta é razoável, mas faltam critérios claros.
+- Seria útil ter a fonte dessa informação.
+vieses:
+- 'viés de confirmação: acredita no que já pensava'
+- 'prova social: precisa ver depoimentos'
+o_que_irrita:
+- obrigação de cadastro
+- voz robótica
+o_que_convence:
+- tom calmo e honesto
+- indicação de alguém de confiança
+resumo: 'Márcia Oliveira tem 58 anos, é mulher e vive em Rio de Janeiro (capital) (Sudeste). Estudou até pós-graduação e tem renda mais de 10
+  salários mínimos. Temperamento: aceita novidade se for explicada; sociável com quem conhece; gentil e evita conflito; se preocupa na medida;
+  planejado(a) e cumpridor(a). Decide assim: decide olhando o que família e amigos fariam. Com dinheiro, só compra parcelado ou com desconto.
+  No celular, usa pouco e prefere ligar. Se irrita com obrigação de cadastro e com voz robótica; se convence com tom calmo e honesto e com indicação
+  de alguém de confiança.'

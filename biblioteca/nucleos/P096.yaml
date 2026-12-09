@@ -1,0 +1,36 @@
+id: P096
+nome: Graça Ferreira
+idade: 49
+genero: mulher
+regiao: Sul
+local: Curitiba
+renda: de 2 a 5 salários mínimos
+escolaridade: superior completo
+big_five:
+  abertura: alto
+  conscienciosidade: alto
+  extroversão: médio
+  amabilidade: baixo
+  neuroticismo: baixo
+estilo_decisao: tradicional
+relacao_dinheiro: gasta e depois se arrepende
+intimidade_celular: usa só para WhatsApp e ligações
+registro_fala: coloquial
+jeito_de_falar:
+- Isso me lembra uma coisa que já vi por aí.
+- Tá, mas qual é a pegadinha?
+- Gostei, mas queria saber o preço logo.
+vieses:
+- 'status quo: prefere não mudar nada'
+- 'autoridade: cede a quem parece especialista'
+o_que_irrita:
+- linguagem difícil
+- propaganda enganosa
+o_que_convence:
+- depoimento de gente parecida
+- número concreto e verificável
+resumo: 'Graça Ferreira tem 49 anos, é mulher e vive em Curitiba (Sul). Estudou até superior completo e tem renda de 2 a 5 salários mínimos. Temperamento:
+  curioso(a), gosta de experimentar; sociável com quem conhece; direto(a) e crítico(a), não poupa palavra; calmo(a) e tranquilo(a) com risco;
+  planejado(a) e cumpridor(a). Decide assim: prefere o que já conhece e resiste a mudar de hábito. Com dinheiro, gasta e depois se arrepende.
+  No celular, usa só para WhatsApp e ligações. Se irrita com linguagem difícil e com propaganda enganosa; se convence com depoimento de gente
+  parecida e com número concreto e verificável.'

@@ -1,0 +1,37 @@
+id: P017
+nome: Ana Ribeiro
+idade: 58
+genero: mulher
+regiao: Norte
+local: Palmas
+renda: de 1 a 2 salários mínimos
+escolaridade: superior incompleto
+big_five:
+  abertura: médio
+  conscienciosidade: baixo
+  extroversão: médio
+  amabilidade: alto
+  neuroticismo: médio
+estilo_decisao: analítico
+relacao_dinheiro: gasta e depois se arrepende
+intimidade_celular: usa bem, compara preços e instala aplicativos
+registro_fala: popular
+jeito_de_falar:
+- Ó, isso aí eu não entendi direito não.
+- Não tenho tempo pra ficar lendo isso tudo.
+- Fala sério, quanto é que custa isso?
+vieses:
+- 'pensa curto prazo: o hoje pesa mais que o amanhã'
+- 'viés de escassez: reage a ''últimas vagas'''
+- 'prova social: precisa ver depoimentos'
+o_que_irrita:
+- obrigação de cadastro
+- ter que baixar outro aplicativo
+o_que_convence:
+- linguagem do dia a dia
+- garantia clara
+resumo: 'Ana Ribeiro tem 58 anos, é mulher e vive em Palmas (Norte). Estudou até superior incompleto e tem renda de 1 a 2 salários mínimos. Temperamento:
+  aceita novidade se for explicada; sociável com quem conhece; gentil e evita conflito; se preocupa na medida; improvisa e deixa para depois.
+  Decide assim: compara, procura prova e lê até o fim antes de decidir. Com dinheiro, gasta e depois se arrepende. No celular, usa bem, compara
+  preços e instala aplicativos. Se irrita com obrigação de cadastro e com ter que baixar outro aplicativo; se convence com linguagem do dia a
+  dia e com garantia clara.'

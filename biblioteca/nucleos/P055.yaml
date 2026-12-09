@@ -1,0 +1,37 @@
+id: P055
+nome: Rafael Pinto
+idade: 67
+genero: homem
+regiao: Sudeste
+local: Belo Horizonte
+renda: de 1 a 2 salários mínimos
+escolaridade: médio completo
+big_five:
+  abertura: baixo
+  conscienciosidade: baixo
+  extroversão: baixo
+  amabilidade: médio
+  neuroticismo: baixo
+estilo_decisao: desconfiado
+relacao_dinheiro: conta cada centavo e anota os gastos
+intimidade_celular: usa só para WhatsApp e ligações
+registro_fala: popular
+jeito_de_falar:
+- Eita, tá meio complicado pra mim.
+- Se for bom eu mando pro grupo da família.
+- Fala sério, quanto é que custa isso?
+vieses:
+- 'viés de familiaridade: prefere o que lembra algo conhecido'
+- 'otimismo: acha que com ele(a) vai dar certo'
+- 'prova social: precisa ver depoimentos'
+o_que_irrita:
+- obrigação de cadastro
+- linguagem difícil
+o_que_convence:
+- história com começo, meio e fim
+- autoridade reconhecida no assunto
+resumo: 'Rafael Pinto tem 67 anos, é homem e vive em Belo Horizonte (Sudeste). Estudou até médio completo e tem renda de 1 a 2 salários mínimos.
+  Temperamento: prefere o conhecido e desconfia de novidade; reservado(a) e fala pouco; educado(a) mas firme; calmo(a) e tranquilo(a) com risco;
+  improvisa e deixa para depois. Decide assim: assume que pode ser golpe até provarem o contrário. Com dinheiro, conta cada centavo e anota os
+  gastos. No celular, usa só para WhatsApp e ligações. Se irrita com obrigação de cadastro e com linguagem difícil; se convence com história com
+  começo, meio e fim e com autoridade reconhecida no assunto.'

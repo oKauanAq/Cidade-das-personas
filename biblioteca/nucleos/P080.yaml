@@ -1,0 +1,37 @@
+id: P080
+nome: Flávio Monteiro
+idade: 26
+genero: homem
+regiao: Sudeste
+local: interior de São Paulo
+renda: até 1 salário mínimo
+escolaridade: fundamental incompleto
+big_five:
+  abertura: médio
+  conscienciosidade: médio
+  extroversão: baixo
+  amabilidade: alto
+  neuroticismo: médio
+estilo_decisao: social
+relacao_dinheiro: compra por impulso quando vê promoção
+intimidade_celular: usa pouco e prefere ligar
+registro_fala: coloquial
+jeito_de_falar:
+- Não sou de comprar assim de primeira.
+- Ficou meio confuso, pra ser sincero(a).
+- Isso me lembra uma coisa que já vi por aí.
+vieses:
+- ceticismo geral com propaganda
+- 'autoridade: cede a quem parece especialista'
+- 'pensa curto prazo: o hoje pesa mais que o amanhã'
+o_que_irrita:
+- voz robótica
+- ter que baixar outro aplicativo
+o_que_convence:
+- ver o resultado antes de pagar
+- demonstração rápida
+resumo: 'Flávio Monteiro tem 26 anos, é homem e vive em interior de São Paulo (Sudeste). Estudou até fundamental incompleto e tem renda até 1
+  salário mínimo. Temperamento: aceita novidade se for explicada; reservado(a) e fala pouco; gentil e evita conflito; se preocupa na medida; se
+  organiza quando precisa. Decide assim: decide olhando o que família e amigos fariam. Com dinheiro, compra por impulso quando vê promoção. No
+  celular, usa pouco e prefere ligar. Se irrita com voz robótica e com ter que baixar outro aplicativo; se convence com ver o resultado antes
+  de pagar e com demonstração rápida.'

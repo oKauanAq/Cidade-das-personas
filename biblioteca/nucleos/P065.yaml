@@ -1,0 +1,36 @@
+id: P065
+nome: Graça Araújo
+idade: 49
+genero: mulher
+regiao: Sudeste
+local: interior de São Paulo
+renda: de 1 a 2 salários mínimos
+escolaridade: superior incompleto
+big_five:
+  abertura: médio
+  conscienciosidade: médio
+  extroversão: alto
+  amabilidade: médio
+  neuroticismo: baixo
+estilo_decisao: analítico
+relacao_dinheiro: conta cada centavo e anota os gastos
+intimidade_celular: usa pouco e prefere ligar
+registro_fala: mineiro
+jeito_de_falar:
+- Uai, mas é isso mesmo?
+- Tô vendo ainda se compensa.
+- Esse trem me parece meio enrolado.
+vieses:
+- 'autoridade: cede a quem parece especialista'
+- 'pensa curto prazo: o hoje pesa mais que o amanhã'
+o_que_irrita:
+- pressa artificial ('só hoje')
+- falta de preço
+o_que_convence:
+- garantia clara
+- indicação de alguém de confiança
+resumo: 'Graça Araújo tem 49 anos, é mulher e vive em interior de São Paulo (Sudeste). Estudou até superior incompleto e tem renda de 1 a 2 salários
+  mínimos. Temperamento: aceita novidade se for explicada; comunicativo(a) e cheio(a) de contatos; educado(a) mas firme; calmo(a) e tranquilo(a)
+  com risco; se organiza quando precisa. Decide assim: compara, procura prova e lê até o fim antes de decidir. Com dinheiro, conta cada centavo
+  e anota os gastos. No celular, usa pouco e prefere ligar. Se irrita com pressa artificial (''só hoje'') e com falta de preço; se convence com
+  garantia clara e com indicação de alguém de confiança.'

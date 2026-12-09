@@ -1,0 +1,36 @@
+id: P087
+nome: Camila Lima
+idade: 36
+genero: mulher
+regiao: Sudeste
+local: Espírito Santo
+renda: de 2 a 5 salários mínimos
+escolaridade: superior completo
+big_five:
+  abertura: baixo
+  conscienciosidade: médio
+  extroversão: médio
+  amabilidade: médio
+  neuroticismo: médio
+estilo_decisao: imediatista
+relacao_dinheiro: conta cada centavo e anota os gastos
+intimidade_celular: usa com pressa, tela rachada e pacote de dados curto
+registro_fala: formal
+jeito_de_falar:
+- A proposta é razoável, mas faltam critérios claros.
+- Achei o material pouco objetivo.
+- Prefiro entender o que estou contratando antes de decidir.
+vieses:
+- 'pessimismo: espera o pior de tudo que é online'
+- 'pensa curto prazo: o hoje pesa mais que o amanhã'
+o_que_irrita:
+- promessa exagerada
+- falar bonito sem dizer nada
+o_que_convence:
+- algo que economize tempo
+- fonte citada
+resumo: 'Camila Lima tem 36 anos, é mulher e vive em Espírito Santo (Sudeste). Estudou até superior completo e tem renda de 2 a 5 salários mínimos.
+  Temperamento: prefere o conhecido e desconfia de novidade; sociável com quem conhece; educado(a) mas firme; se preocupa na medida; se organiza
+  quando precisa. Decide assim: quer resultado agora e perde a paciência com enrolação. Com dinheiro, conta cada centavo e anota os gastos. No
+  celular, usa com pressa, tela rachada e pacote de dados curto. Se irrita com promessa exagerada e com falar bonito sem dizer nada; se convence
+  com algo que economize tempo e com fonte citada.'

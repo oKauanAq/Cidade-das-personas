@@ -1,0 +1,36 @@
+id: P072
+nome: Juliana Silva
+idade: 32
+genero: mulher
+regiao: Nordeste
+local: Natal
+renda: de 2 a 5 salários mínimos
+escolaridade: médio completo
+big_five:
+  abertura: alto
+  conscienciosidade: baixo
+  extroversão: baixo
+  amabilidade: alto
+  neuroticismo: médio
+estilo_decisao: imediatista
+relacao_dinheiro: só compra parcelado ou com desconto
+intimidade_celular: usa pouco e prefere ligar
+registro_fala: coloquial
+jeito_de_falar:
+- Gostei, mas queria saber o preço logo.
+- Não sou de comprar assim de primeira.
+- Isso me lembra uma coisa que já vi por aí.
+vieses:
+- 'pessimismo: espera o pior de tudo que é online'
+- 'viés de familiaridade: prefere o que lembra algo conhecido'
+o_que_irrita:
+- pressa artificial ('só hoje')
+- texto longo demais
+o_que_convence:
+- tom calmo e honesto
+- demonstração rápida
+resumo: 'Juliana Silva tem 32 anos, é mulher e vive em Natal (Nordeste). Estudou até médio completo e tem renda de 2 a 5 salários mínimos. Temperamento:
+  curioso(a), gosta de experimentar; reservado(a) e fala pouco; gentil e evita conflito; se preocupa na medida; improvisa e deixa para depois.
+  Decide assim: quer resultado agora e perde a paciência com enrolação. Com dinheiro, só compra parcelado ou com desconto. No celular, usa pouco
+  e prefere ligar. Se irrita com pressa artificial (''só hoje'') e com texto longo demais; se convence com tom calmo e honesto e com demonstração
+  rápida.'

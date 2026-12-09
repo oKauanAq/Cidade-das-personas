@@ -1,0 +1,17 @@
+nome: nome
+usa_imagem: false
+pergunta: >-
+  Você vê este nome de marca, produto ou perfil pela primeira vez, num anúncio ou na busca. Reaja ao nome.
+material: um ou mais nomes candidatos com 1 linha do que a coisa faz
+campos:
+  - {nome: objecao, tipo: texto, desc: "o que te incomoda ou confunde no nome, em 1 frase, ANTES das notas"}
+  - {nome: memoravel, tipo: nota, desc: "o quanto é fácil de lembrar e repetir (0-10)"}
+  - {nome: clareza, tipo: nota, desc: "o quanto o nome diz o que a coisa faz (0-10)"}
+  - {nome: confianca, tipo: nota, desc: "o quanto transmite confiança (0 = suspeito, 10 = confiável)"}
+  - {nome: falaria_em_voz_alta, tipo: bool, desc: "você falaria esse nome para um amigo sem vergonha? (true/false)"}
+  - {nome: confusao, tipo: texto, desc: "o que o nome te lembra de errado ou como você leu/pronunciou (ou vazio)"}
+  - {nome: frase_que_prendeu, tipo: texto, desc: "a palavra do nome que mais chamou atenção (ou vazio)"}
+  - {nome: o_que_eu_faria_agora, tipo: texto, desc: "clicaria, pesquisaria o nome ou ignoraria? (1 frase)"}
+  - {nome: justificativa, tipo: texto, desc: "2 frases"}
+notas: [memoravel, clareza, confianca]
+taxa: {campo: memoravel, limiar: 7, rotulo: "nome memorável (≥7)"}

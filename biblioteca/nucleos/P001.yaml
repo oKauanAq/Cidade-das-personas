@@ -1,0 +1,37 @@
+id: P001
+nome: Juliana Moreira
+idade: 29
+genero: mulher
+regiao: Sudeste
+local: Belo Horizonte
+renda: de 2 a 5 salários mínimos
+escolaridade: médio completo
+big_five:
+  abertura: baixo
+  conscienciosidade: médio
+  extroversão: médio
+  amabilidade: alto
+  neuroticismo: médio
+estilo_decisao: analítico
+relacao_dinheiro: evita comprar pela internet por medo de golpe
+intimidade_celular: usa pouco e prefere ligar
+registro_fala: coloquial
+jeito_de_falar:
+- Se for rápido, eu até testo.
+- Isso me lembra uma coisa que já vi por aí.
+- Ficou meio confuso, pra ser sincero(a).
+vieses:
+- 'viés de escassez: reage a ''últimas vagas'''
+- 'autoridade: cede a quem parece especialista'
+- 'otimismo: acha que com ele(a) vai dar certo'
+o_que_irrita:
+- promessa exagerada
+- propaganda barulhenta
+o_que_convence:
+- preço claro desde o início
+- fonte citada
+resumo: 'Juliana Moreira tem 29 anos, é mulher e vive em Belo Horizonte (Sudeste). Estudou até médio completo e tem renda de 2 a 5 salários mínimos.
+  Temperamento: prefere o conhecido e desconfia de novidade; sociável com quem conhece; gentil e evita conflito; se preocupa na medida; se organiza
+  quando precisa. Decide assim: compara, procura prova e lê até o fim antes de decidir. Com dinheiro, evita comprar pela internet por medo de
+  golpe. No celular, usa pouco e prefere ligar. Se irrita com promessa exagerada e com propaganda barulhenta; se convence com preço claro desde
+  o início e com fonte citada.'

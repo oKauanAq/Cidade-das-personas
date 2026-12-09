@@ -1,0 +1,37 @@
+id: P005
+nome: Simone Cavalcante
+idade: 21
+genero: mulher
+regiao: Norte
+local: Belém
+renda: de 1 a 2 salários mínimos
+escolaridade: superior incompleto
+big_five:
+  abertura: alto
+  conscienciosidade: alto
+  extroversão: alto
+  amabilidade: baixo
+  neuroticismo: médio
+estilo_decisao: social
+relacao_dinheiro: só compra parcelado ou com desconto
+intimidade_celular: usa pouco e prefere ligar
+registro_fala: jovem
+jeito_de_falar:
+- Mano, caiu no tédio nos primeiros segundos.
+- Sinceramente, achei cringe.
+- Tipo, qual é a ideia disso?
+vieses:
+- 'viés de escassez: reage a ''últimas vagas'''
+- 'prova social: precisa ver depoimentos'
+- 'aversão a perda: teme perder dinheiro mais do que ganhar'
+o_que_irrita:
+- propaganda barulhenta
+- linguagem difícil
+o_que_convence:
+- demonstração rápida
+- fonte citada
+resumo: 'Simone Cavalcante tem 21 anos, é mulher e vive em Belém (Norte). Estudou até superior incompleto e tem renda de 1 a 2 salários mínimos.
+  Temperamento: curioso(a), gosta de experimentar; comunicativo(a) e cheio(a) de contatos; direto(a) e crítico(a), não poupa palavra; se preocupa
+  na medida; planejado(a) e cumpridor(a). Decide assim: decide olhando o que família e amigos fariam. Com dinheiro, só compra parcelado ou com
+  desconto. No celular, usa pouco e prefere ligar. Se irrita com propaganda barulhenta e com linguagem difícil; se convence com demonstração rápida
+  e com fonte citada.'

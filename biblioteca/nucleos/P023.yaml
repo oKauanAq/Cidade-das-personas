@@ -1,0 +1,37 @@
+id: P023
+nome: Cristina Azevedo
+idade: 27
+genero: mulher
+regiao: Nordeste
+local: Natal
+renda: de 2 a 5 salários mínimos
+escolaridade: superior incompleto
+big_five:
+  abertura: médio
+  conscienciosidade: baixo
+  extroversão: alto
+  amabilidade: baixo
+  neuroticismo: médio
+estilo_decisao: impulsivo
+relacao_dinheiro: só compra parcelado ou com desconto
+intimidade_celular: usa só para WhatsApp e ligações
+registro_fala: nordestino
+jeito_de_falar:
+- Mainha ia gostar disso.
+- Oxe, isso aí tá me parecendo conversa pra boi dormir.
+- Vixe, pra que tanta enrolação?
+vieses:
+- 'efeito manada: confia no que muita gente aprova'
+- 'pensa curto prazo: o hoje pesa mais que o amanhã'
+- 'viés de confirmação: acredita no que já pensava'
+o_que_irrita:
+- voz robótica
+- ser tratado(a) como bobo(a)
+o_que_convence:
+- fonte citada
+- linguagem do dia a dia
+resumo: 'Cristina Azevedo tem 27 anos, é mulher e vive em Natal (Nordeste). Estudou até superior incompleto e tem renda de 2 a 5 salários mínimos.
+  Temperamento: aceita novidade se for explicada; comunicativo(a) e cheio(a) de contatos; direto(a) e crítico(a), não poupa palavra; se preocupa
+  na medida; improvisa e deixa para depois. Decide assim: decide rápido pelo primeiro impacto, sem ler tudo. Com dinheiro, só compra parcelado
+  ou com desconto. No celular, usa só para WhatsApp e ligações. Se irrita com voz robótica e com ser tratado(a) como bobo(a); se convence com
+  fonte citada e com linguagem do dia a dia.'

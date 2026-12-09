@@ -1,0 +1,36 @@
+id: P028
+nome: Wilson Nascimento
+idade: 25
+genero: homem
+regiao: Sudeste
+local: interior de São Paulo
+renda: de 1 a 2 salários mínimos
+escolaridade: superior incompleto
+big_five:
+  abertura: alto
+  conscienciosidade: alto
+  extroversão: alto
+  amabilidade: médio
+  neuroticismo: alto
+estilo_decisao: econômico
+relacao_dinheiro: paga mais por qualidade e garantia
+intimidade_celular: usa pouco e prefere ligar
+registro_fala: coloquial
+jeito_de_falar:
+- Se for rápido, eu até testo.
+- Tá, mas qual é a pegadinha?
+- Não sou de comprar assim de primeira.
+vieses:
+- 'prova social: precisa ver depoimentos'
+- 'viés de escassez: reage a ''últimas vagas'''
+o_que_irrita:
+- demora para chegar ao ponto
+- imagem de baixa qualidade
+o_que_convence:
+- garantia clara
+- preço claro desde o início
+resumo: 'Wilson Nascimento tem 25 anos, é homem e vive em interior de São Paulo (Sudeste). Estudou até superior incompleto e tem renda de 1 a
+  2 salários mínimos. Temperamento: curioso(a), gosta de experimentar; comunicativo(a) e cheio(a) de contatos; educado(a) mas firme; ansioso(a)
+  e pensa no pior; planejado(a) e cumpridor(a). Decide assim: olha o preço primeiro e só compra com desconto ou parcelado. Com dinheiro, paga
+  mais por qualidade e garantia. No celular, usa pouco e prefere ligar. Se irrita com demora para chegar ao ponto e com imagem de baixa qualidade;
+  se convence com garantia clara e com preço claro desde o início.'

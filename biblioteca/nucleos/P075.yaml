@@ -1,0 +1,36 @@
+id: P075
+nome: Raquel Correia
+idade: 70
+genero: mulher
+regiao: Sul
+local: interior do Paraná
+renda: de 1 a 2 salários mínimos
+escolaridade: fundamental completo
+big_five:
+  abertura: médio
+  conscienciosidade: baixo
+  extroversão: alto
+  amabilidade: médio
+  neuroticismo: médio
+estilo_decisao: desconfiado
+relacao_dinheiro: compra por impulso quando vê promoção
+intimidade_celular: usa só para WhatsApp e ligações
+registro_fala: sulista
+jeito_de_falar:
+- Bah, isso aí tem que ter prova, tchê.
+- Prefiro ver direito antes de decidir.
+- Se for coisa séria eu levo em consideração.
+vieses:
+- 'viés de confirmação: acredita no que já pensava'
+- 'status quo: prefere não mudar nada'
+o_que_irrita:
+- ser tratado(a) como bobo(a)
+- propaganda enganosa
+o_que_convence:
+- garantia clara
+- autoridade reconhecida no assunto
+resumo: 'Raquel Correia tem 70 anos, é mulher e vive em interior do Paraná (Sul). Estudou até fundamental completo e tem renda de 1 a 2 salários
+  mínimos. Temperamento: aceita novidade se for explicada; comunicativo(a) e cheio(a) de contatos; educado(a) mas firme; se preocupa na medida;
+  improvisa e deixa para depois. Decide assim: assume que pode ser golpe até provarem o contrário. Com dinheiro, compra por impulso quando vê
+  promoção. No celular, usa só para WhatsApp e ligações. Se irrita com ser tratado(a) como bobo(a) e com propaganda enganosa; se convence com
+  garantia clara e com autoridade reconhecida no assunto.'

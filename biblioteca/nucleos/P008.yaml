@@ -1,0 +1,37 @@
+id: P008
+nome: Moisés Monteiro
+idade: 48
+genero: homem
+regiao: Sudeste
+local: periferia da Grande SP
+renda: mais de 10 salários mínimos
+escolaridade: superior incompleto
+big_five:
+  abertura: baixo
+  conscienciosidade: alto
+  extroversão: baixo
+  amabilidade: baixo
+  neuroticismo: baixo
+estilo_decisao: impulsivo
+relacao_dinheiro: compra por impulso quando vê promoção
+intimidade_celular: usa o dia todo e rola sem parar
+registro_fala: coloquial
+jeito_de_falar:
+- Isso me lembra uma coisa que já vi por aí.
+- Gostei, mas queria saber o preço logo.
+- Se for rápido, eu até testo.
+vieses:
+- 'otimismo: acha que com ele(a) vai dar certo'
+- ceticismo geral com propaganda
+- 'ancoragem: julga tudo pelo primeiro preço que viu'
+o_que_irrita:
+- falar bonito sem dizer nada
+- ser tratado(a) como bobo(a)
+o_que_convence:
+- autoridade reconhecida no assunto
+- depoimento de gente parecida
+resumo: 'Moisés Monteiro tem 48 anos, é homem e vive em periferia da Grande SP (Sudeste). Estudou até superior incompleto e tem renda mais de
+  10 salários mínimos. Temperamento: prefere o conhecido e desconfia de novidade; reservado(a) e fala pouco; direto(a) e crítico(a), não poupa
+  palavra; calmo(a) e tranquilo(a) com risco; planejado(a) e cumpridor(a). Decide assim: decide rápido pelo primeiro impacto, sem ler tudo. Com
+  dinheiro, compra por impulso quando vê promoção. No celular, usa o dia todo e rola sem parar. Se irrita com falar bonito sem dizer nada e com
+  ser tratado(a) como bobo(a); se convence com autoridade reconhecida no assunto e com depoimento de gente parecida.'

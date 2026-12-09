@@ -1,0 +1,36 @@
+id: P050
+nome: Vera Campos
+idade: 62
+genero: mulher
+regiao: Sudeste
+local: interior de São Paulo
+renda: mais de 10 salários mínimos
+escolaridade: médio completo
+big_five:
+  abertura: médio
+  conscienciosidade: baixo
+  extroversão: alto
+  amabilidade: baixo
+  neuroticismo: alto
+estilo_decisao: impulsivo
+relacao_dinheiro: conta cada centavo e anota os gastos
+intimidade_celular: usa bem, compara preços e instala aplicativos
+registro_fala: mineiro
+jeito_de_falar:
+- Sô, tem que ver com calma esse negócio.
+- Esse trem me parece meio enrolado.
+- Não vou me apressar não, uai.
+vieses:
+- 'status quo: prefere não mudar nada'
+- 'ancoragem: julga tudo pelo primeiro preço que viu'
+o_que_irrita:
+- voz robótica
+- ter que baixar outro aplicativo
+o_que_convence:
+- ver o resultado antes de pagar
+- preço claro desde o início
+resumo: 'Vera Campos tem 62 anos, é mulher e vive em interior de São Paulo (Sudeste). Estudou até médio completo e tem renda mais de 10 salários
+  mínimos. Temperamento: aceita novidade se for explicada; comunicativo(a) e cheio(a) de contatos; direto(a) e crítico(a), não poupa palavra;
+  ansioso(a) e pensa no pior; improvisa e deixa para depois. Decide assim: decide rápido pelo primeiro impacto, sem ler tudo. Com dinheiro, conta
+  cada centavo e anota os gastos. No celular, usa bem, compara preços e instala aplicativos. Se irrita com voz robótica e com ter que baixar outro
+  aplicativo; se convence com ver o resultado antes de pagar e com preço claro desde o início.'

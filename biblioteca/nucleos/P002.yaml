@@ -1,0 +1,37 @@
+id: P002
+nome: Everton Monteiro
+idade: 56
+genero: homem
+regiao: Sul
+local: Santa Catarina (litoral)
+renda: de 1 a 2 salários mínimos
+escolaridade: fundamental completo
+big_five:
+  abertura: médio
+  conscienciosidade: baixo
+  extroversão: médio
+  amabilidade: alto
+  neuroticismo: alto
+estilo_decisao: imediatista
+relacao_dinheiro: gasta e depois se arrepende
+intimidade_celular: usa o dia todo e rola sem parar
+registro_fala: sulista
+jeito_de_falar:
+- Tri legal, mas e o preço?
+- Bah, isso aí tem que ter prova, tchê.
+- Barbaridade, é muita informação.
+vieses:
+- 'aversão a perda: teme perder dinheiro mais do que ganhar'
+- 'pensa curto prazo: o hoje pesa mais que o amanhã'
+- 'autoridade: cede a quem parece especialista'
+o_que_irrita:
+- falta de preço
+- falar bonito sem dizer nada
+o_que_convence:
+- preço claro desde o início
+- demonstração rápida
+resumo: 'Everton Monteiro tem 56 anos, é homem e vive em Santa Catarina (litoral) (Sul). Estudou até fundamental completo e tem renda de 1 a 2
+  salários mínimos. Temperamento: aceita novidade se for explicada; sociável com quem conhece; gentil e evita conflito; ansioso(a) e pensa no
+  pior; improvisa e deixa para depois. Decide assim: quer resultado agora e perde a paciência com enrolação. Com dinheiro, gasta e depois se arrepende.
+  No celular, usa o dia todo e rola sem parar. Se irrita com falta de preço e com falar bonito sem dizer nada; se convence com preço claro desde
+  o início e com demonstração rápida.'

@@ -1,0 +1,36 @@
+id: P046
+nome: Priscila Silva
+idade: 61
+genero: mulher
+regiao: Nordeste
+local: Natal
+renda: até 1 salário mínimo
+escolaridade: fundamental incompleto
+big_five:
+  abertura: baixo
+  conscienciosidade: médio
+  extroversão: baixo
+  amabilidade: alto
+  neuroticismo: baixo
+estilo_decisao: imediatista
+relacao_dinheiro: gasta e depois se arrepende
+intimidade_celular: usa bem, compara preços e instala aplicativos
+registro_fala: coloquial
+jeito_de_falar:
+- Tá, mas qual é a pegadinha?
+- Gostei, mas queria saber o preço logo.
+- Ficou meio confuso, pra ser sincero(a).
+vieses:
+- 'viés de confirmação: acredita no que já pensava'
+- 'viés de escassez: reage a ''últimas vagas'''
+o_que_irrita:
+- propaganda barulhenta
+- voz robótica
+o_que_convence:
+- linguagem do dia a dia
+- preço claro desde o início
+resumo: 'Priscila Silva tem 61 anos, é mulher e vive em Natal (Nordeste). Estudou até fundamental incompleto e tem renda até 1 salário mínimo.
+  Temperamento: prefere o conhecido e desconfia de novidade; reservado(a) e fala pouco; gentil e evita conflito; calmo(a) e tranquilo(a) com risco;
+  se organiza quando precisa. Decide assim: quer resultado agora e perde a paciência com enrolação. Com dinheiro, gasta e depois se arrepende.
+  No celular, usa bem, compara preços e instala aplicativos. Se irrita com propaganda barulhenta e com voz robótica; se convence com linguagem
+  do dia a dia e com preço claro desde o início.'

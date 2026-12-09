@@ -1,0 +1,19 @@
+nome: pagina
+usa_imagem: true
+pergunta: >-
+  Você abriu esta página de vendas no celular. Em 3 segundos: o que é, para quem é e quanto custa?
+  Depois diga se continuaria na página e se compraria.
+material: página de vendas (texto da página e, quando houver, o print da 1ª tela no celular)
+# Primeiro vem a objeção (antes das notas), depois as notas.
+campos:
+  - {nome: objecao, tipo: texto, desc: "a principal dúvida ou barreira que você teria, em 1 frase, escrita ANTES das notas"}
+  - {nome: atencao, tipo: nota, desc: "a mensagem central chamou sua atenção?"}
+  - {nome: clareza, tipo: nota, desc: "você entendeu o que é, para quem é, quanto custa e o que fazer?"}
+  - {nome: desejo, tipo: nota, desc: "você sentiu que isso serve para você agora?"}
+  - {nome: confianca, tipo: nota, desc: "você confiaria? há sinais de credibilidade?"}
+  - {nome: chance_compra, tipo: nota, desc: "chance de você comprar se estivesse no seu dia a dia (0 a 10)"}
+  - {nome: frase_que_prendeu, tipo: texto, desc: "o trecho EXATO da página que mais prendeu você (ou vazio)"}
+  - {nome: confusao, tipo: texto, desc: "o trecho EXATO que confundiu você (ou vazio)"}
+  - {nome: justificativa, tipo: texto, desc: "2 frases citando o que viu"}
+notas: [atencao, clareza, desejo, confianca]
+taxa: {campo: chance_compra, limiar: 7, rotulo: "compraria"}

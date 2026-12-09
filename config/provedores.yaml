@@ -1,0 +1,47 @@
+# Provedores compatíveis com a API da OpenAI (POST {base_url}/chat/completions).
+# Para ligar a SUA IA: copie um bloco, troque base_url/modelo, ponha o nome da variável de ambiente da chave em `chave_env`
+# e salve a chave no arquivo .env (nunca neste yaml, nunca no chat). O painel só usa provedores cuja chave existe.
+#
+# rpm                    chamadas por minuto que o painel respeita (o limite real do provedor pode ser menor)
+# aceita_imagem          true se o modelo recebe imagem (print da página, quadro do vídeo)
+# pode_dados_pessoais    false = endpoint grátis que pode coletar dados; o painel NUNCA manda dado de saúde, rosto ou voz para ele
+# modos                  em quais modos este provedor pode ser usado (regra fixa: NVIDIA só para páginas e criativos)
+# headers                cabeçalhos extras (o Groq bloqueia o User-Agent padrão do Python com erro 1010 da Cloudflare)
+#
+# Os modelos abaixo são provisórios: o roteamento final por tarefa vem do benchmark
+# um benchmark seu (compare os modelos nas suas tarefas antes de fixar).
+provedores:
+  gemini:
+    base_url: https://generativelanguage.googleapis.com/v1beta/openai
+    modelo: gemini-3.8-flash
+    chave_env: GEMINI_API_KEY
+    rpm: 10
+    aceita_imagem: true
+    pode_dados_pessoais: true      # plano EDU (conta educacional)
+    modos: [pagina, criativo, roteiro, oferta, nome, tela-app, capa, legenda]
+  groq:
+    base_url: https://api.groq.com/openai/v1
+    modelo: openai/gpt-oss-120b
+    chave_env: GROQ_API_KEY
+    rpm: 5                         # 09/12: com 20 o Groq respondeu 429 (limite de tokens por minuto, não de chamadas)
+    aceita_imagem: false
+    pode_dados_pessoais: false
+    modos: [pagina, criativo, roteiro, oferta, nome, tela-app, capa, legenda]
+    headers:
+      User-Agent: painel-de-personas/1.0
+  openrouter:
+    base_url: https://openrouter.ai/api/v1
+    modelo: particle-ai/particle-1:free   # 09/12: o meta/muse-ember-1.1:free devolvia resposta vazia; este devolveu JSON válido em teste
+    chave_env: OPENROUTER_API_KEY
+    rpm: 10
+    aceita_imagem: true
+    pode_dados_pessoais: false
+    modos: [pagina, criativo, roteiro, oferta, nome, tela-app, capa, legenda]
+  nvidia:
+    base_url: https://integrate.api.nvidia.com/v1
+    modelo: nvidia/nemotron-3.5-super-vl-120b-a12b
+    chave_env: NVIDIA_API_KEY
+    rpm: 40
+    aceita_imagem: true
+    pode_dados_pessoais: false
+    modos: [pagina, criativo, oferta, nome, tela-app]      # nunca roteiro/legenda/capa de vídeo/voz/rosto

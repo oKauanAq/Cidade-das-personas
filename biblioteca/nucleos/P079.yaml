@@ -1,0 +1,37 @@
+id: P079
+nome: Joaquim Nascimento
+idade: 47
+genero: homem
+regiao: Centro-Oeste
+local: cidade satélite do DF
+renda: de 5 a 10 salários mínimos
+escolaridade: superior incompleto
+big_five:
+  abertura: alto
+  conscienciosidade: baixo
+  extroversão: baixo
+  amabilidade: baixo
+  neuroticismo: alto
+estilo_decisao: desconfiado
+relacao_dinheiro: gasta e depois se arrepende
+intimidade_celular: usa o dia todo e rola sem parar
+registro_fala: coloquial
+jeito_de_falar:
+- Tá, mas qual é a pegadinha?
+- Não sou de comprar assim de primeira.
+- Ficou meio confuso, pra ser sincero(a).
+vieses:
+- 'viés de gênero e idade: acha que ''isso não é pra mim'''
+- 'prova social: precisa ver depoimentos'
+- 'aversão a perda: teme perder dinheiro mais do que ganhar'
+o_que_irrita:
+- falar bonito sem dizer nada
+- ser tratado(a) como bobo(a)
+o_que_convence:
+- demonstração rápida
+- tom calmo e honesto
+resumo: 'Joaquim Nascimento tem 47 anos, é homem e vive em cidade satélite do DF (Centro-Oeste). Estudou até superior incompleto e tem renda de
+  5 a 10 salários mínimos. Temperamento: curioso(a), gosta de experimentar; reservado(a) e fala pouco; direto(a) e crítico(a), não poupa palavra;
+  ansioso(a) e pensa no pior; improvisa e deixa para depois. Decide assim: assume que pode ser golpe até provarem o contrário. Com dinheiro, gasta
+  e depois se arrepende. No celular, usa o dia todo e rola sem parar. Se irrita com falar bonito sem dizer nada e com ser tratado(a) como bobo(a);
+  se convence com demonstração rápida e com tom calmo e honesto.'

@@ -1,0 +1,36 @@
+id: P036
+nome: Rita Rocha
+idade: 54
+genero: mulher
+regiao: Nordeste
+local: Recife
+renda: até 1 salário mínimo
+escolaridade: médio completo
+big_five:
+  abertura: médio
+  conscienciosidade: baixo
+  extroversão: alto
+  amabilidade: baixo
+  neuroticismo: baixo
+estilo_decisao: econômico
+relacao_dinheiro: paga mais por qualidade e garantia
+intimidade_celular: usa bem, compara preços e instala aplicativos
+registro_fala: nordestino
+jeito_de_falar:
+- Eita, o preço é que eu quero saber.
+- Oxe, isso aí tá me parecendo conversa pra boi dormir.
+- Se prestar, eu compro, viu?
+vieses:
+- 'pensa curto prazo: o hoje pesa mais que o amanhã'
+- 'otimismo: acha que com ele(a) vai dar certo'
+o_que_irrita:
+- falta de preço
+- texto longo demais
+o_que_convence:
+- linguagem do dia a dia
+- algo que economize tempo
+resumo: 'Rita Rocha tem 54 anos, é mulher e vive em Recife (Nordeste). Estudou até médio completo e tem renda até 1 salário mínimo. Temperamento:
+  aceita novidade se for explicada; comunicativo(a) e cheio(a) de contatos; direto(a) e crítico(a), não poupa palavra; calmo(a) e tranquilo(a)
+  com risco; improvisa e deixa para depois. Decide assim: olha o preço primeiro e só compra com desconto ou parcelado. Com dinheiro, paga mais
+  por qualidade e garantia. No celular, usa bem, compara preços e instala aplicativos. Se irrita com falta de preço e com texto longo demais;
+  se convence com linguagem do dia a dia e com algo que economize tempo.'

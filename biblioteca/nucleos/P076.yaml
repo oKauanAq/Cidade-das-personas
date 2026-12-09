@@ -1,0 +1,36 @@
+id: P076
+nome: Diego Monteiro
+idade: 38
+genero: homem
+regiao: Nordeste
+local: interior do Ceará
+renda: até 1 salário mínimo
+escolaridade: fundamental incompleto
+big_five:
+  abertura: alto
+  conscienciosidade: alto
+  extroversão: alto
+  amabilidade: alto
+  neuroticismo: médio
+estilo_decisao: impulsivo
+relacao_dinheiro: compra por impulso quando vê promoção
+intimidade_celular: usa bem, compara preços e instala aplicativos
+registro_fala: coloquial
+jeito_de_falar:
+- Isso me lembra uma coisa que já vi por aí.
+- Se for rápido, eu até testo.
+- Tá, mas qual é a pegadinha?
+vieses:
+- 'prova social: precisa ver depoimentos'
+- 'autoridade: cede a quem parece especialista'
+o_que_irrita:
+- obrigação de cadastro
+- ter que baixar outro aplicativo
+o_que_convence:
+- número concreto e verificável
+- explicação simples em poucas linhas
+resumo: 'Diego Monteiro tem 38 anos, é homem e vive em interior do Ceará (Nordeste). Estudou até fundamental incompleto e tem renda até 1 salário
+  mínimo. Temperamento: curioso(a), gosta de experimentar; comunicativo(a) e cheio(a) de contatos; gentil e evita conflito; se preocupa na medida;
+  planejado(a) e cumpridor(a). Decide assim: decide rápido pelo primeiro impacto, sem ler tudo. Com dinheiro, compra por impulso quando vê promoção.
+  No celular, usa bem, compara preços e instala aplicativos. Se irrita com obrigação de cadastro e com ter que baixar outro aplicativo; se convence
+  com número concreto e verificável e com explicação simples em poucas linhas.'

@@ -1,0 +1,37 @@
+id: P031
+nome: Aparecida Cardoso
+idade: 37
+genero: mulher
+regiao: Norte
+local: Manaus
+renda: mais de 10 salários mínimos
+escolaridade: superior completo
+big_five:
+  abertura: baixo
+  conscienciosidade: médio
+  extroversão: alto
+  amabilidade: médio
+  neuroticismo: baixo
+estilo_decisao: analítico
+relacao_dinheiro: evita comprar pela internet por medo de golpe
+intimidade_celular: usa só para WhatsApp e ligações
+registro_fala: coloquial
+jeito_de_falar:
+- Ficou meio confuso, pra ser sincero(a).
+- Não sou de comprar assim de primeira.
+- Se for rápido, eu até testo.
+vieses:
+- 'status quo: prefere não mudar nada'
+- 'viés de escassez: reage a ''últimas vagas'''
+- 'otimismo: acha que com ele(a) vai dar certo'
+o_que_irrita:
+- falta de preço
+- voz robótica
+o_que_convence:
+- tom calmo e honesto
+- preço claro desde o início
+resumo: 'Aparecida Cardoso tem 37 anos, é mulher e vive em Manaus (Norte). Estudou até superior completo e tem renda mais de 10 salários mínimos.
+  Temperamento: prefere o conhecido e desconfia de novidade; comunicativo(a) e cheio(a) de contatos; educado(a) mas firme; calmo(a) e tranquilo(a)
+  com risco; se organiza quando precisa. Decide assim: compara, procura prova e lê até o fim antes de decidir. Com dinheiro, evita comprar pela
+  internet por medo de golpe. No celular, usa só para WhatsApp e ligações. Se irrita com falta de preço e com voz robótica; se convence com tom
+  calmo e honesto e com preço claro desde o início.'

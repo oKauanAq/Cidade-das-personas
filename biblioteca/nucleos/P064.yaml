@@ -1,0 +1,37 @@
+id: P064
+nome: Sebastião Lima
+idade: 64
+genero: homem
+regiao: Sudeste
+local: Espírito Santo
+renda: de 2 a 5 salários mínimos
+escolaridade: fundamental completo
+big_five:
+  abertura: alto
+  conscienciosidade: baixo
+  extroversão: alto
+  amabilidade: baixo
+  neuroticismo: médio
+estilo_decisao: desconfiado
+relacao_dinheiro: evita comprar pela internet por medo de golpe
+intimidade_celular: usa bem, compara preços e instala aplicativos
+registro_fala: coloquial
+jeito_de_falar:
+- Não sou de comprar assim de primeira.
+- Gostei, mas queria saber o preço logo.
+- Tá, mas qual é a pegadinha?
+vieses:
+- 'viés de gênero e idade: acha que ''isso não é pra mim'''
+- 'pessimismo: espera o pior de tudo que é online'
+- 'pensa curto prazo: o hoje pesa mais que o amanhã'
+o_que_irrita:
+- promessa exagerada
+- obrigação de cadastro
+o_que_convence:
+- fonte citada
+- autoridade reconhecida no assunto
+resumo: 'Sebastião Lima tem 64 anos, é homem e vive em Espírito Santo (Sudeste). Estudou até fundamental completo e tem renda de 2 a 5 salários
+  mínimos. Temperamento: curioso(a), gosta de experimentar; comunicativo(a) e cheio(a) de contatos; direto(a) e crítico(a), não poupa palavra;
+  se preocupa na medida; improvisa e deixa para depois. Decide assim: assume que pode ser golpe até provarem o contrário. Com dinheiro, evita
+  comprar pela internet por medo de golpe. No celular, usa bem, compara preços e instala aplicativos. Se irrita com promessa exagerada e com obrigação
+  de cadastro; se convence com fonte citada e com autoridade reconhecida no assunto.'

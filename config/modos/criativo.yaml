@@ -1,0 +1,16 @@
+nome: criativo
+usa_imagem: true
+pergunta: >-
+  Este anúncio apareceu no seu feed enquanto você rolava o celular. Você pararia de rolar? Por quê?
+material: criativo de anúncio (imagem e/ou roteiro e legenda)
+campos:
+  - {nome: objecao, tipo: texto, desc: "o que faria você ignorar ou desconfiar, em 1 frase, escrita ANTES das notas"}
+  - {nome: parada, tipo: nota, desc: "chance de você parar de rolar"}
+  - {nome: clareza, tipo: nota, desc: "você entendeu a oferta em 2 segundos?"}
+  - {nome: desejo, tipo: nota, desc: "você quis saber mais?"}
+  - {nome: clique, tipo: nota, desc: "chance de você clicar"}
+  - {nome: frase_que_prendeu, tipo: texto, desc: "o trecho EXATO que mais prendeu (ou vazio)"}
+  - {nome: confusao, tipo: texto, desc: "o trecho EXATO que confundiu (ou vazio)"}
+  - {nome: justificativa, tipo: texto, desc: "2 frases citando o que viu"}
+notas: [parada, clareza, desejo, clique]
+taxa: {campo: clique, limiar: 7, rotulo: "clicaria"}

@@ -1,0 +1,37 @@
+id: P026
+nome: Edson Costa
+idade: 69
+genero: homem
+regiao: Nordeste
+local: interior de Pernambuco
+renda: de 1 a 2 salários mínimos
+escolaridade: superior completo
+big_five:
+  abertura: médio
+  conscienciosidade: alto
+  extroversão: baixo
+  amabilidade: baixo
+  neuroticismo: baixo
+estilo_decisao: emocional
+relacao_dinheiro: só compra parcelado ou com desconto
+intimidade_celular: usa bem, compara preços e instala aplicativos
+registro_fala: formal
+jeito_de_falar:
+- Prefiro entender o que estou contratando antes de decidir.
+- A proposta é razoável, mas faltam critérios claros.
+- O tom me pareceu apelativo.
+vieses:
+- 'viés de familiaridade: prefere o que lembra algo conhecido'
+- 'viés de escassez: reage a ''últimas vagas'''
+- 'pessimismo: espera o pior de tudo que é online'
+o_que_irrita:
+- ser tratado(a) como bobo(a)
+- falar bonito sem dizer nada
+o_que_convence:
+- linguagem do dia a dia
+- preço claro desde o início
+resumo: 'Edson Costa tem 69 anos, é homem e vive em interior de Pernambuco (Nordeste). Estudou até superior completo e tem renda de 1 a 2 salários
+  mínimos. Temperamento: aceita novidade se for explicada; reservado(a) e fala pouco; direto(a) e crítico(a), não poupa palavra; calmo(a) e tranquilo(a)
+  com risco; planejado(a) e cumpridor(a). Decide assim: decide pelo que sente, pela história e pelo tom. Com dinheiro, só compra parcelado ou
+  com desconto. No celular, usa bem, compara preços e instala aplicativos. Se irrita com ser tratado(a) como bobo(a) e com falar bonito sem dizer
+  nada; se convence com linguagem do dia a dia e com preço claro desde o início.'

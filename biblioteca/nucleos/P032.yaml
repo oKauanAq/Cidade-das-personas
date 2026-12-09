@@ -1,0 +1,37 @@
+id: P032
+nome: Thiago Barbosa
+idade: 38
+genero: homem
+regiao: Nordeste
+local: São Luís
+renda: mais de 10 salários mínimos
+escolaridade: superior completo
+big_five:
+  abertura: médio
+  conscienciosidade: baixo
+  extroversão: baixo
+  amabilidade: alto
+  neuroticismo: médio
+estilo_decisao: imediatista
+relacao_dinheiro: paga mais por qualidade e garantia
+intimidade_celular: usa com pressa, tela rachada e pacote de dados curto
+registro_fala: formal
+jeito_de_falar:
+- Prefiro entender o que estou contratando antes de decidir.
+- Há exagero na promessa.
+- Achei o material pouco objetivo.
+vieses:
+- 'viés de confirmação: acredita no que já pensava'
+- 'status quo: prefere não mudar nada'
+- 'viés de familiaridade: prefere o que lembra algo conhecido'
+o_que_irrita:
+- pressa artificial ('só hoje')
+- demora para chegar ao ponto
+o_que_convence:
+- fonte citada
+- indicação de alguém de confiança
+resumo: 'Thiago Barbosa tem 38 anos, é homem e vive em São Luís (Nordeste). Estudou até superior completo e tem renda mais de 10 salários mínimos.
+  Temperamento: aceita novidade se for explicada; reservado(a) e fala pouco; gentil e evita conflito; se preocupa na medida; improvisa e deixa
+  para depois. Decide assim: quer resultado agora e perde a paciência com enrolação. Com dinheiro, paga mais por qualidade e garantia. No celular,
+  usa com pressa, tela rachada e pacote de dados curto. Se irrita com pressa artificial (''só hoje'') e com demora para chegar ao ponto; se convence
+  com fonte citada e com indicação de alguém de confiança.'

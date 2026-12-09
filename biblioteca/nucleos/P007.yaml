@@ -1,0 +1,36 @@
+id: P007
+nome: Tânia Santos
+idade: 74
+genero: mulher
+regiao: Sul
+local: interior do Rio Grande do Sul
+renda: de 1 a 2 salários mínimos
+escolaridade: fundamental incompleto
+big_five:
+  abertura: alto
+  conscienciosidade: baixo
+  extroversão: alto
+  amabilidade: médio
+  neuroticismo: médio
+estilo_decisao: tradicional
+relacao_dinheiro: conta cada centavo e anota os gastos
+intimidade_celular: usa pouco e prefere ligar
+registro_fala: sulista
+jeito_de_falar:
+- Capaz que eu compro sem conhecer.
+- Se for coisa séria eu levo em consideração.
+- Tri legal, mas e o preço?
+vieses:
+- 'viés de confirmação: acredita no que já pensava'
+- 'aversão a perda: teme perder dinheiro mais do que ganhar'
+o_que_irrita:
+- imagem de baixa qualidade
+- obrigação de cadastro
+o_que_convence:
+- algo que economize tempo
+- história com começo, meio e fim
+resumo: 'Tânia Santos tem 74 anos, é mulher e vive em interior do Rio Grande do Sul (Sul). Estudou até fundamental incompleto e tem renda de 1
+  a 2 salários mínimos. Temperamento: curioso(a), gosta de experimentar; comunicativo(a) e cheio(a) de contatos; educado(a) mas firme; se preocupa
+  na medida; improvisa e deixa para depois. Decide assim: prefere o que já conhece e resiste a mudar de hábito. Com dinheiro, conta cada centavo
+  e anota os gastos. No celular, usa pouco e prefere ligar. Se irrita com imagem de baixa qualidade e com obrigação de cadastro; se convence com
+  algo que economize tempo e com história com começo, meio e fim.'

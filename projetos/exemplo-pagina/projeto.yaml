@@ -1,0 +1,6 @@
+nome: exemplo-pagina
+area: exemplo
+modo_padrao: pagina
+descricao: "Projeto de exemplo."
+publico_fonte: publicos/exemplo-pagina.yaml
+proporcao: [60, 20, 10, 10]

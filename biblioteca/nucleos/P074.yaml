@@ -1,0 +1,36 @@
+id: P074
+nome: Juliana Moura
+idade: 63
+genero: mulher
+regiao: Norte
+local: Manaus
+renda: de 1 a 2 salários mínimos
+escolaridade: médio completo
+big_five:
+  abertura: baixo
+  conscienciosidade: alto
+  extroversão: alto
+  amabilidade: médio
+  neuroticismo: médio
+estilo_decisao: impulsivo
+relacao_dinheiro: evita comprar pela internet por medo de golpe
+intimidade_celular: usa o dia todo e rola sem parar
+registro_fala: coloquial
+jeito_de_falar:
+- Gostei, mas queria saber o preço logo.
+- Isso me lembra uma coisa que já vi por aí.
+- Se for rápido, eu até testo.
+vieses:
+- 'aversão a perda: teme perder dinheiro mais do que ganhar'
+- 'pensa curto prazo: o hoje pesa mais que o amanhã'
+o_que_irrita:
+- ter que baixar outro aplicativo
+- promessa exagerada
+o_que_convence:
+- garantia clara
+- fonte citada
+resumo: 'Juliana Moura tem 63 anos, é mulher e vive em Manaus (Norte). Estudou até médio completo e tem renda de 1 a 2 salários mínimos. Temperamento:
+  prefere o conhecido e desconfia de novidade; comunicativo(a) e cheio(a) de contatos; educado(a) mas firme; se preocupa na medida; planejado(a)
+  e cumpridor(a). Decide assim: decide rápido pelo primeiro impacto, sem ler tudo. Com dinheiro, evita comprar pela internet por medo de golpe.
+  No celular, usa o dia todo e rola sem parar. Se irrita com ter que baixar outro aplicativo e com promessa exagerada; se convence com garantia
+  clara e com fonte citada.'

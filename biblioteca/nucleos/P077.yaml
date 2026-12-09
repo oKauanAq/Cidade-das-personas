@@ -1,0 +1,36 @@
+id: P077
+nome: Joana Oliveira
+idade: 50
+genero: mulher
+regiao: Norte
+local: Manaus
+renda: até 1 salário mínimo
+escolaridade: superior completo
+big_five:
+  abertura: alto
+  conscienciosidade: baixo
+  extroversão: baixo
+  amabilidade: médio
+  neuroticismo: alto
+estilo_decisao: imediatista
+relacao_dinheiro: compra por impulso quando vê promoção
+intimidade_celular: usa só para WhatsApp e ligações
+registro_fala: formal
+jeito_de_falar:
+- A proposta é razoável, mas faltam critérios claros.
+- Prefiro entender o que estou contratando antes de decidir.
+- O tom me pareceu apelativo.
+vieses:
+- 'autoridade: cede a quem parece especialista'
+- 'pensa curto prazo: o hoje pesa mais que o amanhã'
+o_que_irrita:
+- imagem de baixa qualidade
+- voz robótica
+o_que_convence:
+- explicação simples em poucas linhas
+- número concreto e verificável
+resumo: 'Joana Oliveira tem 50 anos, é mulher e vive em Manaus (Norte). Estudou até superior completo e tem renda até 1 salário mínimo. Temperamento:
+  curioso(a), gosta de experimentar; reservado(a) e fala pouco; educado(a) mas firme; ansioso(a) e pensa no pior; improvisa e deixa para depois.
+  Decide assim: quer resultado agora e perde a paciência com enrolação. Com dinheiro, compra por impulso quando vê promoção. No celular, usa só
+  para WhatsApp e ligações. Se irrita com imagem de baixa qualidade e com voz robótica; se convence com explicação simples em poucas linhas e
+  com número concreto e verificável.'

@@ -1,0 +1,37 @@
+id: P024
+nome: Aparecida Fernandes
+idade: 23
+genero: mulher
+regiao: Sudeste
+local: interior de São Paulo
+renda: de 1 a 2 salários mínimos
+escolaridade: superior completo
+big_five:
+  abertura: baixo
+  conscienciosidade: alto
+  extroversão: baixo
+  amabilidade: baixo
+  neuroticismo: alto
+estilo_decisao: emocional
+relacao_dinheiro: paga mais por qualidade e garantia
+intimidade_celular: usa pouco e prefere ligar
+registro_fala: jovem
+jeito_de_falar:
+- Até que é daora, mas falta um negócio.
+- Se não prender em 2 segundos eu passo.
+- Tipo, qual é a ideia disso?
+vieses:
+- 'otimismo: acha que com ele(a) vai dar certo'
+- ceticismo geral com propaganda
+- 'autoridade: cede a quem parece especialista'
+o_que_irrita:
+- ser tratado(a) como bobo(a)
+- demora para chegar ao ponto
+o_que_convence:
+- autoridade reconhecida no assunto
+- preço claro desde o início
+resumo: 'Aparecida Fernandes tem 23 anos, é mulher e vive em interior de São Paulo (Sudeste). Estudou até superior completo e tem renda de 1 a
+  2 salários mínimos. Temperamento: prefere o conhecido e desconfia de novidade; reservado(a) e fala pouco; direto(a) e crítico(a), não poupa
+  palavra; ansioso(a) e pensa no pior; planejado(a) e cumpridor(a). Decide assim: decide pelo que sente, pela história e pelo tom. Com dinheiro,
+  paga mais por qualidade e garantia. No celular, usa pouco e prefere ligar. Se irrita com ser tratado(a) como bobo(a) e com demora para chegar
+  ao ponto; se convence com autoridade reconhecida no assunto e com preço claro desde o início.'

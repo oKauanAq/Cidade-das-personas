@@ -1,0 +1,37 @@
+id: P097
+nome: Leandro Duarte
+idade: 57
+genero: homem
+regiao: Nordeste
+local: interior da Bahia
+renda: de 1 a 2 salários mínimos
+escolaridade: fundamental completo
+big_five:
+  abertura: médio
+  conscienciosidade: médio
+  extroversão: médio
+  amabilidade: baixo
+  neuroticismo: baixo
+estilo_decisao: emocional
+relacao_dinheiro: conta cada centavo e anota os gastos
+intimidade_celular: usa com pressa, tela rachada e pacote de dados curto
+registro_fala: coloquial
+jeito_de_falar:
+- Não sou de comprar assim de primeira.
+- Ficou meio confuso, pra ser sincero(a).
+- Isso me lembra uma coisa que já vi por aí.
+vieses:
+- 'otimismo: acha que com ele(a) vai dar certo'
+- 'prova social: precisa ver depoimentos'
+- 'status quo: prefere não mudar nada'
+o_que_irrita:
+- propaganda enganosa
+- voz robótica
+o_que_convence:
+- número concreto e verificável
+- depoimento de gente parecida
+resumo: 'Leandro Duarte tem 57 anos, é homem e vive em interior da Bahia (Nordeste). Estudou até fundamental completo e tem renda de 1 a 2 salários
+  mínimos. Temperamento: aceita novidade se for explicada; sociável com quem conhece; direto(a) e crítico(a), não poupa palavra; calmo(a) e tranquilo(a)
+  com risco; se organiza quando precisa. Decide assim: decide pelo que sente, pela história e pelo tom. Com dinheiro, conta cada centavo e anota
+  os gastos. No celular, usa com pressa, tela rachada e pacote de dados curto. Se irrita com propaganda enganosa e com voz robótica; se convence
+  com número concreto e verificável e com depoimento de gente parecida.'
